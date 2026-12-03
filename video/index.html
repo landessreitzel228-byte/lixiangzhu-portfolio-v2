@@ -384,9 +384,10 @@ html body #portfolio .paired-work aside .pack-preview:not(:first-of-type){displa
 html body #portfolio .paired-work aside .pack-preview img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
 .video-detail .asset-content img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important}
 @media(max-width:750px){html body #portfolio #video-works .work-category:is([data-category="短片"],[data-category="TVC"]) .paired-work{grid-template-columns:1fr!important}}
-</style><style id="frameless-video">
-html body #portfolio #video-works .work-category .paired-work{background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible!important}
-html body #portfolio #video-works .work-category .paired-work>.work-tile{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:22px!important;overflow:hidden!important;padding:0!important;line-height:0;position:relative}
-html body #portfolio #video-works .work-category .paired-work>.work-tile>img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;background:transparent!important;border:0!important;border-radius:22px!important;padding:0!important;margin:0!important}
-html body #portfolio #video-works .detail-play{top:50%!important;line-height:1}
-</style>
+</style><style id="aligned-video">
+html body #portfolio #video-works .paired-work>.work-tile{position:relative;border-radius:22px!important;overflow:hidden!important;height:440px!important;background:#201613!important}
+html body #portfolio #video-works .paired-work>.work-tile>img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;border-radius:0!important;margin:0!important;padding:0!important}
+html body #portfolio #video-works .work-category:is([data-category="短片"],[data-category="TVC"]) .paired-work>.work-tile{height:auto!important;aspect-ratio:16/9!important}
+html body #portfolio #video-works .detail-play{top:50%!important}
+html body #portfolio #video-works #work-3>img,html body #portfolio #video-works #work-5>img{clip-path:inset(3px 2px);transform:scale(1.015)}
+</style><style>html body #portfolio #video-works .work-category:is([data-category="短剧"],[data-category="带货种草"]) .paired-work>.work-tile>img{object-fit:cover!important}html body #portfolio #video-works #work-3>img,html body #portfolio #video-works #work-5>img{clip-path:none!important;transform:scale(1.02)!important}</style>

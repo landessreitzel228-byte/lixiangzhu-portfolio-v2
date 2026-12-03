@@ -398,4 +398,8 @@ html body #portfolio #video-works .work-category[data-category="短剧"] .detail
 </style><style id="portrait-commerce">
 html body #portfolio #video-works .work-category[data-category="带货种草"] .paired-work>.work-tile{height:auto!important;aspect-ratio:9/16!important;border-radius:22px!important;overflow:hidden!important;background:transparent!important}
 html body #portfolio #video-works .work-category[data-category="带货种草"] .paired-work>.work-tile>img{width:100%!important;height:100%!important;aspect-ratio:9/16!important;object-fit:cover!important;border-radius:22px!important;background:transparent!important}
-</style><link rel="stylesheet" href="site-interactions.css"><script src="site-interactions.js"></script>
+</style><link rel="stylesheet" href="site-interactions.css"><script src="site-interactions.js"></script><style>
+html body #portfolio #video-works .work-category[data-category="短剧"] #work-3>img,html body #portfolio #video-works .work-category[data-category="短剧"] #work-5>img{clip-path:var(--poster-edge-crop)!important}
+</style><script>
+(()=>{function trimPosterEdges(){for(const id of ['work-3','work-5']){const img=document.querySelector('#'+id+'>img');if(!img)continue;const crop=()=>{if(!img.naturalWidth)return;const w=img.clientWidth,h=img.clientHeight,k=Math.min(w/img.naturalWidth,h/img.naturalHeight),x=(w-img.naturalWidth*k)/2+3,y=(h-img.naturalHeight*k)/2+3;img.style.setProperty('--poster-edge-crop','inset('+y+'px '+x+'px)')};if(img.complete)crop();else img.addEventListener('load',crop,{once:true})}}new MutationObserver(trimPosterEdges).observe(document.querySelector('.works-sections'),{childList:true,subtree:true});addEventListener('resize',trimPosterEdges);trimPosterEdges()})();
+</script>

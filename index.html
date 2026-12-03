@@ -1,358 +1,834 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>李湘竹 · AIGC 创意作品集</title>
-<style>
-*{box-sizing:border-box}body{margin:0;color:#10223f;font-family:Inter,"Microsoft Yahei",sans-serif;background:#e3eefb radial-gradient(#bfd3ef 1.4px,transparent 1.6px) 0 0/16px 16px}button,a{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:4px solid #2870c5;outline-offset:5px}[hidden]{display:none!important}.room{min-height:100svh;padding:7rem 6vw 3rem}#home{height:100svh;position:relative;overflow:hidden}.mast{position:absolute;right:6%;top:8%;text-align:right}.mast small,.hint,.eyebrow{font:700 13px/1.5 monospace;letter-spacing:.15em}.mast h1{margin:8px 0;font-size:clamp(40px,7vw,105px);line-height:1;letter-spacing:-.06em}.mast p{font-weight:700}.folder{background:none;border:none;position:absolute;transform:translate(-50%,-50%);text-align:center;font-weight:900;font-size:clamp(16px,2vw,27px);white-space:nowrap}.folder svg{display:block;width:clamp(76px,12vw,185px);margin:0 auto 10px;filter:drop-shadow(4px 5px 0 #10223f22)}.folder:hover svg{scale:1.04}.hint{position:absolute;bottom:5%;left:4%;letter-spacing:.04em}.robot{position:absolute;width:clamp(62px,8vw,130px);image-rendering:pixelated;pointer-events:none;transform:translate(-50%,-50%);z-index:3}.pad{display:none}.menu{position:fixed;top:22px;left:22px;z-index:5}.pill,summary,.choices button,.controls button{display:inline-block;background:white;border:2px solid #10223f;border-radius:30px;padding:9px 17px;text-decoration:none;font-weight:750;cursor:pointer}.menu summary{background:#ff914e}.menu a{display:block;margin-top:5px;background:#ffda70}.intro{max-width:770px;margin:12vh 0 0 auto}.intro h1,#contact h1{font-size:clamp(38px,6vw,84px);line-height:1.1;margin:.3em 0}.intro p{font-size:clamp(20px,3vw,38px);line-height:1.6;animation:rise .7s both}#contact{display:grid;align-content:center;justify-items:center;gap:22px}.mail{background:#10223f;color:white;font-size:clamp(18px,3vw,35px)}#portfolio{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:5vw}.dots{width:100%;height:auto}.choices{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px}.choices button{font-size:14px;padding:7px 13px}.choices [aria-pressed=true]{background:#10223f;color:white}.stack{position:relative;margin:24px 20px 38px 2px;aspect-ratio:1.65;perspective:950px}.card{position:absolute;inset:0;border:3px solid #10223f;border-radius:14px;background:#faf8ef;overflow:hidden;box-shadow:4px 5px 0 #10223f;transform:translate(calc(var(--d)*6px),calc(var(--d)*8px)) rotate(calc(var(--d)*2deg));animation:rise .4s both}.card img{width:100%;height:100%;object-fit:contain}.controls{display:flex;align-items:center;gap:12px}.controls strong{margin-right:auto}.controls button{padding:6px 14px}dialog{width:min(900px,94vw);max-height:90svh;background:#f8fbff;color:inherit;border:3px solid;border-radius:18px}dialog::backdrop{background:#071529c9}article img,article video{display:block;max-width:100%;max-height:80vh;margin:16px auto}article a{display:block}#close{position:sticky;top:0;float:right}#load{position:fixed;inset:0;background:#e3eefb;z-index:10;display:grid;place-content:center;text-align:center;font:900 19px monospace;gap:16px}progress{accent-color:#ff843d;width:min(300px,75vw)}@keyframes rise{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}@media(max-width:800px){#portfolio{grid-template-columns:1fr;gap:8px;align-content:start}.dots{height:100px}.hint{max-width:46%}.room{padding-top:84px}.mast{top:12%}.folder svg{width:21vw}}@media(pointer:coarse){.pad{position:absolute;right:15px;bottom:15px;display:grid;grid-template-columns:repeat(3,40px);gap:3px}.pad button{height:40px;background:white;border:2px solid;border-radius:8px;touch-action:none}.pad button:first-child{grid-column:2}.pad button:nth-child(2){grid-column:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-body:has(#home:not([hidden])){background:#f4fefe}.mast{right:3.3%;top:5.4%}.mast small{display:none}.mast h1,.mast p,.folder,.hint{font-family:Pixel,monospace}.mast h1{font-size:clamp(21px,3.22vw,57px);letter-spacing:0;margin:0}.mast p{font-size:clamp(8px,1.05vw,16px);margin-top:18px}#home{margin:0;height:100svh;border-radius:0;background:#f4fefe radial-gradient(#c9e1ff 1px,transparent 1px) 0 0/28px 28px}.folder{padding:0;font-size:clamp(11px,1.22vw,23px)}.folder .art{position:relative;display:block;width:clamp(76px,11.2vw,182px);aspect-ratio:170/141;background:var(--art) center/contain no-repeat;image-rendering:pixelated;margin-bottom:12px}.art:after{content:"";position:absolute;inset:0;background:#ff893d;mask:var(--art) center/contain no-repeat;clip-path:inset(var(--cut,100%) 0 0)}.robot{width:clamp(58px,6.3vw,112px);height:auto}.hint{font-size:clamp(7px,.66vw,12px);letter-spacing:0}.pad{z-index:4}@media(max-width:700px){.folder .art{width:21vw}.mast{top:7%}.hint{line-height:1.8}}@font-face{font-family:Pixel;src:url(data:font/woff2;base64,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) format('woff2');font-display:swap}#load{background:#F4FFFF;justify-items:center;align-content:center;gap:0;color:#061634;font:22px Pixel,monospace}#load progress{display:block;appearance:none;width:min(360px,80vw);height:28px;border:5px solid #051837;padding:3px;background:#020b20;margin:16px 0 12px}#load progress::-webkit-progress-bar{background:#020b20}#load progress::-webkit-progress-value{background:#ff9933}#load progress::-moz-progress-bar{background:#ff9933}#load output{font-size:18px}.turn{height:min(37vh,300px);aspect-ratio:4/5;margin-top:24px;background:url("portfolio/loading-turn.png") 0 0/800% 100%;image-rendering:pixelated;animation:turn .333333s steps(8,end) infinite}@keyframes turn{to{background-position:114.285714% 0}}#portfolio{display:block;max-width:1560px;margin:auto}#portfolio .dots{position:absolute;top:18px;right:6vw;width:160px;height:64px}.stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(235px,100%),1fr));gap:20px;aspect-ratio:auto;margin:24px 0;perspective:none}.work-tile{display:grid;align-content:start;padding:0;border:2px solid #10223f;border-radius:12px;overflow:hidden;background:#fff;text-align:left;box-shadow:3px 4px #10223f}.work-tile img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#eff4f6}.work-tile strong{padding:14px}.contacts{display:grid;gap:16px;padding:24px;background:#fff;border:2px solid;border-radius:14px}.contacts a{color:inherit}
-.zh,.folder span:not(.art){display:block;font-family:inherit;font-size:.8em;line-height:1.45;margin-bottom:.22em}#load .zh{font-size:16px}#contact .contacts,#contact .pill{background:transparent;border:0;box-shadow:none}#contact .contacts{font-size:clamp(20px,3vw,44px);gap:22px;padding:8px}#contact .pill{font-size:clamp(20px,2.2vw,32px)}#contact h1{font-size:clamp(48px,7vw,96px)}
-.mast h1{font-size:clamp(24px,3.65vw,100px)}.mast p{font-size:clamp(9px,1.19vw,32px)}.hint{font-size:clamp(8px,1.08vw,28px)}.folder{font-size:clamp(12px,1.38vw,32px)}.zh,.folder span:not(.art){font-size:1em}.pixel-caption{display:block;height:1em;image-rendering:pixelated;margin-left:auto}.folder .pixel-caption{margin:auto}.hint .pixel-caption,.eyebrow .pixel-caption{margin-left:0}
-#portfolio .dots{width:min(39vw,660px);height:auto;top:12px;right:5vw}#portfolio .eyebrow{font:clamp(16px,1.55vw,32px) Pixel,monospace}#portfolio h1{font-size:clamp(34px,3.2vw,70px);margin:.55em 0}.choices button{font-size:clamp(16px,1.4vw,27px);padding:10px 19px}.stack{grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))}.work-tile{max-width:640px}.work-tile img{height:clamp(235px,24vw,440px);aspect-ratio:auto}.work-tile strong{font-size:clamp(18px,1.4vw,28px)}article video{width:100%;height:min(70vh,800px);background:#09101c}article a{padding:10px}
-#contact{background:transparent;color:#10223f;grid-template-columns:1fr auto;justify-items:start;gap:24px;padding-inline:7vw}#contact h1,#contact .eyebrow{grid-column:1/-1}#contact h1{font-size:clamp(42px,5vw,100px)}#contact .contacts{font-size:clamp(21px,2.3vw,42px);padding:0}#contact .qr{display:grid;gap:12px;text-decoration:none;color:inherit}.qr img{width:clamp(140px,13vw,240px);image-rendering:pixelated}#contact .pill{color:inherit}
-@media(max-width:650px){#contact{grid-template-columns:1fr}#portfolio .dots{width:32vw}.mast{max-width:94vw}.folder{font-size:clamp(10px,2.7vw,17px)}}
-#contact h1{color:#10223f;font-size:clamp(28px,3.4vw,65px);line-height:1.4}#contact h1 small{display:block;font:inherit;font-family:Pixel,monospace}.contact-title .pixel-caption{margin-left:0}#contact .qr:hover,#contact .contacts a:hover{color:#326eb5}.stack:has(.paired-work){grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}.paired-work{display:grid;grid-template-columns:minmax(0,1fr) minmax(102px,30%);gap:10px;align-items:start}.paired-work aside{display:grid;gap:7px}.paired-work aside img{width:100%;height:70px;object-fit:contain;background:white;border-radius:6px}.paired-work aside button{background:#ffd36b;border:2px solid #10223f;border-radius:9px;padding:9px 4px;font-weight:bold}article pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.7}article details{padding:10px 0}article figcaption{overflow-wrap:anywhere}
-
-.story-button{display:flex;align-items:center;justify-content:center;gap:.5em}.book-icon{display:inline-block;width:1.4em;height:1.15em;background:currentColor;clip-path:polygon(0 0,34% 0,50% 14%,66% 0,100% 0,100% 86%,68% 86%,50% 100%,32% 86%,0 86%,0 0,10% 12%,10% 72%,33% 72%,45% 81%,45% 25%,32% 14%,10% 12%,0 0,100% 0,90% 12%,67% 14%,55% 25%,55% 81%,67% 72%,90% 72%,90% 12%,100% 0)}
-@media(min-width:801px){#portfolio{padding-top:2.1vw}#portfolio .eyebrow,#portfolio h1{display:block;margin-left:max(2.3vw,calc(114px - 6vw))}#portfolio .eyebrow{font-size:clamp(15px,1.65vw,42px);line-height:1.12;letter-spacing:0}#portfolio .eyebrow .zh{font-size:clamp(36px,3.9vw,98px);margin-bottom:.08em}#portfolio h1{font-size:clamp(68px,8vw,205px);line-height:1.1;margin-top:.12em;margin-bottom:.11em}}
-@media(max-width:800px){#portfolio .eyebrow .zh{font-size:clamp(26px,6vw,46px)}#portfolio h1{font-size:clamp(44px,10vw,76px)}}
-
-.art:after{mask:none;background:var(--fill-art) center/contain no-repeat;image-rendering:pixelated}.works-dots{display:block;width:100%;height:auto}
-@media(min-width:801px){#portfolio .eyebrow{font-size:clamp(14px,1.5vw,38px)}#portfolio .eyebrow .zh{font-size:clamp(28px,2.3vw,62px)}#portfolio h1{margin:.1em 0 0;width:28vw;max-width:720px}}
-@media(max-width:800px){#portfolio .works-dots{width:min(65vw,340px)}}
-.app-work{text-decoration:none}.app-work p,.app-work span{margin:0 14px 16px}.app-work span{font-weight:700;color:#315e45}.profile-layout{max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0, .78fr) minmax(0,1.3fr);gap:clamp(24px,5vw,78px);align-items:center}.profile-photo{width:100%;height:auto;display:block;border-radius:14px}.profile-layout .intro{margin:0}.profile-layout .intro h1{font-size:clamp(36px,4.5vw,68px)}.profile-layout .intro p{font-size:clamp(17px,1.4vw,22px);line-height:1.8}@media(max-width:720px){.profile-layout{grid-template-columns:1fr}.profile-photo{width:min(60vw,260px)}}
-dialog:has(article figure){width:96vw;max-width:none;height:94svh;max-height:94svh;padding:clamp(14px,2vw,32px)}article:has(figure){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(205px,100%),1fr));gap:14px;align-content:start}article:has(figure)>:not(figure){grid-column:1/-1}article figure{margin:0;min-width:0}article figure img{width:100%;height:150px;object-fit:contain;background:white;margin:0}article figure figcaption{font-size:14px}.asset-original,article a.asset-original{display:block;padding:0;cursor:zoom-in}.asset-original:focus-visible{outline:3px solid #315eaf}
-
-@font-face{font-family:Montreal;src:url('https://assets.website-files.com/6009ec8cda7f305645c9d91b/60176f9bb43e36419997ecfe_PPNeueMontreal-Book.otf')}*{scroll-margin-top:84px}html{scroll-behavior:smooth}body,body:has(#home:not([hidden])){background:white;color:#051a24;font-family:Montreal,"Microsoft YaHei",sans-serif}.studio-header{padding:22px 5vw;display:flex;justify-content:space-between}.studio-header a{color:inherit;text-decoration:none}.studio-header nav{display:flex;gap:22px}.menu{top:auto;left:50%;bottom:20px;transform:translateX(-50%);background:white;border-radius:40px;box-shadow:0 4px 30px #0002;padding:6px}.menu summary{background:#051a24;color:white;border:0}.menu a{background:white;color:#051a24;border:0}#home{height:auto;min-height:590px;background:white;overflow:visible;margin:0;padding:30px 24px 0}.mast{position:static;text-align:center;max-width:600px;margin:auto}.mast small{display:block;font:13px monospace;letter-spacing:0}.mast .wordmark{font:44px Georgia,serif;margin-bottom:14px}.mast h1{font:clamp(30px,3.4vw,48px)/1.25 Georgia,"Microsoft YaHei",serif;margin:20px 0}.mast p{font:16px/1.9 Montreal,"Microsoft YaHei",sans-serif;margin:24px 0}.pill{border:0;background:white;color:#051a24;box-shadow:0 4px 30px #0001;padding:13px 25px}.primary{background:#051a24;color:white;box-shadow:0 1px 2px #051a241a,0 4px 4px #051a2417,0 9px 6px #051a240d,inset 0 2px 8px #ffffff80}.marquee{overflow:hidden;margin:60px 0 90px}.marquee-track{display:flex;gap:24px;width:max-content;animation:marquee 30s linear infinite}.marquee img{height:360px;border-radius:16px;box-shadow:0 8px 22px #0002}@keyframes marquee{to{transform:translateX(-50%)}}.room{padding:60px 6vw;min-height:0}#about .profile-layout{max-width:1000px}.profile-layout .intro h1{font:44px Georgia,serif}.profile-photo{border-radius:22px}.profile-layout .intro p{font-size:17px}#portfolio{max-width:1200px;padding-top:60px}#portfolio .dots{display:none}#portfolio .eyebrow{font:12px monospace;margin-left:0}#portfolio .eyebrow .zh{font-size:16px}#portfolio h1{margin:12px 0 30px;width:auto;font:44px Georgia,serif}#portfolio h1 canvas{display:none}#portfolio h1:after{content:'作品集'}.choices button{background:white;border:0;box-shadow:0 2px 10px #0001;font-size:16px}.choices [aria-pressed=true]{background:#051a24;color:white}.work-tile{border:0;border-radius:16px;box-shadow:0 4px 16px #00000014}.work-tile strong{font-size:18px}.work-tile img{background:#f5f5f3}.paired-work aside button{background:#051a24;color:white;border:0;border-radius:30px}#contact{display:grid;position:relative;background:white;color:#051a24;max-width:1200px;margin:70px auto 110px;padding:80px 5vw;box-shadow:0 4px 24px #0000000c;border-radius:40px}#contact h1{font:clamp(40px,5vw,70px) Georgia,serif}#contact h1 small{font:16px monospace}#contact .contacts{font-size:clamp(18px,2vw,28px)}#contact .qr{color:inherit}#contact .pill{color:#051a24}.trail{position:absolute;width:120px;border-radius:10px;pointer-events:none;animation:trail 1s forwards}@keyframes trail{to{opacity:0;transform:translateY(-45px) scale(.4)}}.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}@media(max-width:650px){.studio-header{padding:18px;font-size:13px}.studio-header nav{gap:12px}.marquee img{height:280px}.marquee-track{animation-duration:10s}#home{min-height:490px}.mast .wordmark{font-size:32px}#contact{margin:40px 16px 90px}#portfolio h1{font-size:38px}.profile-layout{gap:26px}}@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.reveal{opacity:1;transform:none}}
-.photo-viewer{width:96vw;max-width:none;height:94svh;max-height:94svh;background:#fafafa;border:0;padding:18px}.photo-toolbar{display:flex;align-items:center;gap:18px;justify-content:space-between}.photo-toolbar span{overflow-wrap:anywhere}.photo-viewer>img{display:block;width:100%;height:calc(100% - 110px);object-fit:contain;margin:12px auto}.photo-nav{display:flex;justify-content:center;gap:24px}.photo-viewer button{border:0;border-radius:25px;padding:10px 18px;background:#051a24;color:white}.photo-viewer a{color:#051a24}
-@font-face{font-family:'PP Neue Montreal';src:url('https://assets.website-files.com/6009ec8cda7f305645c9d91b/60176f9bb43e36419997ecfe_PPNeueMontreal-Book.otf') format('opentype');font-weight:400;font-display:swap}@font-face{font-family:'PP Neue Montreal';src:url('https://assets.website-files.com/6009ec8cda7f305645c9d91b/60176f9b39c5673e51a86f5a_PPNeueMontreal-Medium.otf') format('opentype');font-weight:500;font-display:swap}@font-face{font-family:'PP Mondwest';src:url('PPMondwest-Regular.woff2') format('woff2');font-display:swap}
-body,button,a,.mast p{font-family:'PP Neue Montreal',"Microsoft YaHei",sans-serif}.mast h1,.mast .wordmark,.profile-layout .intro h1,#portfolio h1,#contact h1{font-family:'PP Mondwest',Georgia,"Microsoft YaHei",serif}#contact h1 small{font-family:monospace}.contact-title canvas{display:none}.contact-title:after{content:'联系我'}.photo-toolbar{padding-right:110px;min-height:40px}.photo-toolbar [data-action="close"]{position:absolute;top:16px;right:18px;z-index:3}.photo-toolbar span{margin-right:auto}
-
-.marquee{padding:50px 0;margin-top:10px;margin-bottom:40px}.marquee-track{align-items:center;transform-style:preserve-3d}.marquee:has(img:hover) .marquee-track,.marquee:has(img:active) .marquee-track{animation-play-state:paused}.marquee img{position:relative;transform:perspective(850px) translateY(var(--lift,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--zoom,1));transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s;will-change:transform;touch-action:pan-y}.marquee img:hover,.marquee img:active{z-index:2;--lift:-24px;--zoom:1.1;box-shadow:0 30px 40px #051a2438,0 8px 14px #051a241a}
-@media(prefers-reduced-motion:reduce){.marquee img{transform:none;transition:none}}
-.work-section{margin:35px 0 100px;scroll-margin-top:30px}.work-section h2{font-size:clamp(30px,3vw,46px);font-weight:500;margin:0 0 30px}.work-category{margin:0 0 50px}.work-category h3{font-size:22px;font-weight:500}.works-sections>.work-section .stack{margin-top:18px}.marquee-link{display:block;flex-shrink:0}.marquee-track{animation:none!important}#types{position:sticky;top:10px;z-index:5;max-width:max-content;padding:8px;border-radius:40px;background:#fffffff2;backdrop-filter:blur(10px)}
-#portfolio.reveal{opacity:1;transform:none}.inline-player{display:block;width:100%;height:clamp(260px,28vw,470px);object-fit:contain;background:#f5f5f3;border-radius:16px 16px 0 0}.video-category-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 35px}.video-category-nav button{font-weight:700}.video-category-nav button:hover{background:#051a24;color:white}.work-category{scroll-margin-top:110px}.work-tile:has(.inline-player){cursor:default}
-*,*::before,*::after{border-width:0!important}#types button,.category-nav button{background:#051a24!important;color:white!important}#types button[aria-pressed=true],.category-nav button[aria-pressed=true]{background:white!important;color:#051a24!important}.category-nav{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}.photo-viewer{background:transparent;color:white;box-shadow:none;outline:0}.photo-viewer::backdrop{background:#000d}.photo-viewer .photo-toolbar a{color:white}.photo-viewer>img{background:none;border-radius:0}#about .profile-layout{display:flex;flex-direction:column;align-items:center;max-width:680px;gap:36px}#about .profile-layout .intro{order:0;text-align:center;max-width:640px;margin:0 auto}#about .profile-photo{order:1;width:min(100%,320px);height:auto;margin:0 auto;border-radius:16px}#about .intro .eyebrow{display:none}#about .intro h1{font-size:clamp(32px,3.4vw,44px);margin:0 0 26px}#about .intro p{font-size:clamp(16px,1.3vw,20px);line-height:1.8;text-align:center}#about .intro .pill{margin-top:12px}#image-works .work-tile{background:transparent;box-shadow:none;overflow:visible;align-self:start;display:block;padding:0;border-radius:0;max-width:none}#image-works .work-tile>img{width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;display:block;border-radius:18px;background:transparent}#image-works .work-tile>strong{display:block;padding:14px 0 0;background:transparent}#image-works .stack{align-items:start;gap:28px}@media(max-width:650px){#about .profile-photo{width:min(80vw,320px)}}
-#builders-preview{padding:80px 0;overflow:hidden} .builders-heading{max-width:1000px;margin:0 auto 30px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.builders-heading h2{font-size:clamp(32px,4vw,44px);line-height:1.1;letter-spacing:-.025em;font-weight:500;margin:0}.builders-heading em{font-family:'PP Mondwest',Georgia,serif;font-style:normal}.builders-arrows{display:flex;gap:10px}.builders-arrows button{width:48px;height:48px;border-radius:50%;background:white;box-shadow:0 4px 16px #00000014;font-size:24px;cursor:pointer}.builders-window{overflow:hidden;padding:16px 0 24px}.builders-track{display:flex;gap:24px;width:max-content;will-change:transform;transition:transform .4s cubic-bezier(.4,0,.2,1)}.builders-card{width:427.5px;flex-shrink:0;background:white;border-radius:40px;box-shadow:0 4px 16px #00000014;padding:22px;display:grid;gap:14px;transition:opacity .8s,scale .8s}.builders-card img,.builders-card video{width:100%;height:240px;object-fit:contain;background:#f6f6f4;border-radius:20px}.builders-card h3{margin:0;font-size:21px;font-weight:500}.builders-card small{color:#52616a}.builders-card button{padding:0;border:0;background:none;text-align:left;color:inherit;cursor:zoom-in}.builders-status{max-width:1000px;margin:auto;padding:0 24px;color:#52616a;font-size:13px}@media(max-width:600px){.builders-card{width:calc(100vw - 48px);border-radius:32px}.builders-heading{align-items:flex-end}.builders-arrows button{width:40px;height:40px}}@media(prefers-reduced-motion:reduce){.builders-track{transition:none}}
-#builders-preview{width:min(900px,calc(100% - 48px));margin:0 max(24px,calc((100vw - 1200px)/2)) 0 auto;padding:80px 0;overflow:visible}.builders-heading{max-width:none;margin:0 0 64px;padding:0;align-items:start;justify-content:space-between}.builders-heading h2{font-size:clamp(32px,3.15vw,44px);letter-spacing:-.04em}.builders-label{font-size:13px;text-align:right;line-height:1.7;color:#52616a}.builders-window{width:100%;overflow:hidden;padding:16px 10px 24px;margin-left:-10px;box-sizing:content-box}.builders-track{gap:24px}.builders-card{width:427.5px;max-width:calc(100vw - 48px);padding:32px 32px 26px;border-radius:40px;opacity:1;scale:1;transform-origin:center center;box-shadow:0 4px 16px #00000014}.builders-card.leaving{opacity:0;scale:.94}.builders-card video,.builders-card img{height:225px}.builders-arrows{justify-content:flex-start;margin-top:28px;gap:12px}.builders-arrows button{width:48px;height:48px;background:#fff;box-shadow:0 2px 10px #051a2410}.builders-status{display:none}@media(max-width:600px){#builders-preview{width:calc(100% - 48px);margin:0 24px;padding:60px 0}.builders-heading{margin-bottom:30px}.builders-label{display:none}.builders-card{width:calc(100vw - 48px);padding:24px;border-radius:32px}.builders-window{padding-inline:0;margin-left:0}.builders-card video,.builders-card img{height:220px}}
-#builders-preview .builders-card{padding:0;background:transparent;box-shadow:none;border:0!important;overflow:hidden}#builders-preview .builders-card video,#builders-preview .builders-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:transparent;border:0!important;border-radius:16px}#builders-preview .builders-card h3{padding:0 2px}#builders-preview .builders-card small{padding:0 2px}.builders-label{display:none}
-.featured-jump{display:block;text-decoration:none;cursor:pointer}.featured-jump:focus-visible{outline:2px solid #051a24;outline-offset:5px}.project-viewer{position:fixed;inset:0;width:100vw;max-width:none;height:100svh;max-height:none;margin:0;padding:0;background:white;border:0;border-radius:0;overflow:hidden}.project-viewer-bar{height:64px;display:flex;align-items:center;gap:18px;padding:10px 20px;background:white;box-shadow:0 2px 12px #0001}.project-viewer-bar button{padding:10px 18px;border-radius:30px;background:#051a24;color:white;cursor:pointer}.project-viewer-bar span{flex:1;font-size:15px}.project-viewer-bar a{color:#051a24;font-size:14px}.project-viewer iframe{display:block;width:100%;height:calc(100% - 64px);border:0}@media(max-width:600px){.project-viewer-bar{padding:8px;gap:8px}.project-viewer-bar span{display:none}.project-viewer-bar a{margin-left:auto}}
-html,body,body:has(#home:not([hidden])),#home,#contact,.studio-header{background:#F1F8F5}.project-viewer-bar{background:#F1F8F5}.builders-arrows button{background:#F1F8F5}body:not(.all-works-page) #portfolio{display:none!important}.all-works-link{margin-left:auto;display:inline-flex;align-items:center;gap:20px;text-decoration:none;color:#051a24;font-size:16px;font-weight:500}.all-works-link span{font-size:30px}.builders-heading{flex-wrap:wrap;align-items:center}.all-works-link:focus-visible{outline:2px solid #051a24;outline-offset:5px}.paired-work aside{gap:12px;min-width:0}.paired-work aside .pack-preview{display:block;padding:0!important;border:0;background:transparent!important;border-radius:8px;cursor:pointer;width:100%;box-shadow:none}.paired-work aside .pack-preview img{display:block;width:100%;height:auto;max-height:110px;object-fit:contain;border-radius:8px}.paired-work aside .story-button{display:flex;justify-content:flex-start;align-items:center;width:100%;background:transparent!important;color:#051a24!important;padding:4px 0!important;border-radius:0!important;font-size:clamp(12px,1vw,16px);font-weight:600;white-space:nowrap;gap:0;min-height:32px;box-shadow:none}.paired-work aside .story-button:hover{text-decoration:underline}.paired-work aside .pack-preview:hover{opacity:.85}
-.paired-work{align-items:start}.paired-work>.work-tile{align-self:start;display:block;padding:0;overflow:hidden}.inline-player{height:clamp(290px,30vw,470px)!important;object-fit:contain;object-position:center top;display:block;margin:0!important;vertical-align:top}.paired-work aside .story-button{display:flex!important;align-items:center;justify-content:center;gap:7px;width:100%;min-height:42px;padding:10px 8px!important;border-radius:24px!important;background:#051a24!important;color:#fff!important;font-size:clamp(12px,.95vw,15px);line-height:1.2;white-space:nowrap;font-weight:600;text-decoration:none!important}.story-button .book-icon{width:17px;height:16px;flex:0 0 17px}.paired-work aside{gap:13px}.paired-work aside .pack-preview{margin:0}#image-works .work-category[data-category="合成海报"] .work-tile>img,#image-works .work-category[data-category="横幅设计"] .work-tile>img{width:100%;height:440px;object-fit:contain;background:#fff;border-radius:16px;outline:1px solid #d5e0da;outline-offset:-1px;padding:12px;box-sizing:border-box}#image-works .work-category[data-category="横幅设计"] .work-tile>img{height:240px}#image-works .work-category .work-tile>strong{min-height:42px}@media(max-width:600px){#image-works .work-category[data-category="合成海报"] .work-tile>img{height:390px}#image-works .work-category[data-category="横幅设计"] .work-tile>img{height:210px}}
-.all-works-page #portfolio{max-width:none!important;width:100%;padding-left:clamp(18px,2.5vw,64px)!important;padding-right:clamp(18px,2.5vw,64px)!important}.all-works-page .work-category>.stack{gap:24px}.inline-player.landscape-player{height:auto!important;aspect-ratio:16/9;object-fit:contain;background:#071018;object-position:center}.work-category[data-category="短片"]>.stack{grid-template-columns:repeat(2,minmax(0,1fr))!important}.work-category[data-category="横幅设计"]>.stack{grid-template-columns:repeat(2,minmax(0,1fr))!important}#image-works .work-category[data-category="横幅设计"] .work-tile>img{height:clamp(220px,22vw,430px)!important;padding:10px}.work-category[data-category="短片"] .paired-work{grid-template-columns:minmax(0,1fr) minmax(110px,25%)}@media(max-width:800px){.work-category[data-category="短片"]>.stack,.work-category[data-category="横幅设计"]>.stack{grid-template-columns:1fr!important}}@media(min-width:1800px){.all-works-page .work-category[data-category="短剧"]>.stack{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
-.all-works-page #portfolio{padding-left:clamp(24px,5vw,130px)!important;padding-right:clamp(24px,5vw,130px)!important}.all-works-page #video-works .work-category>.stack{gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))!important}.all-works-page #video-works .work-category[data-category="短片"]>.stack{grid-template-columns:repeat(2,minmax(0,1fr))!important}@media(min-width:1800px){.all-works-page #video-works .work-category[data-category="短剧"]>.stack{grid-template-columns:repeat(3,minmax(0,1fr))!important}}@media(max-width:800px){.all-works-page #video-works .work-category>.stack,.all-works-page #video-works .work-category[data-category="短片"]>.stack{grid-template-columns:1fr!important;gap:28px}}
-</style>
-<header class="studio-header"><a href="#/home">李湘竹</a><nav><a href="#/home">首页</a><a href="#/about">个人介绍</a><a href="#/builders-preview">精选作品</a><a href="#/contact">联系我</a></nav></header><main id="home"><header class="mast"><small>LI XIANGZHU / PORTFOLIO</small><h1 aria-label="李湘竹"><span class="zh">李湘竹</span>LI XIANGZHU</h1><p><span class="zh">移动鼠标或点击文件夹</span>WALK OVER A FOLDER OR CLICK</p></header><img class="robot" src="portfolio/rover.png" alt=""><p class="hint"><span class="zh">也可用方向键移动</span>WASD OR ARROW KEYS TO MOVE</p><div class="pad"></div></main><div class="marquee" aria-hidden="true"><div class="marquee-track"></div></div>
-<details class="menu" hidden><summary>导航 ☰</summary><a class="pill" href="#/">首页</a><a class="pill" href="#/about">关于我</a><a class="pill" href="#/builders-preview">作品</a><a class="pill" href="#/contact">联系</a></details>
-<section id="about" class="room" hidden><div class="profile-layout"><img class="profile-photo" src="portfolio/profile-portrait.png" alt="李湘竹的个人照片"><div class="intro"><h1>个人简介</h1><small class="eyebrow">ABOUT ME</small><p><strong>本人在读天津农学院，拥有AIGC 内容制作经验，大学期间因对视觉创意与数字内容感兴趣，系统自学 AIGC 图像生成、视觉设计、分镜策划及视频制作。</strong></p><p><strong>熟悉从创意构思、剧本拆解、提示词设计、角色与场景资产制作，到视频生成、素材筛选整理及后期剪辑的完整流程。</strong></p><p><strong>学习能力强，能够快速掌握新型AI工具并应用于实际创作，注重画面质量与风格统一。具备脚本拆解、镜头规划、素材生成精修与后期衔接能力。未来希望继续深耕 AIGC 视觉设计与创意影像方向。</strong></p><a class="pill" href="#/builders-preview">看我的作品 →</a></div></div></section>
-<section id="builders-preview" aria-labelledby="builders-heading"><div class="builders-heading"><h2 id="builders-heading">精选作品</h2><a class="all-works-link" href="全部作品.html">查看全部作品 <span aria-hidden="true">→</span></a><div class="builders-arrows"><button type="button" data-slide="-1" aria-label="上一件作品">←</button><button type="button" data-slide="1" aria-label="下一件作品">→</button></div></div><div class="builders-window"><div class="builders-track"></div></div><div class="builders-status" aria-live="polite"></div></section><section id="portfolio" class="room" hidden><canvas class="dots" width="620" height="240" aria-label="李湘竹"></canvas><div><h1 aria-label="作品集"><canvas class="works-dots" width="620" height="240" aria-label="作品集"></canvas></h1><div id="types" class="choices"></div><div id="filters" class="choices"></div><div class="stack"></div></div></section>
-<section id="contact" class="room" hidden><h1><span class="contact-title">联系我</span><small>Contact Me</small></h1><div class="contacts"><a href="tel:13669928739">电话　13669928739</a><a href="mailto:aj4455662024@163.com">邮箱　aj4455662024@163.com</a><span>微信　wxid_wl6h0wno5w3122</span></div><a class="qr" target="_blank" href="https://space.bilibili.com/3747587553233154"><img src="portfolio/bilibili-qr.png" alt="李湘竹的 B 站二维码">B 站作品主页 ↗</a><a class="pill" href="resume.docx" download>下载简历 ↓</a></section>
-<dialog><button class="pill" id="close" aria-label="关闭">×</button><article></article></dialog><div id="load" hidden><span class="zh">加载中</span>LOADING<progress aria-label="加载进度" max="100" value="0"></progress><output>0%</output><div class="turn" aria-hidden="true"></div></div><script>
-window.videoProjects=[{"title":"观落阴馆：夜访","category":"AIGC 剧情作品","tag":"中文短片","video":"media/0/film.mp4","cover":"media/0/short-film-poster.png","images":["media/0/人物/亡灵_非写实替代参考.webp","media/0/人物/亡灵女子.webp","media/0/人物/妻子.webp","media/0/人物/男主.webp","media/0/人物/白衣女子.webp","media/0/人物/老人.webp","media/0/人物/蒙面人.webp","media/0/人物/郑捕头_参考.webp","media/0/场景/卧室.webp","media/0/场景/告示处.webp","media/0/场景/夜路.webp","media/0/场景/梦境.webp","media/0/场景/法事室.webp","media/0/场景/院落.webp","media/0/场景/馆前.webp","media/0/道具/剑_带鞘参考.webp","media/0/道具/发簪.webp","media/0/道具/告示.webp","media/0/道具/念珠.webp","media/0/道具/水碗.webp","media/0/道具/灯笼.webp","media/0/道具/烛台.webp","media/0/道具/符纸.webp","media/0/道具/铃铛.webp","media/0/道具/陶罐.webp","media/0/道具/香炉.webp"],"scripts":[{"title":"剧本_制作改编版","url":"media/0/剧本_制作改编版.txt"},{"title":"剧本与分镜","url":"media/0/剧本与分镜.txt"}]},{"title":"那年夏天的朋友","category":"AIGC 剧情作品","tag":"日语短片","video":"media/1/film.mp4","cover":"media/1/short-film-poster.png","images":["media/1/人物/司机人物四宫格.webp","media/1/人物/女孩人物四宫格.webp","media/1/人物/男孩人物四宫格.webp","media/1/人物/祖母人物四宫格.webp","media/1/人物/老人四宫格.webp","media/1/场景/住宅场景.webp","media/1/场景/树林场景.webp","media/1/场景/海边场景.webp","media/1/场景/溪流场景.webp","media/1/场景/神社场景.webp","media/1/场景/餐厅场景.webp","media/1/道具/甲虫六视图.webp","media/1/道具/西瓜六视图.webp","media/1/道具/黄色汽车六视图.webp"],"scripts":[{"title":"原片日语剧本_字幕整理","url":"media/1/原片日语剧本_字幕整理.txt"},{"title":"日本語絵コンテ脚本","url":"media/1/日本語絵コンテ脚本.txt"}]},{"title":"火山村落的一餐","category":"AIGC 商业视频","tag":"信息流","video":"media/2/film.mp4","cover":"media/2/cover.jpg","images":["media/2/人物/孩子.webp","media/2/人物/店员.webp","media/2/人物/村妇.webp","media/2/人物/牧羊男子.webp","media/2/人物/白衣男子.webp","media/2/人物/老人.webp","media/2/人物/食客.webp","media/2/场景/古村.webp","media/2/场景/火山.webp","media/2/场景/火山下的村落.webp","media/2/场景/餐馆内部.webp","media/2/场景/餐馆外部.webp","media/2/道具/牧羊杖.webp","media/2/道具/筷子.webp","media/2/道具/羊.webp","media/2/道具/菜篮.webp","media/2/道具/鹌鹑.webp","media/2/道具/麻辣面.webp"],"scripts":[{"title":"剧本与分镜","url":"media/2/剧本与分镜.txt"}]},{"title":"她的婚姻，他的骗局","category":"AIGC 剧情作品","tag":"英语短剧","video":"media/3/film.mp4","cover":"media/3/poster-final.png","images":["media/3/03_人物资产/伊芙琳_日间套装_四宫格.webp","media/3/03_人物资产/克洛伊_粉色礼服_四宫格.webp","media/3/03_人物资产/克洛伊_蓝灰礼服_四宫格.webp","media/3/03_人物资产/哈里_日间_四宫格.webp","media/3/03_人物资产/艾米_白裙_四宫格.webp","media/3/04_场景资产/夜间书房_双视图.webp","media/3/04_场景资产/夜间卧室_双视图.webp","media/3/04_场景资产/学校储物室_双视图.webp","media/3/04_场景资产/学校入口_双视图.webp","media/3/04_场景资产/生日庭院入口_双视图_方蛋糕.webp","media/3/04_场景资产/贵宾休息室_双视图_修订.webp","media/3/04_场景资产/走廊储物室_双视图.webp","media/3/04_场景资产/轿车内_双视图.webp","media/3/05_道具资产/坚果盘_六视图.webp","media/3/05_道具资产/巧克力盒_六视图.webp","media/3/05_道具资产/水滴耳环_六视图.webp","media/3/05_道具资产/水滴项链_六视图.webp","media/3/05_道具资产/牛奶杯_六视图.webp","media/3/05_道具资产/玻璃饮料瓶_六视图.webp","media/3/05_道具资产/生日蛋糕_六视图.webp","media/3/05_道具资产/电脑显示器_六视图_带文字.webp","media/3/05_道具资产/粉色气球_六视图.webp","media/3/05_道具资产/艾米礼盒_六视图.webp","media/3/05_道具资产/花枝发夹_六视图.webp","media/3/05_道具资产/键盘_六视图.webp","media/3/05_道具资产/面包_六视图.webp","media/3/05_道具资产/马卡龙架_六视图.webp"],"scripts":[{"title":"五段视频_剧情剧本","url":"media/3/五段视频_剧情剧本.txt"},{"title":"五段视频_分镜脚本","url":"media/3/五段视频_分镜脚本.txt"}]},{"title":"珠宝店的偶遇","category":"AIGC 剧情作品","tag":"英语短剧","video":"media/4/film.mp4","cover":"media/4/poster-updated.png","images":["media/4/人物/助理.webp","media/4/人物/卫衣男子.webp","media/4/人物/卷发女子.webp","media/4/人物/女主人物四视图.webp","media/4/人物/红发女子.webp","media/4/人物/花衬衫男四视图.webp","media/4/人物/黑西装男四视图.webp","media/4/场景/办公室双视图.webp","media/4/场景/商场广场.webp","media/4/场景/珠宝店双视图.webp","media/4/场景/登记处.webp","media/4/场景/豪宅双视图.webp","media/4/场景/车内.webp","media/4/道具/咖啡杯.webp","media/4/道具/手机六视图.webp","media/4/道具/汽车.webp","media/4/道具/购物袋.webp","media/4/道具/钻戒六视图.webp"],"scripts":[{"title":"剧情与分镜","url":"media/4/剧情与分镜.txt"}]},{"title":"赴约之前","category":"AIGC 剧情作品","tag":"中文短剧","video":"media/5/film.mp4","cover":"media/5/poster-final.png","images":["media/5/02_图片资产/人物/办公室女子.webp","media/5/02_图片资产/人物/女主-居家.webp","media/5/02_图片资产/人物/女主-礼服.webp","media/5/02_图片资产/人物/男主-居家.webp","media/5/02_图片资产/人物/皮衣女子.webp","media/5/02_图片资产/场景/办公室.webp","media/5/02_图片资产/场景/包厢.webp","media/5/02_图片资产/场景/卧室.webp","media/5/02_图片资产/场景/客厅.webp","media/5/02_图片资产/道具/咖啡杯.webp","media/5/02_图片资产/道具/手提包.webp","media/5/02_图片资产/道具/手机.webp","media/5/02_图片资产/道具/水杯.webp"],"scripts":[{"title":"剧情与分镜初稿","url":"media/5/剧情与分镜初稿.txt"},{"title":"短剧剧本与分镜脚本","url":"media/5/短剧剧本与分镜脚本.txt"}]},{"title":"林初夏的心事","category":"AIGC 剧情作品","tag":"中文短剧","video":"media/6/film.mp4","cover":"media/6/poster-updated.png","images":["media/6/场景/餐厅厨房.webp","media/6/场景/卧室.webp","media/6/场景/阳台及公寓.webp","media/6/场景/走廊.webp","media/6/道具/餐盘.webp","media/6/道具/耳环.webp","media/6/道具/饭碗.webp","media/6/道具/房产证_示意.webp","media/6/道具/筷子.webp","media/6/道具/门把手.webp","media/6/道具/青菜.webp","media/6/道具/清蒸鱼.webp","media/6/道具/肉菜.webp","media/6/道具/手机.webp","media/6/道具/水杯.webp","media/6/道具/汤匙.webp","media/6/道具/虾.webp","media/6/道具/项链.webp","media/6/道具/眼镜.webp","media/6/道具/珍珠项链.webp","media/6/人物/母亲.webp","media/6/人物/男主睡衣.webp","media/6/人物/男主西装.webp","media/6/人物/女主睡袍.webp","media/6/人物/女主晚餐.webp"],"scripts":[{"title":"剧本与分镜制作稿","url":"media/6/剧本与分镜制作稿.txt"}]},{"title":"夏日未寄的信","category":"AIGC 剧情作品","tag":"日语短剧","video":"media/7/film.mp4","cover":"media/7/poster-final.png","images":["portfolio/packs/7/人物/人物-女主.png","portfolio/packs/7/人物/人物-男主.png","portfolio/packs/7/场景/场景-咖啡馆.png","portfolio/packs/7/场景/场景-城市街道.png","portfolio/packs/7/道具/道具-圆桌.png","portfolio/packs/7/道具/道具-木椅.png","portfolio/packs/7/道具/道具-玻璃水杯.png","portfolio/packs/7/道具/道具-纸巾.png","portfolio/packs/7/道具/道具-花瓶和花.png","portfolio/packs/7/道具/道具-马克杯.png"],"scripts":[]},{"title":"擦肩的瞬间","category":"AIGC 剧情作品","tag":"短剧","video":"media/9/current.mp4","cover":"media/9/poster-updated.png","images":["portfolio/packs/9/分类资产包/人物/人物-女主.png","portfolio/packs/9/分类资产包/人物/人物-男主.png","portfolio/packs/9/分类资产包/场景/场景-校园.png","portfolio/packs/9/分类资产包/道具/道具-书本.png","portfolio/packs/9/分类资产包/道具/道具-手机.png","portfolio/packs/9/分类资产包/道具/道具-白背包.png","portfolio/packs/9/分类资产包/道具/道具-黑背包.png"],"scripts":[]},{"title":"镜前一抹唇色","category":"AIGC 商业视频","tag":"商品展示","video":"media/10/film.mp4","cover":"media/10/cover.jpg","images":["media/10/人物/人物四宫格.webp","media/10/场景/梳妆区双视图_局部.webp","media/10/道具/唇部护理软管六视图_包装文字不准确.webp","media/10/道具/手机六视图.webp"],"scripts":[{"title":"剧本与分镜","url":"media/10/剧本与分镜.txt"}]},{"title":"黑色轻运动","category":"AIGC 商业视频","tag":"服装展示","video":"media/11/film.mp4","cover":"media/11/cover.jpg","images":["media/11/参考/原片抽帧总览.webp","media/11/场景/摄影棚两视图.webp","media/11/服装/运动套装多视图.webp","media/11/人物/模特四宫格.webp"],"scripts":[{"title":"剧本与分镜","url":"media/11/剧本与分镜.txt"}]},{"title":"粉裙出街","category":"AIGC 商业视频","tag":"服装展示","video":"media/12/film.mp4","cover":"media/12/cover.jpg","images":["media/12/产品与道具/高跟鞋六视图.webp","media/12/产品与道具/连衣裙六视图.webp","media/12/产品与道具/手袋六视图.webp","media/12/场景/街景双视图.webp","media/12/人物/模特四视图.webp"],"scripts":[{"title":"剧本与分镜","url":"media/12/剧本与分镜.txt"}]},{"title":"一身白的日常","category":"AIGC 商业视频","tag":"商品展示","video":"media/13/current.mp4","cover":"media/13/current.jpg","images":["portfolio/packs/13/女主四宫格.png","portfolio/packs/13/女主正脸原帧.jpg","portfolio/packs/13/手提包六视图.png","portfolio/packs/13/走廊场景两视图.png"],"scripts":[]}];
-window.designProjects = [
-  {
-    "images": [
-      "portfolio/合成海报/01.png"
-    ],
-    "title": "合成海报 · 01",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/02.png"
-    ],
-    "title": "合成海报 · 02",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/03.png"
-    ],
-    "title": "合成海报 · 03",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/04.png"
-    ],
-    "title": "合成海报 · 04",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/05.png"
-    ],
-    "title": "合成海报 · 05",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/06.png"
-    ],
-    "title": "合成海报 · 06",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/07.png"
-    ],
-    "title": "合成海报 · 07",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/合成海报/08.png"
-    ],
-    "title": "合成海报 · 08",
-    "category": "合成海报"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/01.png"
-    ],
-    "title": "横幅设计 · 01",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/02.png"
-    ],
-    "title": "横幅设计 · 02",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/03.png"
-    ],
-    "title": "横幅设计 · 03",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/04.png"
-    ],
-    "title": "横幅设计 · 04",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/05.png"
-    ],
-    "title": "横幅设计 · 05",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/06.png"
-    ],
-    "title": "横幅设计 · 06",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/07.png"
-    ],
-    "title": "横幅设计 · 07",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/横幅设计/08.png"
-    ],
-    "title": "横幅设计 · 08",
-    "category": "横幅设计"
-  },
-  {
-    "images": [
-      "portfolio/IP设计/0bc5e194-bcea-437e-985b-367853a546f8.png"
-    ],
-    "title": "IP 角色设计 · 01",
-    "category": "IP 角色设计"
-  },
-  {
-    "images": [
-      "portfolio/IP设计/5cc66383-3834-43a1-9e93-83daa1a9a718.png"
-    ],
-    "title": "IP 角色设计 · 02",
-    "category": "IP 角色设计"
-  },
-  {
-    "images": [
-      "portfolio/IP设计/b230c677-9ed7-4d3b-8deb-33eebaa88062.png"
-    ],
-    "title": "IP 角色设计 · 03",
-    "category": "IP 角色设计"
-  },
-  {
-    "images": [
-      "portfolio/IP设计/b69f9ed1-35aa-4eea-9d93-360ec05ac5bb.png"
-    ],
-    "title": "IP 角色设计 · 04",
-    "category": "IP 角色设计"
-  },
-  {
-    "images": [
-      "portfolio/brand-01.jpg",
-      "portfolio/brand-02.jpg",
-      "portfolio/brand-03.jpg",
-      "portfolio/brand-04.jpg",
-      "portfolio/brand-05.jpg",
-      "portfolio/brand-06.jpg",
-      "portfolio/brand-07.jpg",
-      "portfolio/brand-08.jpg",
-      "portfolio/brand-09.jpg",
-      "portfolio/brand-10.jpg",
-      "portfolio/brand-11.jpg",
-      "portfolio/brand-12.jpg",
-      "portfolio/brand-13.jpg",
-      "portfolio/brand-14.jpg",
-      "portfolio/brand-15.jpg",
-      "portfolio/brand-16.jpg",
-      "portfolio/brand-17.jpg",
-      "portfolio/brand-18.jpg"
-    ],
-    "title": "Pudgy · 宠物食品包装",
-    "cover": "portfolio/brand-06.jpg",
-    "category": "品牌设计"
-  }
-];
-const $=q=>document.querySelector(q), el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text||''});
-const pages=['home','about','portfolio','contact'], keys=new Set(), folders=[];
-const nav=name=>location.hash='/'+name;
-for(const [i,[name,title,color]] of [['about','关于我','#68adfc'],['portfolio','作品','#ffbd96'],['contact','联系','#ffd15b']].entries()){
- const b=el('button');b.className='folder';b.style.left=[22,50,78][i]+'%';b.style.top=[49,65,49][i]+'%';
- b.innerHTML='';const art=el('span');art.className='art';art.style.setProperty('--art','url("portfolio/'+name+'-folder.png")');art.style.setProperty('--fill-art','url(portfolio/'+name+'-fill.png)');b.append(art,el("span",title),document.createTextNode(['About Me','Portfolio','Contact Me'][i]));b.setAttribute('aria-label',title);b.style.color=['#397acc','#cc610f','#ac7400'][i];b.style.left=[28,50,72][i]+'%';b.style.top=[57,69,57][i]+'%';b.onclick=()=>nav(name);$('#home').append(b);folders.push({b,name,fill:0});
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AIGC 个人作品集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="https://storage.getlayers.ai/assets/prisma-164a6483c4/nippo-medium.woff2" as="font" type="font/woff2" crossorigin>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.172.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.172.0/examples/jsm/"
+} }
+</script>
+<style> @font-face {
+  font-family: "Nippo";
+  src: url("https://storage.getlayers.ai/assets/prisma-164a6483c4/nippo-medium.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
 }
-const rover=$('.robot');let x,y,last=0,facing=1,route='',lock=false;
-let mouse=null;
-$('#home').addEventListener('pointermove',event=>{
- if(event.pointerType==='mouse')mouse={x:event.clientX,y:event.clientY};
+:root {
+  --hero-unit: calc(100vw / 1400);         /* 1 hu = one Figma-frame pixel at a 1400 px viewport */
+  --ink: #ffffff;
+  --menu-surface: rgba(11, 4, 3, 0.8);     /* #0b0403 at 80 % */
+  --peach: #ffbe98;
+  --ground: radial-gradient(95% 80% at 50% 112%, #f6dc8a 0%, #c1390b 58%, #010000 100%);
+  --ease-entrance: cubic-bezier(0.2, 0, 0, 1);
+  --font-sans: "Onest", system-ui, sans-serif;
+  --font-display: "Nippo", "Onest", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* adaptive root size: 1rem = 16 px at the base width of each range */
+html { font-size: 16px; }
+@media (max-width: 1920px) { html { font-size: 0.833333vw; } }
+@media (max-width: 1440px) { html { font-size: 1.111111vw; } }
+@media (max-width: 1024px) { html { font-size: 1.5625vw; } }
+@media (max-width: 640px)  { html { font-size: 4.444444vw; } }
+/* above 1920 px: JS sets html font-size to 16 × (1 + 0.6666 × (innerWidth − 1920) / 1920) px on resize */
+body {
+  background: #ffffff; color: #171717; font-family: var(--font-sans);
+  display: flex; flex-direction: column; align-items: center; justify-content: safe center;
+  height: 100vh; width: 100vw; overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+main { min-height: 100lvh; width: 100%; }
+a { color: inherit; }
+button { background: none; border: 0; cursor: pointer; color: inherit; }
+
+.hero { position: relative; height: 100lvh; width: 100%; overflow: hidden; background: var(--ground); }
+.scene-box, .scene-host, .scene-cover { position: absolute; inset: 0; }
+.scene-host canvas { display: block; width: 100%; height: 100%; }
+.scene-cover { pointer-events: none; background: var(--ground); }
+.scene-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-ui { position: absolute; inset: 0; z-index: 10; pointer-events: none; font-family: var(--font-sans); color: var(--ink); }
+
+.logo { pointer-events: auto; position: absolute; left: 1rem; top: 1rem; display: flex; align-items: center; gap: .5rem; text-decoration: none; }
+.logo img { width: .875rem; height: .875rem; }
+.logo span { font-size: .875rem; font-weight: 500; line-height: normal; letter-spacing: .04em; }
+
+.burger { pointer-events: auto; position: absolute; right: 1rem; top: 1rem; display: flex; }
+.burger img { height: .75rem; width: 2.125rem; }
+
+h1 { position: absolute; left: 1rem; top: 5rem; display: flex; flex-direction: column; align-items: flex-start;
+     font-size: 12.4vw; font-weight: 400; text-transform: uppercase; line-height: .9; letter-spacing: -0.03em; }
+.line { display: block; width: fit-content; white-space: nowrap;
+        margin: -0.5em -0.3em -0.5em calc(var(--indent) / 64 * 1em - 0.3em);   /* room for the mask, taken back */
+        padding: .5em .3em; }
+.fade-left  { mask-image: linear-gradient(to right, rgba(255,255,255,.5), #fff); }
+.fade-right { mask-image: linear-gradient(to right, #fff, rgba(255,255,255,.5)); }
+
+nav.primary { pointer-events: auto; position: absolute; display: none; }
+nav.primary ul { list-style: none; display: flex; flex-direction: column; gap: .25rem; line-height: normal; }
+nav.primary a { white-space: nowrap; line-height: normal; color: rgba(255,255,255,.9);
+  text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font;
+  transition: opacity 150ms var(--ease-entrance); }
+nav.primary a:hover, nav.primary a:focus-visible { opacity: .7; }
+
+.caption { position: absolute; right: 1rem; top: calc(6.5rem + 44.64vw); width: 64%;
+  display: flex; flex-wrap: wrap; justify-content: space-between; text-align: justify;
+  font-size: .8125rem; line-height: 1.3; }
+.caption::after { content: ""; flex: auto; }   /* keeps the last line left while space-between justifies the others */
+
+.guide-rule { visibility: hidden; position: absolute; left: 0; right: 0; top: 62%; height: 1px; width: 100%; }
+.wm { visibility: hidden; position: absolute; bottom: -0.036em; white-space: nowrap; user-select: none;
+      font-family: var(--font-display); font-weight: 500; font-size: 26vw; line-height: 1; letter-spacing: -0.05em; }
+.wm-left  { left: .5rem; }   .wm-right { right: .5rem; }      /* the right one is anchored by its RIGHT edge */
+
+.preloader { position: fixed; left: 0; right: 0; top: 0; z-index: 200; height: 100lvh; background: #000; color: #fff; will-change: transform; }
+.pl-inner { position: relative; display: flex; height: 100dvh; flex-direction: column; align-items: center; justify-content: space-between;
+            padding-top: 1rem; padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+.pl-logo { display: flex; align-items: center; gap: .5rem; }
+.pl-logo img { width: .875rem; height: .875rem; }
+.pl-logo span { font-size: .875rem; font-weight: 500; line-height: normal; letter-spacing: .04em; }
+.pl-icons { position: absolute; inset: 0; margin: auto; width: 10rem; height: 10rem; color: var(--peach); }
+.pl-icons svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pl-count { position: relative; font-family: var(--font-display); font-size: 14vw; line-height: .8; font-variant-numeric: tabular-nums; }
+.pl-hold { visibility: hidden; }
+.pl-num { position: absolute; inset: 0; text-align: center; }
+
+.menu-sheet { position: fixed; left: 0; right: 0; top: 0; z-index: 100; height: 100dvh; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--menu-surface); backdrop-filter: blur(40px); -webkit-backdrop-filter: blur(40px);
+  padding-bottom: env(safe-area-inset-bottom); font-family: var(--font-sans); color: #fff; visibility: hidden; }
+.menu-sheet .logo { pointer-events: auto; }         /* same placement as the hero logo, all breakpoints */
+.menu-close { position: absolute; right: 1rem; top: 1rem; display: flex; align-items: center; justify-content: center; height: .75rem; width: 2.125rem; }
+.menu-close span { display: flex; }  .menu-close img { width: .875rem; height: .875rem; }
+.menu-nav { display: flex; min-height: 100%; flex-direction: column; justify-content: space-between; gap: 3rem; padding: 7rem 1rem 2.5rem; }
+.menu-nav ol { list-style: none; display: flex; flex-direction: column; }
+.menu-nav li { border-top: 1px solid rgba(255,255,255,.2); }   .menu-nav li:last-child { border-bottom: 1px solid rgba(255,255,255,.2); }
+.menu-nav ol a { display: flex; align-items: baseline; gap: 1rem; padding: .75rem 0; text-decoration: none; }
+.num { width: 1.5rem; font-size: .75rem; font-variant-numeric: tabular-nums; color: rgba(255,255,255,.5); }
+.big { font-family: var(--font-display); font-weight: 500; font-size: 11vw; text-transform: uppercase; line-height: .95; letter-spacing: -0.02em;
+       transition: opacity 250ms var(--ease-entrance), translate 250ms var(--ease-entrance); }
+.menu-nav ol a:hover .big, .menu-nav ol a:focus-visible .big { translate: .5rem 0; opacity: .7; }
+.menu-small { list-style: none; display: flex; flex-direction: column; gap: .5rem; line-height: normal; }
+.menu-small a { font-size: 1rem; text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font;
+                transition: opacity 150ms var(--ease-entrance); }
+.menu-small a:hover, .menu-small a:focus-visible { opacity: .7; }
+
+@media(min-width:48rem){.logo{left:2rem;top:1.5rem}.burger,.menu-close{right:2rem;top:1.5rem}h1{left:2rem;top:6rem;font-size:7.6vw}nav.primary{display:flex;justify-content:flex-start;column-gap:1.5em;right:2rem;top:calc(5.766rem + .456vw);width:32%;font-size:.9375rem}.caption{right:2rem;top:auto;bottom:calc(100% - 6rem - 27.36vw);width:32%;font-size:.9375rem}.guide-rule{top:57%}}
+@media(orientation:landscape) and (max-height:31.99rem) and (max-width:63.99rem){h1{left:1.5rem;top:3.5rem;font-size:11vh}nav.primary{display:none}.caption{left:1.5rem;bottom:auto;top:calc(4.5rem + 39.6vh);width:37%}.wm{font-size:30vh}.guide-rule{top:60%}}
+@media(min-width:64rem) and (orientation:landscape){.logo{left:calc(20 * var(--hero-unit));top:calc(20 * var(--hero-unit));gap:calc(8 * var(--hero-unit))}.logo img{width:calc(14 * var(--hero-unit));height:calc(14 * var(--hero-unit))}.logo span{font-size:calc(15 * var(--hero-unit))}.burger,.menu-close{right:calc(20 * var(--hero-unit));top:calc(20 * var(--hero-unit))}.burger img{width:calc(34 * var(--hero-unit));height:calc(12 * var(--hero-unit))}h1{left:calc(20 * var(--hero-unit));top:calc(100 * var(--hero-unit));font-size:calc(64 * var(--hero-unit))}nav.primary,.caption{left:calc(1095 * var(--hero-unit));right:auto;width:calc(285 * var(--hero-unit));font-size:calc(16 * var(--hero-unit))}nav.primary{top:calc(100 * var(--hero-unit))}nav.primary ul{gap:calc(5 * var(--hero-unit))}.caption{top:calc(268 * var(--hero-unit));bottom:auto}.wm{font-size:calc(280 * var(--hero-unit))}.wm-left{left:calc(10 * var(--hero-unit))}.wm-right{right:calc(24.5 * var(--hero-unit))}.guide-rule{top:calc(50% + 52 * var(--hero-unit))}}
+@media(min-width:64rem){.menu-nav{flex-direction:row;align-items:flex-end;padding:calc(140 * var(--hero-unit)) calc(20 * var(--hero-unit)) calc(60 * var(--hero-unit))}.big{font-size:calc(88 * var(--hero-unit))}.menu-small{width:calc(285 * var(--hero-unit))}.menu-nav ol a{gap:calc(28 * var(--hero-unit));padding:calc(14 * var(--hero-unit)) 0}.pl-icons{width:calc(240 * var(--hero-unit));height:calc(240 * var(--hero-unit))}.pl-count{font-size:calc(64 * var(--hero-unit))}}
+.word{display:inline-block}.caption{column-gap:.27em}.menu-small li{border:0}.menu-sheet{clip-path:circle(0 at var(--mx,98%) var(--my,3%))}.pl-icons svg{opacity:0}.pl-icons svg:first-child{opacity:1}
+ </style>
+</head>
+<body><main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scene-box">
+      <div class="scene-host"></div>          <!-- the scene appends its canvas here -->
+      <div class="scene-cover"></div>         <!-- ground-coloured cover, faded off after frame 1 -->
+    </div>
+    <div class="hero-ui"><a class="logo" href="index.html"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2014%2014%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M2%202L7%207M7%207L12%2012M7%207L12%202M7%207L2%2012%22%20stroke%3D%22white%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E"><span>AIGC PORTFOLIO</span></a><button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2034%2012%22%20fill%3D%22none%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%201.5H33M1%2010.5H33%22%20stroke%3D%22white%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E"></button><h1 id="hero-title"><span class="line fade-left" style="--indent:177">AIGC</span><span class="line fade-right" style="--indent:0">DESIGN</span><span class="line fade-left" style="--indent:51">&amp; MOVING</span><span class="line fade-right" style="--indent:0">IMAGE</span></h1><nav class="primary" aria-label="作品集分类"><ul><li><a href="design/index.html">设计类</a></li><li><a href="video/index.html">视频类</a><a href="app/index.html">APP作品</a></li></ul><ul><li><a href="about/index.html">个人介绍</a></li><li><a href="contact/index.html">联系方式</a></li></ul></nav><p class="caption">个人求职作品集 · 设计与动态影像</p><img class="guide-rule" data-scene-paint="image" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221400%22%20height%3D%221%22%20viewBox%3D%220%200%201400%201%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%200.5H1400%22%20stroke%3D%22white%22%20stroke-opacity%3D%220.4%22/%3E%3C/svg%3E" alt="" width="1400" height="1">
+<span class="wm wm-left"  aria-hidden="true" data-scene-paint="fade-down">AI</span>
+<span class="wm wm-right" aria-hidden="true" data-scene-paint="fade-up">GC</span>
+</div>
+  </section>
+</main><div id="menu" class="menu-sheet" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <a class="logo" href="index.html"><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2014%2014%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M2%202L7%207M7%207L12%2012M7%207L12%202M7%207L2%2012%22%20stroke%3D%22white%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E"><span>AIGC PORTFOLIO</span></a>
+  <button class="menu-close" aria-label="Close menu"><span><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2014%2014%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M2%202L7%207M7%207L12%2012M7%207L12%202M7%207L2%2012%22%20stroke%3D%22white%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E" alt=""></span></button>
+  <nav aria-label="Menu" class="menu-nav">
+    <ol><li><a href="design/index.html"><span class="num">01</span><span class="big">设计类</span></a></li><li><a href="video/index.html"><span class="num">02</span><span class="big">视频类</span></a></li><li><a href="about/index.html"><span class="num">03</span><span class="big">个人介绍</span></a></li><li><a href="contact/index.html"><span class="num">04</span><span class="big">联系方式</span></a></li></ol>
+    
+  </nav>
+</div>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-inner">
+    <div class="pl-logo"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2014%2014%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M2%202L7%207M7%207L12%2012M7%207L12%202M7%207L2%2012%22%20stroke%3D%22white%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E" alt=""><span>AIGC PORTFOLIO</span></div>
+    <div class="pl-icons"><svg viewBox="-.32 -.32 .64 .64" fill="none" stroke="currentColor" stroke-width=".016" stroke-linejoin="round" stroke-linecap="round"><path d="M0.252"/></svg><svg viewBox="-.32 -.32 .64 .64" fill="none" stroke="currentColor" stroke-width=".016" stroke-linejoin="round" stroke-linecap="round"><path d="M0.0425"/></svg><svg viewBox="-.32 -.32 .64 .64" fill="none" stroke="currentColor" stroke-width=".016" stroke-linejoin="round" stroke-linecap="round"><path d="M-0.2316"/></svg><svg viewBox="-.32 -.32 .64 .64" fill="none" stroke="currentColor" stroke-width=".016" stroke-linejoin="round" stroke-linecap="round"><path d="M-0.1991"/></svg><svg viewBox="-.32 -.32 .64 .64" fill="none" stroke="currentColor" stroke-width=".016" stroke-linejoin="round" stroke-linecap="round"><path d="M0.0536"/></svg><svg viewBox="-.32 -.32 .64 .64" fill="none" stroke="currentColor" stroke-width=".016" stroke-linejoin="round" stroke-linecap="round"><path d="M-0.2402"/></svg></div>
+    <div class="pl-count"><span class="pl-hold">000</span><span class="pl-num">000</span></div>
+  </div>
+</div>
+<noscript><style>.preloader{display:none}</style></noscript>
+<script type="module">
+const $=s=>document.querySelector(s), host=$('.scene-host'), motionOff=matchMedia('(prefers-reduced-motion:reduce)').matches, cover={covered:false};
+let ready=false,holding=true;
+const animate=(el,frames,ms,delay=0)=>el.animate(frames,{duration:motionOff?1:ms,delay:motionOff?0:delay,easing:'cubic-bezier(.2,0,0,1)',fill:'both'});
+const start=performance.now(),icons=[...document.querySelectorAll('.pl-icons svg')];
+let icon=-1;
+function loader(now){const elapsed=now-start,i=Math.floor(elapsed/620)%6;if(i!==icon){icons.forEach((el,j)=>el.style.opacity=j===i?1:0);animate(icons[i],[{transform:'rotate(-85deg) scale(.8)'},{transform:'none'}],450);icon=i}
+const done=elapsed>=1000&&ready||elapsed>=4500;$('.pl-num').textContent=String(done?100:Math.min(99,Math.floor(100*(1-Math.exp(-Math.floor(elapsed/120)*.27))))).padStart(3,'0');
+if(!done)return requestAnimationFrame(loader);setTimeout(()=>{animate($('.pl-inner'),[{transform:'none',opacity:1},{transform:'translateY(-5vh)',opacity:0}],350);setTimeout(()=>{holding=false;animate($('.preloader'),[{transform:'none'},{transform:'translateY(-101%)'}],850).finished.then(()=>$('.preloader').remove());document.querySelectorAll('.word').forEach(el=>animate(el,[{opacity:0,filter:'blur(10px)',transform:'translateY(28px)'},{opacity:1,filter:'blur(0)',transform:'none'}],680,+el.dataset.delay))},200)},160)}
+let wi=0;document.querySelectorAll('.line,.caption').forEach(el=>{const caption=el.matches('.caption');el.replaceChildren(...el.textContent.split(' ').flatMap((w,i)=>{const s=document.createElement('span');s.className='word';s.textContent=w;s.dataset.delay=caption?450+i*44:650+wi++*88;return [s,document.createTextNode(' ')]}))});requestAnimationFrame(loader);
+const sheet=$('#menu'),button=$('.burger');let opened=false,menuAnim;
+function toggle(open){opened=open;const r=button.getBoundingClientRect(),origin=' at '+(r.left+r.width/2)+'px '+(r.top+r.height/2)+'px)',closed='circle(0px'+origin,full='circle(150vmax'+origin;
+const from=menuAnim?getComputedStyle(sheet).clipPath:closed;menuAnim?.cancel();sheet.style.visibility='visible';sheet.inert=!open;$('main').inert=open;button.setAttribute('aria-expanded',open);cover.covered=false;menuAnim=animate(sheet,[{clipPath:from},{clipPath:open?full:closed}],open?700:450);menuAnim.onfinish=()=>{cover.covered=open;if(!open)sheet.style.visibility='hidden'};if(open){sheet.querySelector('.menu-close').focus();sheet.querySelectorAll('li').forEach((el,i)=>animate(el,[{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],500,140+55*i))}else button.focus()}
+button.onclick=()=>toggle(true);sheet.onclick=e=>{if(e.target.closest('button,a'))toggle(false)};onkeydown=e=>{if(opened&&e.key==='Escape')toggle(false)};
+const scale=()=>document.documentElement.style.fontSize=innerWidth>1920?16*(1+.6666*(innerWidth-1920)/1920)+'px':'';scale();addEventListener('resize',scale);
+function fallback(){host.innerHTML='<img class="scene-still" alt="A scrambled vermilion glass cube above a glowing orb" src="https://storage.getlayers.ai/assets/prisma-164a6483c4/cinnabar-cube.webp">';$('.scene-cover')?.remove();ready=true}
+let tx=0,ty=0,x=0,y=0;function startTilt(){addEventListener('deviceorientation',e=>{tx=Math.tanh((e.gamma||0)/30);ty=Math.tanh((e.beta||0)/40)})}function readTilt(dt){const k=1-Math.exp(-6*dt);x+=(tx-x)*k;y+=(ty-y)*k;return {x,y}}
+try{
+const [THREE,{RectAreaLightUniformsLib},{mergeGeometries},{RoundedBoxGeometry}]=await Promise.all([import("three"),import("three/addons/lights/RectAreaLightUniformsLib.js"),import("three/addons/utils/BufferGeometryUtils.js"),import("three/addons/geometries/RoundedBoxGeometry.js")]);
+const vertexShader="// vertex\nvarying vec2 vUv;\nvoid main() {\n  vUv = uv;\n  gl_Position = vec4(position.xy, 1.0, 1.0); // full screen, at the far plane\n}\n";const fragmentShader="// fragment\nvarying vec2 vUv;\nuniform float uTime;\nuniform float uAspect;\nuniform vec2 uCenter;      // orb centre, offset from screen centre (min-side units, +y up)\nuniform float uRadius;     // orb radius (min-side units)\nuniform float uIntensity;  // orb brightness\nuniform float uBlack;      // brightness left in the corners (0 = black)\nuniform float uVignette;   // vignette reach (smaller = more black)\nuniform float uPlume;      // haze strength over the orb\nuniform float uBreathe;    // radius breathing amplitude\nuniform float uDrift;      // centre wander (\u00d7 base)\nuniform float uSpeed;      // animation speed\nuniform float uGrain;      // film grain strength (output space)\nuniform float uGrainSize;  // grain cell, device pixels\nuniform float uGrainSeed;  // changes per grain frame (flicker), constant when still\nuniform sampler2D uWordmark; // white letters, alpha = coverage \u00d7 the frame's fade\nuniform vec3 uCore;\nuniform vec3 uMid;\nuniform vec3 uRim;\nuniform vec3 uField;\nuniform vec3 uVoid;\n\nfloat hash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }\n\nvoid main() {\n  // aspect-correct space, 1 unit = the screen's shorter side\n  vec2 s = uAspect >= 1.0 ? vec2(uAspect, 1.0) : vec2(1.0, 1.0 / uAspect);\n  vec2 p = (vUv - 0.5) * s;\n\n  // slow breathing + drift\n  float t = uTime * uSpeed;\n  vec2 c = uCenter + uDrift * vec2(sin(t * 0.13) * 0.025, sin(t * 0.17 + 1.3) * 0.018);\n  float R = uRadius * (1.0 + uBreathe * sin(t * 0.23));\n  vec2 q = p - c;\n  float len = max(length(q), 1e-4);\n  float d = len / R;          // 1.0 = the limb\n  float up = q.y / len;       // -1 at the bottom of the orb, +1 at the top\n\n  // the limb: a crisp arc along the bottom, melting away over the top\n  float top = smoothstep(-0.25, 0.9, up);\n  float soft = mix(0.012, 1.1, top);\n  float disc = 1.0 - smoothstep(1.0 - soft * 0.55, 1.0 + soft * 0.45, d);\n\n  // inside: a yellow heart warming to orange toward the edge, and toward\n  // red-orange where the top melts into the haze\n  vec3 inside = mix(uCore, uMid, smoothstep(0.1, 1.0, d + 0.35 * max(up, 0.0)));\n  inside = mix(inside, uField * 1.6, top * smoothstep(0.45, 1.15, d));\n  inside *= uIntensity;\n\n  // above: the orange-red haze the orb bleeds into, rising as a plume and\n  // falling off into the void\n  float plume = exp(-max(d - 0.8, 0.0) * 2.0) * smoothstep(0.05, 0.9, up);\n  vec3 col = mix(uVoid, uField * 1.3, clamp(plume * 0.9 * uPlume, 0.0, 1.0));\n\n  // a thin red glow hugging the crisp lower limb\n  float rim = exp(-abs(d - 1.0) * 22.0) * (1.0 - smoothstep(-0.2, 0.4, up));\n  col += uRim * rim * 0.6;\n\n  col = mix(col, inside, disc);\n\n  // more black: the vignette sits a little high, so the sides and the\n  // bottom fall to the void while the haze above the orb stays lit\n  float v = smoothstep(uVignette, 0.25 * uVignette, length((p - c - vec2(0.0, 0.04)) * vec2(0.95, 0.9)));\n  col = mix(uVoid, col, mix(uBlack, 1.0, v));\n\n  // an invisible dither against banding in the long gradients \u2014 always on\n  col += (hash(vUv * 1024.0 + fract(t * 7.0)) - 0.5) / 255.0;\n\n  gl_FragColor = vec4(col, 1.0);\n  #include <tonemapping_fragment>\n  #include <colorspace_fragment>\n\n  // film grain, in output space so it reads the same in the darks and the glow\n  vec2 cell = floor(gl_FragCoord.xy / max(uGrainSize, 1.0));\n  gl_FragColor.rgb += (hash(cell + uGrainSeed) - 0.5) * uGrain;\n\n  // the wordmark, last and in plain white \u2014 over the orb, under the cube\n  float wm = texture2D(uWordmark, vUv).a;\n  gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(1.0), wm);\n}\n";
+const CONFIG = {
+  // backdrop orb
+  orbCore: "#ffe46b", orbMid: "#f5901e", orbRim: "#d92a0a", orbField: "#b8240b", orbVoid: "#040203",
+  orbX: 0, orbY: -0.875, orbPortraitSink: 1.5, orbPortraitSinkMax: 0.6, orbRadius: 0.8, orbIntensity: 3.57,
+  orbBlack: 0, orbVignette: 1.12, orbPlume: 1.49, orbBreathe: 0.23, orbDrift: 0, orbSpeed: 4.36,
+  orbGrain: 0.05, orbGrainSize: 1.1, orbGrainFlicker: 0,
+  exposure: 1.2,
+  // glass
+  glassColor: "#ffffff", bodyColor: "#df3011", bodyDepth: 6.22, hueSpread: 0, ior: 1.747, thickness: 3.21,
+  dispersion: 7.05, roughness: 0.3, frostShare: 1, frostRough: 0.365, specular: 1.22, envIntensity: 2.41,
+  cornerR: 0.15, glassGrain: 0, glassGrainSize: 1, glassGrainFlicker: 0, glassSandblast: 0.11,
+  // face symbols
+  iconColor: "#ffffff", iconSize: 0.27, iconStroke: 0.018, iconCorner: 0.07, iconGlow: 0.08, iconRough: 0.25,
+  // studio
+  keyColor: "#fff0de", keyPower: 6.0, rimColor: "#ffe2c4", rimPower: 5.0, bounceColor: "#ff6a3a", bouncePower: 1.4, areaLights: 2.5,
+  chargeColor: "#ff7a2e",
+  // geometry + mechanism
+  unit: 1.0, gap: 0.06, seed: 7, scrambleTurns: 24,
+  turnStiffness: 70, turnDamping: 0.55, turnWindup: 1.1, turnPause: 0.35,
+  // motion
+  yaw: 0.62, pitch: 0.42, autoSpin: 0.12, tiltAmp: 0.05, parallax: 0.35, parallaxEase: 0.04, restTime: 0,
+  pulseGlow: 0.0, pulseSpeed: 1.6, pulseScale: 0.5, pulseBreathe: 0.05,
+  hoverRadius: 1.8, hoverGlow: 0.4, hoverLift: 0.18,
+  burstStrength: 9.0, burstSpin: 6.0, springK: 26, springDamp: 4.2,
+  // intro assembly
+  assembleFar: 5.5, assembleSpread: 0.6, assembleStagger: 0.6, assembleK: 15, assembleSpin: 2.6,
+  assembleShrink: 0.45, assembleSwirl: -1.5, assembleRest: 0.6,
+  // camera
+  fov: 33, camDist: 12.5, camHeight: 2.2, portraitDrop: 1.4, frameAspect: 1400 / 800, portraitZoom: 1.2, squatShift: 1.9,
+  // budget
+  maxDpr: 1.5, transmissionScale: 0.5, maxStepS: 1 / 30, coveredKeepAliveS: 0.5,
+};
+const grainSeed = (t, flicker) => (flicker > 0 ? (Math.floor(t * 24 * flicker) % 997) * 1.618 : 0);
+
+const MAX_FRAME_DT = 0.1;
+const perFrame = (k, dt) => 1 - Math.pow(1 - k, Math.max(0, dt) * 60);
+function createFrameClock() {
+  let last = -1;
+  return {
+    tick(now) { const dt = last < 0 ? 0 : Math.min(MAX_FRAME_DT, (now - last) / 1000); last = now; return { dt: Math.max(0, dt) }; },
+    reset() { last = -1; },
+  };
+}
+// desktop only: draw at most every 12.5 ms (a 120 Hz panel draws every other tick); never on phones
+function createDrawGate(enabled, intervalMs = 12.5) {
+  let since = Infinity;
+  return {
+    shouldDraw(dt) { if (!enabled) return true; since += dt * 1000; if (since < intervalMs) return false; since = 0; return true; },
+    force() { since = Infinity; },
+  };
+}
+
+function createBackdrop() {
+  const u = {
+    uTime: { value: 0 }, uAspect: { value: 1 },
+    uCenter: { value: new THREE.Vector2(CONFIG.orbX, CONFIG.orbY) }, uRadius: { value: CONFIG.orbRadius },
+    uIntensity: { value: CONFIG.orbIntensity }, uBlack: { value: CONFIG.orbBlack }, uVignette: { value: CONFIG.orbVignette },
+    uPlume: { value: CONFIG.orbPlume }, uBreathe: { value: CONFIG.orbBreathe }, uDrift: { value: CONFIG.orbDrift },
+    uSpeed: { value: CONFIG.orbSpeed },
+    uCore: { value: new THREE.Color(CONFIG.orbCore) }, uMid: { value: new THREE.Color(CONFIG.orbMid) },
+    uRim: { value: new THREE.Color(CONFIG.orbRim) }, uField: { value: new THREE.Color(CONFIG.orbField) },
+    uVoid: { value: new THREE.Color(CONFIG.orbVoid) },          // THREE.Color converts the sRGB hex to linear
+    uGrain: { value: CONFIG.orbGrain }, uGrainSize: { value: CONFIG.orbGrainSize }, uGrainSeed: { value: 0 },
+    uWordmark: { value: null },
+  };
+  // the wordmark layer: a 2D canvas at the drawing-buffer size, sampled as alpha
+  const wmCanvas = document.createElement("canvas");
+  wmCanvas.width = wmCanvas.height = 2;
+  const wmCtx = wmCanvas.getContext("2d");
+  const wmTexture = new THREE.CanvasTexture(wmCanvas);
+  wmTexture.generateMipmaps = false;
+  wmTexture.minFilter = THREE.LinearFilter;
+  wmTexture.magFilter = THREE.LinearFilter;
+  u.uWordmark.value = wmTexture;
+  // portrait: sink the orb with the screen's extra height below centre, so the bottom keeps the darker rim
+  let sink = 0;
+  const place = () => u.uCenter.value.setY(CONFIG.orbY - sink);
+
+  const material = new THREE.ShaderMaterial({ vertexShader, fragmentShader, uniforms: u, depthTest: false, depthWrite: false });
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), material);
+  mesh.frustumCulled = false;   // its vertices are clip space
+  mesh.renderOrder = -1000;     // first, under everything
+  return {
+    mesh,
+    update(t) { u.uTime.value = t; u.uGrainSeed.value = grainSeed(t, CONFIG.orbGrainFlicker); },
+    setAspect(aspect) {
+      u.uAspect.value = aspect;
+      sink = aspect < 1 ? Math.min(CONFIG.orbPortraitSinkMax, (0.5 / aspect - 0.5) * CONFIG.orbPortraitSink) : 0;
+      place();
+    },
+    drawWordmark(items, width, height, dpr, letter) {
+      const w = Math.max(2, Math.round(width * dpr)), h = Math.max(2, Math.round(height * dpr));
+      if (wmCanvas.width !== w || wmCanvas.height !== h) { wmCanvas.width = w; wmCanvas.height = h; wmTexture.dispose(); }
+      paintWordmark(wmCtx, items, dpr, letter);
+      wmTexture.needsUpdate = true;
+    },
+    dispose() { mesh.geometry.dispose(); material.dispose(); wmTexture.dispose(); },
+  };
+}
+
+function measureWordmark(root, frame) {
+  const items = [];
+  for (const el of root.querySelectorAll("[data-scene-paint]")) {
+    const r = el.getBoundingClientRect();
+    const box = { x: r.left - frame.left, top: r.top - frame.top, width: r.width, height: r.height };
+    if (el instanceof HTMLImageElement) { if (el.complete && el.naturalWidth > 0) items.push({ kind: "image", image: el, ...box }); continue; }
+    const text = el.textContent ?? ""; if (!text) continue;
+    const cs = getComputedStyle(el); const size = parseFloat(cs.fontSize);
+    items.push({
+      kind: "text", text, font: `${cs.fontStyle} ${cs.fontWeight} ${size}px ${cs.fontFamily}`, size,
+      letterSpacing: cs.letterSpacing === "normal" ? 0 : parseFloat(cs.letterSpacing),
+      lineHeight: cs.lineHeight === "normal" ? size * 1.2 : parseFloat(cs.lineHeight),
+      fade: el.dataset.scenePaint === "fade-up" ? "up" : "down", ...box,
+    });
+  }
+  return items;
+}
+const wordmarkAssetsReady = (root, items) => Promise.all([
+  ...items.flatMap((i) => (i.kind === "text" ? [document.fonts.load(i.font, i.text)] : [])),
+  ...[...root.querySelectorAll("img[data-scene-paint]")].map((img) => img.decode().catch(() => undefined)),
+]);
+const SOLID = "rgba(255, 255, 255, 1)", FADED = "rgba(255, 255, 255, 0.2)";
+
+function paintText(ctx, item, dpr, nativeSpacing, letter) {
+  ctx.font = item.font;
+  if (nativeSpacing) ctx.letterSpacing = "0px";          // letters are placed one by one; spacing added by hand
+  const m = ctx.measureText(item.text);
+  const ascent = m.fontBoundingBoxAscent, descent = m.fontBoundingBoxDescent;
+  const baseline = item.top + (item.lineHeight - (ascent + descent)) / 2 + ascent;   // CSS half-leading
+  const g = ctx.createLinearGradient(0, item.top, 0, item.top + item.height);      // fixed to the guide's box
+  g.addColorStop(0, item.fade === "down" ? SOLID : FADED);
+  g.addColorStop(1, item.fade === "down" ? FADED : SOLID);
+  ctx.fillStyle = g;
+  let prefix = "";
+  [...item.text].forEach((ch, i) => {
+    const left = item.x + ctx.measureText(prefix).width + i * item.letterSpacing;   // each letter in its fixed CSS slot
+    prefix += ch;
+    const show = letter ? letter(left + ctx.measureText(ch).width / 2) : null;
+    if (!show) { ctx.fillText(ch, left, baseline); return; }
+    if (show.alpha <= 0) return;
+    ctx.globalAlpha = Math.min(1, show.alpha);
+    const blur = show.blur * item.size * dpr;            // canvas blur radii are in bitmap pixels
+    if (blur > 0.25) ctx.filter = `blur(${blur.toFixed(2)}px)`;
+    ctx.fillText(ch, left, baseline + show.rise * item.size);
+    ctx.filter = "none";
+  });
+  ctx.globalAlpha = 1;
+}
+function paintWordmark(ctx, items, dpr, letter) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.textBaseline = "alphabetic";
+  const nativeSpacing = typeof ctx.letterSpacing === "string";
+  for (const item of items) {
+    if (item.kind === "image") ctx.drawImage(item.image, item.x, item.top, item.width, item.height);
+    else paintText(ctx, item, dpr, nativeSpacing, letter);
+  }
+}
+
+function createWordmarkRise() {
+  const WAVE = 0.5, OMEGA = 6.5, RUN = 1.3, RISE = 0.7, BLUR = 0.12, FADE = 0.55;
+  const AT_REST = { alpha: 1, rise: 0, blur: 0 }, HIDDEN = { alpha: 0, rise: 0, blur: 0 };
+  let t = 0, started = false, active = true, width = 1;
+  return {
+    get active() { return active; }, get started() { return started; },
+    start() { started = true; },
+    setWidth(w) { width = Math.max(1, w); },
+    step(dt) { if (!active || !started) return false; t += dt; if (t > WAVE + RUN) active = false; return true; },
+    letter(cx) {
+      if (!active) return AT_REST;
+      if (!started) return HIDDEN;
+      const off = Math.min(1, Math.abs(cx - width / 2) / (width / 2));   // 0 mid-screen, 1 at the edges
+      const local = t - off * WAVE;
+      if (local <= 0) return HIDDEN;
+      const e = 1 - (1 + OMEGA * local) * Math.exp(-OMEGA * local);
+      const left = 1 - e;
+      return { alpha: Math.min(1, e / FADE), rise: left * RISE, blur: left * BLUR };
+    },
+  };
+}
+
+
+
+function bakeEnvironment(renderer) {
+  const env = new THREE.Scene();
+  env.background = new THREE.Color(0x050203);
+  env.add(new THREE.Mesh(new THREE.BoxGeometry(40, 40, 40), new THREE.MeshBasicMaterial({ color: 0x0a0405, side: THREE.BackSide })));
+  // softbox texture: bright centre falling off to its edges
+  const sc = document.createElement("canvas"); sc.width = sc.height = 128;
+  const sx = sc.getContext("2d");
+  const sg = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
+  sg.addColorStop(0, "#fff"); sg.addColorStop(0.45, "#bbb"); sg.addColorStop(1, "#000");
+  sx.fillStyle = sg; sx.fillRect(0, 0, 128, 128);
+  const soft = new THREE.CanvasTexture(sc);
+  const panel = (w, h, hex, power, pos) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
+      new THREE.MeshBasicMaterial({ color: new THREE.Color(hex).multiplyScalar(power), map: soft, side: THREE.DoubleSide }));
+    m.position.set(...pos); m.lookAt(0, 0, 0); env.add(m);
+  };
+  panel(9, 6, CONFIG.keyColor, CONFIG.keyPower, [-9, 7, 9]);              // key softbox
+  panel(3, 2, CONFIG.keyColor, CONFIG.keyPower * 1.6, [-6, 10, 4]);       // its hot core
+  panel(1.4, 14, CONFIG.rimColor, CONFIG.rimPower, [10, 2, -8]);          // rim strip
+  panel(1.0, 10, CONFIG.rimColor, CONFIG.rimPower * 0.6, [-11, 0, -7]);
+  panel(14, 6, CONFIG.keyColor, CONFIG.keyPower * 0.08, [0, 14, 0]);      // top fill
+  panel(16, 8, CONFIG.bounceColor, CONFIG.bouncePower, [0, -12, 2]);      // floor bounce
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  const target = pmrem.fromScene(env, 0.02);
+  pmrem.dispose();
+  env.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); o.material.dispose(); } });
+  soft.dispose();
+  return target;
+}
+function addStudioLights(scene) {
+  RectAreaLightUniformsLib.init();
+  const key = new THREE.RectAreaLight(CONFIG.keyColor, CONFIG.keyPower * CONFIG.areaLights, 9, 6);
+  key.position.set(-9, 7, 9); key.lookAt(0, 0, 0);
+  const rim = new THREE.RectAreaLight(CONFIG.rimColor, CONFIG.rimPower * CONFIG.areaLights * 2, 1.4, 14);
+  rim.position.set(10, 2, -8); rim.lookAt(0, 0, 0);
+  scene.add(key, rim);
+}
+
+
+
+function roundedLoop(points, radius) {
+  const n = points.length;
+  const corners = points.map((v, i) => {
+    const prev = points[(i - 1 + n) % n], next = points[(i + 1) % n];
+    const toPrev = prev.clone().sub(v), toNext = next.clone().sub(v);
+    const d = Math.min(radius, toPrev.length() / 2, toNext.length() / 2);   // never eat more than half an edge
+    return { a: v.clone().add(toPrev.normalize().multiplyScalar(d)), v, b: v.clone().add(toNext.normalize().multiplyScalar(d)) };
+  });
+  const v3 = (p) => new THREE.Vector3(p.x, p.y, 0);
+  const path = new THREE.CurvePath();
+  corners.forEach((c, i) => {
+    const next = corners[(i + 1) % n];
+    path.add(new THREE.QuadraticBezierCurve3(v3(c.a), v3(c.v), v3(c.b)));
+    path.add(new THREE.LineCurve3(v3(c.b), v3(next.a)));
+  });
+  return path;
+}
+const ring = (count, radius, turn = 0) => Array.from({ length: count }, (_, i) => {
+  const a = Math.PI / 2 + turn + (i * Math.PI * 2) / count;
+  return new THREE.Vector2(Math.cos(a) * radius, Math.sin(a) * radius);
 });
-$('#home').addEventListener('pointerleave',()=>mouse=null);
-function frame(t){const unit=Math.min(3,(t-last)/16.667);last=t;if(route==='home'&&!lock){const held=(a,b)=>+(keys.has(a)||keys.has(b));let dx=held('d','arrowright')-held('a','arrowleft'),dy=held('s','arrowdown')-held('w','arrowup');if(dx||dy)mouse=null;let speed=8;if(mouse){dx=mouse.x-x;dy=mouse.y-y;speed=Math.min(8,Math.hypot(dx,dy)/Math.max(.01,unit));if(speed<.1)dx=dy=0}const len=Math.hypot(dx,dy);if(len){x+=speed*dx/len*unit;y+=speed*dy/len*unit;if(dx)facing=Math.sign(dx)}x=Math.max(32,Math.min($("#home").clientWidth-32,x));y=Math.max(32,Math.min($("#home").clientHeight-32,y));rover.style.left=x+'px';rover.style.top=y+'px';rover.style.transform='translate(-50%,-50%) scaleX('+facing+') translateY('+(len?Math.sin(t/55)*2:0)+'px)';for(const f of folders){const r=f.b.querySelector('.art').getBoundingClientRect(),foot=y+rover.offsetHeight*.2+$("#home").offsetTop;const on=x+$("#home").offsetLeft>r.left&&x+$("#home").offsetLeft<r.right&&foot>r.top&&foot<r.bottom+rover.offsetHeight*.2;f.fill=Math.max(0,Math.min(100,f.fill+(on?(f.fill>90?2:1.5):-.5)*unit));f.b.style.setProperty('--cut',(100-f.fill)+'%');if(f.fill===100){lock=true;setTimeout(()=>{if(route==='home')nav(f.name)},300);break}}}requestAnimationFrame(frame)}
-for(const [symbol,key] of [['▲','arrowup'],['◀','arrowleft'],['▼','arrowdown'],['▶','arrowright']]){const b=el('button',symbol);b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);keys.add(key)};b.onlostpointercapture=()=>keys.delete(key);$('.pad').append(b)}
-onkeydown=e=>{const k=e.key.toLowerCase();if(route==='home'&&['w','a','s','d','arrowup','arrowleft','arrowdown','arrowright'].includes(k)){keys.add(k);e.preventDefault()}};onkeyup=e=>keys.delete(e.key.toLowerCase());onblur=()=>keys.clear();
-const groups={'视频作品':['短剧','短片','TVC','带货种草'],'图片作品':['合成海报','横幅设计','品牌设计','IP 角色设计'],'APP制作作品':['应用']};
-for(const p of videoProjects)p.category=p.tag.includes('短剧')?'短剧':p.tag.includes('短片')?'短片':p.tag==='信息流'?'TVC':'带货种草';
-const projects=[...videoProjects,...designProjects,{category:'应用',title:'人生有格 · LIFE IN WEEKS',url:'https://landessreitzel228-byte.github.io/life-progress-site/'}];let list=[],index=0;
-function choices(q,names,current,select){$(q).replaceChildren(...names.map(n=>{const b=el('button',n);if(n==='TVC')b.prepend(Object.assign(el('span','广告片'),{className:'zh'}));b.setAttribute('aria-pressed',n===current);b.onclick=()=>select(n);return b}))}
-function filter(type,category){document.getElementById({'视频作品':'video-works','图片作品':'image-works','APP制作作品':'app-works'}[type]).scrollIntoView({behavior:'smooth'});}
-function renderAllWorks(){
- const container=$('.stack');container.className='works-sections';container.replaceChildren();
- const ids=['video-works','image-works','app-works'];
- Object.entries(groups).forEach(([type,categories],i)=>{
-  const section=el('section');section.id=ids[i];section.className='work-section';section.append(el('h2',type));if(type==='视频作品'||type==='图片作品'){const nav=el('div');nav.className='choices category-nav';nav.setAttribute('aria-label','视频分类导航');categories.forEach((category,k)=>{const button=el('button',category==='TVC'?'TVC · 广告片':category);button.dataset.target=(type==='视频作品'?'video':'image')+'-category-'+k;button.setAttribute('aria-pressed','false');button.onclick=()=>document.getElementById(button.dataset.target).scrollIntoView({behavior:'smooth'});nav.append(button)});section.append(nav)}
-  categories.forEach(category=>{
-   const matches=projects.filter(p=>p.category===category);if(!matches.length)return;
-   const group=el('div');group.className='work-category';group.dataset.category=category;group.id=(type==='视频作品'?'video':'image')+'-category-'+categories.indexOf(category);group.append(el('h3',category==='TVC'?'TVC · 广告片':category));
-   const grid=el('div');grid.className='stack';group.append(grid);section.append(group);list=matches;stack(grid);
-  });container.append(section);
- });
- choices('#types',Object.keys(groups),'',type=>filter(type));$('#types').querySelectorAll('button').forEach((b,i)=>b.dataset.target=ids[i]);$('#filters').replaceChildren();
-}
-
-const productionPacks=[[{"file":"portfolio/packs/0/人物/亡灵_非写实替代参考.png","name":"亡灵 · 非写实替代参考"},{"file":"portfolio/packs/0/人物/亡灵女子.png","name":"亡灵女子"},{"file":"portfolio/packs/0/人物/妻子.png","name":"妻子"},{"file":"portfolio/packs/0/人物/男主.png","name":"男主"},{"file":"portfolio/packs/0/人物/白衣女子.png","name":"白衣女子"},{"file":"portfolio/packs/0/人物/老人.png","name":"老人"},{"file":"portfolio/packs/0/人物/蒙面人.png","name":"蒙面人"},{"file":"portfolio/packs/0/人物/郑捕头_参考.png","name":"郑捕头 · 参考"},{"file":"portfolio/packs/0/剧本_制作改编版.md","name":"剧本 ·","text":"# 《观落阴馆》剧本（制作改编版）\n\n根据视频抽样画面整理，台词为制作改写，不是原片逐字记录。姓名、事件顺序与结局细节以原片为准。\n\n## 1. 观落阴馆·夜\n\n灯笼在门外微晃。屋里，符纸、烛台和旧木桌笼在昏暗的光中。沈先生坐在桌前，一名老人惶恐地向他求助。老人身后，站着一个紫衣女子，面无血色。\n\n老人：我最近总梦见一个人。她每晚站在床边，一句话也不说，只盯着我。\n\n沈先生：什么模样？\n\n老人：披头散发，额头上……\n\n沈先生：是不是有颗痣？\n\n老人惊愕地抬头。沈先生望向他身后，追问他究竟做过什么。\n\n## 2. 夜路·夜（回忆）\n\n老人醉酒归家，发现一位已经死去的女子倒在路旁。他蹲下身，取走女子身上的财物。\n\n回到馆中，老人低头承认。沈先生指向他身后的方向：她的怨气找到了你。\n\n## 3. 观落阴馆·夜\n\n沈先生将黄符放在烛焰上。纸角燃起，他闭目行诀。火光映在他脸上，亡灵的身影在幽暗中显现。\n\n沈先生：你该走了。该还的债，总要还。\n\n沈先生要求老人次日去官府自首，偿还债务。仪式后，符纸、茶碗与烛火留在桌上。沈先生独白：世人怕鬼，却未必看见人心里的恶。他自幼便能看见常人看不见的东西。\n\n## 4. 院落·日\n\n妻子小婉替沈先生整理衣襟，叮嘱他早些回来，答应为他做喜欢的饭菜。沈先生望着她，难得露出轻松的神情。\n\n## 5. 观落阴馆门前·夜\n\n沈先生正在收拾器物，门外出现一名黑衣蒙面人。寒雾中，怪异的亡灵跟在来客身后，苍白的手伸向他。\n\n蒙面人：你真的看得见？\n\n沈先生：今日已经打烊，请回吧。\n\n蒙面人继续试探，又提到沈先生成亲之事。沈先生神色一变。\n\n沈先生：与你无关。\n\n蒙面人转身走入夜色，亡灵伴在身侧。他留下关于鬼魂是否存在的疑问。\n\n## 6. 卧室·夜\n\n妻子在床边等他归来，劝他以后少接凶险的事。沈先生喝下妻子递来的水，答应忙完后陪她看花灯。\n\n妻子：世上哪有那么多闲事？也要顾好自己。\n\n两人相视，屋内烛火温暖。\n\n## 7. 梦境／卧室·夜\n\n黑暗里，白衣女子口角带血。地上伸出一双双苍白的手，女子不断质问为何没有救她、为何看不见她。\n\n沈先生惊醒，转头望向床边的妻子，神情惊惶。\n\n## 8. 馆外／馆内·夜\n\n有人在门边贴上命案告示。沈先生询问来人，得知城中接连发生命案，凶手尚未抓获，死者多为年轻女子。来人提醒大家小心。\n\n沈先生回到馆内，和妻子说起一起看花灯的约定。妻子站在他身后，神情安静。\n\n## 9. 馆门前·夜\n\n蒙面人再次出现，隔门看着沈先生。\n\n蒙面人：先生刚才在和谁说话？这里除了我，没有别人。\n\n沈先生回头。妻子的容颜在冷光中逐渐失去血色，衣裙下方滴落鲜血。他瞪大眼睛，难以相信。\n\n沈先生：不可能……小婉？\n\n蒙面人：你能看见亡魂，却没有看见自己最爱的人已经离去。\n\n沈先生情绪崩溃。画面出现利刃，随后他胸前染血倒地。小婉伸手靠近他，身影逐渐消散。镜头最后从高处俯视幽暗的馆内，沈先生倒在地上，黑衣人站在远处。\n\n【终】结尾具体因果与原片最后动作仍需完整核听，拍摄前请以视频为准。\n"},{"file":"portfolio/packs/0/剧本与分镜.md","name":"剧本与分镜","text":"# 古装悬疑短片：剧情与分镜制作稿\n\n横屏 16:9，原片约 6 分 17 秒。本文依据每 5 秒抽取的画面和可辨字幕整理，属于剧情复述与制作参考；不是完整逐字听写，时间均为约数。未在画面中确认的对白不冒充原片原话。\n\n## 主要人物\n\n- **男主**：古装黑衣、束发、红色念珠，能够感知亡灵，在烛火照明的房间处理相关事务。\n- **老人**：身穿灰褐衣袍，前来讲述反复梦见女子的遭遇。\n- **亡灵女子**：面色苍白、头发散乱、紫色衣袍，出现在老人身边。\n- **妻子**：绿色古装、发髻与发饰，与男主亲近相处。\n- **蒙面人**：黑色兜帽与面罩，身边伴随可怕的亡灵形象。\n\n## 剧情剧本（复述）\n\n### 一、求助者上门（约 00:00–01:20）\n\n昏暗的屋内，符纸摆在桌面，烛火摇动。老人向男主讲述自己最近反复梦见一个披头散发的人。男主注意到老人身后的苍白女子，追问他做过什么。\n\n回忆画面中，老人回家途中遇到倒地的女子，醉酒状态下拿走对方财物。男主得知经过后，在桌前处理符纸与烛火。此处因抽样不足，具体因果与对白应对照原片核实。\n\n### 二、法事与日常（约 01:20–02:40）\n\n男主在烛前点燃符纸、闭目作法，女子身影随之出现；他对亡灵说她该走了。桌上出现陶碗、茶水和符纸。男主在独白与回忆中展现自己面对亡灵的日常。院中，妻子与他相伴；法事室内，他继续整理器物。\n\n### 三、蒙面来客（约 02:40–03:20）\n\n夜色中，蒙面人来到屋前，身后出现诡异的亡灵与伸出的手。男主与蒙面人隔着门内外交谈。蒙面人试探男主是否真的看得见，认定他与其他人不同。来客离开，夜色恢复寂静。\n\n### 四、妻子与噩梦（约 03:20–04:30）\n\n卧室里，妻子陪男主休息、饮水，二人谈及看花灯。随后画面转入阴暗梦境：白衣女子带血出现，四周涌现苍白的手，传来质问。男主从噩梦中回到卧室。梦境的具体事件与说话者需复核。\n\n### 五、命案与约定（约 04:30–05:20）\n\n告示张贴，出现命案信息；有人提醒凶手尚未抓到，众人应小心。男主回到法事室，与妻子谈及看花灯的约定。妻子站在他身后，屋内烛火摇动。\n\n### 六、真相与结局（约 05:20–06:17）\n\n蒙面人再度出现，问男主刚才在和谁说话，并说这里只有他一个人。镜头切向妻子与男主；蒙面人的话暗示男主没能意识到自己最爱的人已经死去。人物情绪崩溃，随后画面出现倒地、鲜血与伸出的手，最后以屋内俯瞰画面结束。结局人物的生死及具体动作需完整核听确认。\n\n## 分镜脚本（粗分段）\n\n| 时间约 | 景别与画面 | 剧情／动作 | 声画与资产 |\n|---|---|---|---|\n| 00:00–00:10 | 符纸及手部特写，转男主 | 建立法事环境 | 符纸、木桌、红念珠；低照度烛光 |\n| 00:10–00:40 | 老人与男主近景交替，女子现身 | 老人讲述梦境；男主观察 | 灰袍老人、黑衣男主、紫衣亡灵；正反打 |\n| 00:40–01:15 | 人物对视、暗夜路面、手部特写 | 男主追问，插入老人回忆 | 黑暗道路、倒地女子；冷色回忆 |\n| 01:15–01:35 | 桌面、烛火、符纸特写 | 进行仪式 | 烛台、符纸、火焰；近景插切 |\n| 01:35–02:00 | 闭目与亡灵特写，男主中景 | 处理亡灵 | 暖火光与冷色灵体对比 |\n| 02:00–02:40 | 碗、双手、室内全景、院落双人 | 仪式后与妻子日常 | 陶碗、桌椅、院落、妻子 |\n| 02:40–03:20 | 门口、蒙面人、幽灵双手 | 蒙面人试探男主 | 黑色服装、室外雾气、幽灵特效 |\n| 03:20–03:55 | 卧室双人中景、碗特写 | 妻子照顾男主，谈及花灯 | 床帐、木几、碗、蜡烛 |\n| 03:55–04:25 | 窗、梦境、白衣女子及多手 | 噩梦与惊醒 | 冷蓝光、白衣血迹、苍白手臂 |\n| 04:25–04:55 | 告示特写、人物中近景 | 命案消息传来 | 古代纸质告示、门墙 |\n| 04:55–05:20 | 法事室中景、男女主双人 | 回应看花灯的约定 | 法事室、妻子绿衣造型 |\n| 05:20–05:45 | 蒙面人和男主正反打，妻子特写 | 来客质问，引出真相 | 烛光暖色／门外冷色 |\n| 05:45–06:17 | 人物情绪特写、倒地、俯瞰 | 崩溃与结尾 | 血迹、手部、室内俯拍；淡出 |\n\n## 待核对\n\n完整对白、人物姓名、蒙面人的身份、梦境与命案的确切关联、结局动作及精确时间码。图片为画面参考推演，镜头未见的背面、家具布局和道具细节是生成补全。\n"},{"file":"portfolio/packs/0/原片抽样/sheet_01.jpg","name":"sheet · 01"},{"file":"portfolio/packs/0/原片抽样/sheet_02.jpg","name":"sheet · 02"},{"file":"portfolio/packs/0/原片抽样/sheet_03.jpg","name":"sheet · 03"},{"file":"portfolio/packs/0/原片抽样/sheet_04.jpg","name":"sheet · 04"},{"file":"portfolio/packs/0/原片抽样/sheet_05.jpg","name":"sheet · 05"},{"file":"portfolio/packs/0/原片抽样/sheet_06.jpg","name":"sheet · 06"},{"file":"portfolio/packs/0/原片抽样/sheet_07.jpg","name":"sheet · 07"},{"file":"portfolio/packs/0/原片抽样/sheet_08.jpg","name":"sheet · 08"},{"file":"portfolio/packs/0/原片抽样/sheet_09.jpg","name":"sheet · 09"},{"file":"portfolio/packs/0/原片抽样/sheet_10.jpg","name":"sheet · 10"},{"file":"portfolio/packs/0/原片抽样/sheet_11.jpg","name":"sheet · 11"},{"file":"portfolio/packs/0/原片抽样/sheet_12.jpg","name":"sheet · 12"},{"file":"portfolio/packs/0/场景/卧室.png","name":"卧室"},{"file":"portfolio/packs/0/场景/告示处.png","name":"告示处"},{"file":"portfolio/packs/0/场景/夜路.png","name":"夜路"},{"file":"portfolio/packs/0/场景/梦境.png","name":"梦境"},{"file":"portfolio/packs/0/场景/法事室.png","name":"法事室"},{"file":"portfolio/packs/0/场景/院落.png","name":"院落"},{"file":"portfolio/packs/0/场景/馆前.png","name":"馆前"},{"file":"portfolio/packs/0/核对记录与时间线.md","name":"与时间线","text":"# 原片画面核对记录\n\n根据整片每两秒抽样截图逐段查看，时间以采样点估算，误差约数秒。仅核对画面和可见字幕，未完成逐字听写；若字幕出现在非说话者画面，人物归属依据前后镜头推定。\n\n| 约时间 | 核对结果及主要镜头 |\n|---|---|\n| 00:00–00:12 | 观落阴馆灯笼、地上符纸、烛台、桌面与沈先生；来访者称其沈先生。 |\n| 00:12–00:32 | 老人讲述反复梦见一人，站在床边盯着他；沈先生询问外貌，并说出额头有痣。 |\n| 00:32–01:02 | 紫衣女子出现在老人身后；沈先生追问其亏心事。老人讲述一个月前出城饮酒，回家路上发现一名死去的女子，拿走其财物。 |\n| 01:02–01:26 | 老人和沈先生对话；桌上黄符、点燃符纸、闭目与火焰特写。 |\n| 01:26–01:50 | 紫衣女子显现；沈先生作法，称因果已明，叫女子离开；又要求老人次日去官府自首、偿还债务。老人伏案。 |\n| 01:50–02:32 | 碗中倒影、烛火、符纸、亡灵影像及独白；沈先生叙述自己自幼能看见常人看不到的东西。院中妻子叮嘱他早点回来。 |\n| 02:32–03:14 | 沈先生整理器物，蒙面人到访；其身后浮现多个亡灵与手。沈先生称其因果很重，至少需要七日大祭。蒙面人表示不是求救，而是试探他是否真能看见。 |\n| 03:14–03:42 | 蒙面人提及沈先生成亲，随后带着亡灵离开；切至卧室，妻子迎接沈先生，劝他少接凶宅之事。 |\n| 03:42–04:12 | 夫妻喝水、谈论奇怪来客及看花灯；镜头转到沈先生入睡。 |\n| 04:12–04:36 | 梦中坟地、白衣女子、血迹及手臂；女子问为何不救她、为何看不到她。沈先生惊醒。 |\n| 04:36–05:08 | 夜街、郑捕头贴告示；提到几起命案、凶手未捕、死者为年轻女子，并提醒小心。 |\n| 05:08–05:36 | 馆内铃铛、沈先生与妻子；沈先生想起陪她看花灯，二人准备出门。蒙面人再次来到。 |\n| 05:36–05:58 | 蒙面人问他刚才与谁说话，称此处只有自己；妻子形象变得苍白，衣裙下滴血。沈先生惊呼小婉。 |\n| 05:58–06:17 | 蒙面人指出沈先生看不见最爱之人已死；紧接着出现利刃、沈先生胸前染血倒地，妻子伸手却逐渐消散。高角度镜头见沈先生倒在屋内，黑衣人站在远处；最后出现文字。采样不能确定利刃的完整动作和伤者生死，不应自行补写。 |\n\n## 对先前改编稿的修正\n\n1. 老人发现的是**已死去的女子**，随后偷取财物；沈先生要求他次日自首。\n2. 蒙面人主动试探沈先生，并非单纯求法事；他身后出现多个亡灵。\n3. 妻子称呼在画面字幕中可辨为“小婉”；命案信息由郑捕头告知。\n4. 结尾明确出现利刃、男主胸前出血倒地及妻子消散；不能仅凭抽样断言挥剑者或最终生死。\n5. 因每两秒抽样，台词间仍可能有缺句，所有对白以原视频为准。\n"},{"file":"portfolio/packs/0/道具/剑_带鞘参考.png","name":"剑 · 带鞘参考"},{"file":"portfolio/packs/0/道具/发簪.png","name":"发簪"},{"file":"portfolio/packs/0/道具/告示.png","name":"告示"},{"file":"portfolio/packs/0/道具/念珠.png","name":"念珠"},{"file":"portfolio/packs/0/道具/水碗.png","name":"水碗"},{"file":"portfolio/packs/0/道具/灯笼.png","name":"灯笼"},{"file":"portfolio/packs/0/道具/烛台.png","name":"烛台"},{"file":"portfolio/packs/0/道具/符纸.png","name":"符纸"},{"file":"portfolio/packs/0/道具/铃铛.png","name":"铃铛"},{"file":"portfolio/packs/0/道具/陶罐.png","name":"陶罐"},{"file":"portfolio/packs/0/道具/香炉.png","name":"香炉"}],[{"file":"portfolio/packs/1/人物/司机人物四宫格.png","name":"司机人物四宫格"},{"file":"portfolio/packs/1/人物/女孩人物四宫格.png","name":"女孩人物四宫格"},{"file":"portfolio/packs/1/人物/男孩人物四宫格.png","name":"男孩人物四宫格"},{"file":"portfolio/packs/1/人物/祖母人物四宫格.png","name":"祖母人物四宫格"},{"file":"portfolio/packs/1/人物/老人四宫格.png","name":"老人四宫格"},{"file":"portfolio/packs/1/剧本脚本/原片日语剧本_字幕整理.md","name":"原片日语剧本 · 字幕整理","text":"# 短編脚本：夏の友だち\n\n原片的画面字幕整理；罗马字人名保持原字幕写法。画面上未显示的语音不在本文中推定。\n\n## 田舎道・車内／昼\n黄色い車が田園を走る。Daichiは車窓から景色を眺める。車が祖母の家に着く。\n\n男性「着いたぞ」\n\n## 祖母の家／夕\n祖母が玄関で迎える。\n\n祖母「よく来たねー」\nDaichi「おばあちゃん 久しぶり！」\n男性「Daichiがお世話になるよ」\n祖母「あぁ とにかく入りな。疲れたろ」\n\n祖母はスイカを出す。\n\n祖母「スイカだよ」\nDaichi「ありがとう」\n祖母「学校はどう？ 友達できた？」\n祖母「ここら辺は色々遊ぶ所多いからね。明日からいっぱい遊ぶといいよ」\n\n## ひまわり畑と川辺／昼\nDaichiがひまわりを眺めていると、少女が声をかける。\n\nDaichi「綺麗じゃん」\n少女「ひまわり好きなの？」\nDaichi「うわっ びっくりした！」\n\n二人は川辺で話す。\n\n少女「私はKokoro あなたは？」\nDaichi「Daichi」\nKokoro「Daichiか 見かけない子だね」\nDaichi「おばあちゃんちに昨日から来てて」\nKokoro「なら一緒に遊ぼう」\nDaichi「え？ うん！」\n\n## 森・海辺／昼から夕方\n二人は木の周りで遊び、花畑を走る。海辺を訪れ、森でクワガタを見つけて喜ぶ。夕暮れに海を眺めながら並んで座る。\n\nKokoro「いつ帰るの？」\nDaichi「夏休みが終わるまでだから、もうちょっとかな」\nKokoro「ねぇ、明日一緒に行きたい場所があるの。連れてってくれる？」\nDaichi「え？ あぁ」\n\n## 祖母の家・食卓／昼\nDaichiが食卓に現れる。近所のSeiichiもやって来る。\n\nDaichi「腹減ったー！」\n祖母「はいはい。最近よく遊んでるみたいだから、お腹が減るのね」\nSeiichi「おーDaichi！ いやぁ前に会ったのは2年前だったか？ 大きくなったな」\n祖母「もうすぐ中学生だしね」\nSeiichi「時が経つのは早いもんだなぁ。明日おじさんがまた釣り教えてやろうか？」\nDaichi「あぁ いや いいよ。明日は予定あるし」\nSeiichi「どっか行くのか？」\nDaichi「ちょっと山のふもとまでね」\nSeiichi「山？ まさか神社の方か！？」\nDaichi「いや 分かんないけど」\nSeiichi「あんなとこ近づいたらいかん！ あそこは幽霊が出るから、子供は近づいちゃいかん！ まぁとにかくこの辺じゃ有名な話で。いいか？ 近づくなよ」\nDaichi「うん」\nSeiichi「スイカ おかわりするか？」\nDaichi「あ いや」\n\n## 山道・森・神社／昼\nKokoroが走り、Daichiが追いかける。\n\nKokoro「こっちだよ！」\nDaichi「待ってよ！」\nKokoro「もう少しだから！」\nDaichi「あのさ、なんかさ、丘の上には幽霊がいるから近づいちゃダメだっておじさんが言ってたよ。Seiichiおじさんって人」\nKokoro「そんなの嘘だよ。いいからついてきて」\n\n森を抜けると、山と海が見える。草地の先に神社がある。\n\nDaichi「綺麗ー！ 近くにこんないい景色があったんだ。神社…」\nKokoro「あっち」\nDaichi「え…でも…あそこは…近づいちゃダメって…ちょっと！」\n\n少女が神社へ向かう。Seiichiが現れる。\n\nSeiichi「こら！！ 言ったろ？ 近づくなって！」\n\n## 帰り道・祖母の家／夕から夜\nSeiichiとDaichiが家へ向かって歩く。\n\nDaichi「ねぇ 本当にいなかった？」\nSeiichi「あぁ 神社の中はくまなくおじさんが見たけど、誰もいなかったよ。きっと先に帰ったのさ」\nDaichi「そうかな」\n\n夜、祖母がDaichiに話しかける。\n\n祖母「友達かい？ よかったよ、Daiちゃんにいい友達ができて。なんだかあんまり友達いなさそうだったからね」\nDaichi「失礼だね おばあちゃん」\n\n## 家の前／昼\nDaichiは家を訪ね、声をかける。\n\nDaichi「すみませーん！ 誰かいますかー？」\n"},{"file":"portfolio/packs/1/剧本脚本/日本語絵コンテ脚本.md","name":"日本語絵コンテ脚本","text":"# 絵コンテ・撮影脚本\n\n時間は映像を約５秒間隔で抽出した画面に基づく概算。台詞は再構成脚本からの創作で、原音声の逐語記録ではない。\n\n| 時間 | 画・カメラ | 音声・台詞 | 主な素材 |\n|---|---|---|---|\n| 00:00–00:25 | 黄色い車が田園を走る。車内の少年、窓外の山を交互に映す。 | 走行音。男性「もうすぐ着くよ」 | 車、少年、男性、田舎道 |\n| 00:25–00:50 | 車が到着し、祖母が二人を迎える。中景から抱擁の寄りへ。 | 祖母「よく来たね」 | 家の外観、祖母、少年、男性 |\n| 00:50–01:10 | 祖母と少年がスイカを食べながら話す。 | 祖母「明日からいっぱい遊ぶといいよ」 | 室内、スイカ |\n| 01:10–01:30 | 小道を歩く少年。ひまわりと驚いた表情を切り返す。 | 風、蝉の声 | 小道、ひまわり、少年 |\n| 01:30–01:50 | 川辺で少年と少女が出会い、座って話す。 | 少女「面白いところに案内してあげる」 | 川辺、少年、少女 |\n| 01:50–02:05 | 木の周囲を探検し、二人が走る。 | 足音、笑い声 | 森、二人 |\n| 02:05–02:20 | 海辺の港と岩場を広く見せる。 | 波音、風 | 港、海岸 |\n| 02:20–02:40 | クワガタの接写。二人が顔を寄せ、手を合わせる。 | 少年「大きなクワガタ！」 | クワガタ、森 |\n| 02:40–03:00 | 夕暮れの海を背に二人が座る。 | 少年「明日もまた遊べる？」 | 海辺、二人 |\n| 03:00–03:25 | 家の食卓。祖母、少年、老人の会話を切り返す。 | 老人「どこで遊んでいるんだ？」 | 食卓、家、人物 |\n| 03:25–03:50 | 老人の顔に寄り、少年の反応へ切る。 | 老人「神社には幽霊が出るって話がある」 | 老人、少年 |\n| 03:50–04:15 | 少女が山道を走り、少年が追いかける。 | 足音、呼び声 | 山道、二人 |\n| 04:15–04:40 | 森を抜けて山海を望む。引きの風景から人物へ。 | 風、鳥の声 | 森、展望地 |\n| 04:40–05:10 | 草地の向こうに神社。二人の背中と少年の表情。 | 少年「近づかない方がいいって聞いたよ」 | 神社、草地、二人 |\n| 05:10–05:35 | 少年が少女を追い、老人が現れる。 | 少年「待って！」 | 神社、少年、老人 |\n| 05:35–06:00 | 老人と少年が田舎道を歩く。 | 足音、環境音 | 村の道、二人 |\n| 06:00–06:20 | 夜の家。祖母と少年がスイカを食べる。 | 祖母「いい友達ができたんだね」 | 和室、西瓜、二人 |\n| 06:20–06:42 | 少年が庭を走り、呼びかける。表情の寄りで終わる。 | 少年「誰かいますかー？」 | 家、ひまわり、少年 |\n"},{"file":"portfolio/packs/1/场景/住宅场景.png","name":"住宅场景"},{"file":"portfolio/packs/1/场景/树林场景.png","name":"树林场景"},{"file":"portfolio/packs/1/场景/海边场景.png","name":"海边场景"},{"file":"portfolio/packs/1/场景/溪流场景.png","name":"溪流场景"},{"file":"portfolio/packs/1/场景/神社场景.png","name":"神社场景"},{"file":"portfolio/packs/1/场景/餐厅场景.png","name":"餐厅场景"},{"file":"portfolio/packs/1/道具/甲虫六视图.png","name":"甲虫六视图"},{"file":"portfolio/packs/1/道具/西瓜六视图.png","name":"西瓜六视图"},{"file":"portfolio/packs/1/道具/黄色汽车六视图.png","name":"黄色汽车六视图"}],[{"file":"portfolio/packs/2/人物/孩子.png","name":"孩子"},{"file":"portfolio/packs/2/人物/店员.png","name":"店员"},{"file":"portfolio/packs/2/人物/村妇.png","name":"村妇"},{"file":"portfolio/packs/2/人物/牧羊男子.png","name":"牧羊男子"},{"file":"portfolio/packs/2/人物/白衣男子.png","name":"白衣男子"},{"file":"portfolio/packs/2/人物/老人.png","name":"老人"},{"file":"portfolio/packs/2/人物/食客.png","name":"食客"},{"file":"portfolio/packs/2/场景/古村.png","name":"古村"},{"file":"portfolio/packs/2/场景/火山.png","name":"火山"},{"file":"portfolio/packs/2/场景/火山下的村落.png","name":"火山下的村落"},{"file":"portfolio/packs/2/场景/餐馆内部.png","name":"餐馆内部"},{"file":"portfolio/packs/2/场景/餐馆外部.png","name":"餐馆外部"},{"file":"portfolio/packs/2/文案/剧本与分镜.md","name":"剧本与分镜","text":"# 信息流广告：剧情与分镜\n\n原片横屏 16:9，时长约 86.9 秒。本稿依据间隔抽帧及画面可见字幕整理，时间为近似值；对白以情节意译为主，不是音频逐字转录。生成图片为参考资产，人物与原片并非完全一致，多视角也不是严格的正投影。\n\n## 剧情\n\n古村里，羊群冲过巷子。牧羊男子举着长杆追赶，一路喊羊停下。羊群撞翻菜篮，绿衣女子跌坐地上，男子上前查看。两人争执间，远处山顶升起烟柱。老人仰望天空，神情凝重，预感大事将至。\n\n火山爆发，熔岩翻滚，村民仓皇逃离。人流中，一个抱着小动物的孩子抬头望向火光。白衣男子冲来将孩子护在怀里，火光充满画面。\n\n画面突然切到一碗热气腾腾的麻辣面：红汤浇下，面条、鸡蛋和配菜铺满碗。现代餐馆中，食客夹起面条品尝，店员在一旁。镜头转向夜晚的红色店面，最后以店名和面食特写收尾，形成从火山热浪到麻辣美食的视觉转场。\n\n## 分镜脚本\n\n| 约时间 | 景别与画面 | 声音／文字 | 素材 |\n|---|---|---|---|\n| 00:00–00:06 | 羊群迎面跑来，切牧羊男子举杆追赶 | 追赶呼喊、羊叫和脚步 | 羊、牧羊男子、古村 |\n| 00:06–00:12 | 羊群冲过菜篮，蔬菜散落；女子跌坐 | 撞击、篮筐落地 | 羊、菜篮、村妇 |\n| 00:12–00:24 | 男子俯身询问，女子抬头，两人正反打 | 争执对白 | 两名村民、古村 |\n| 00:24–00:33 | 男子回头看向山；老人望天特写 | 音乐转紧张，老人发出警示 | 古村、老人 |\n| 00:33–00:42 | 熔岩特写、火山航拍、村民望向喷发的山 | 轰鸣与爆发音效 | 火山与熔岩画面 |\n| 00:42–00:54 | 孩子抱着小动物，村民奔逃，火山背景转红 | 人群、警报感音乐 | 孩子、村民、小动物、火山 |\n| 00:54–01:03 | 孩子仰望；白衣男子冲来拥住孩子，火光铺满背景 | 呼喊、音乐推向高潮 | 白衣男子、孩子、古村 |\n| 01:03–01:09 | 红汤浇入黑碗面食，食物微距 | 浇汁声；以火红色完成转场 | 麻辣面 |\n| 01:09–01:18 | 餐馆中食客夹面品尝，店员站在旁边 | 餐馆环境声、吸面声 | 餐馆内、食客、店员、面碗 |\n| 01:18–01:24 | 夜晚红色门店，镜头展示招牌与入口 | 品牌旁白／音乐 | 餐馆外景 |\n| 01:24–01:26.9 | 店名及一碗麻辣面产品画面 | 品牌收尾 | 麻辣面、品牌文字 |\n\n## 素材使用说明\n\n人物上排为正面与侧脸，下排为无头正面与背面站姿；场景为上下双视图；道具为六角度图。图片为重新生成的概念素材，不能保证和原片人物、道具及场地完全一致。原片可见孩子、火山及其他小道具，当前素材包未包含这些独立图；剧本中的声音与台词亦未逐句听写。\n"},{"file":"portfolio/packs/2/道具/牧羊杖.png","name":"牧羊杖"},{"file":"portfolio/packs/2/道具/筷子.png","name":"筷子"},{"file":"portfolio/packs/2/道具/羊.png","name":"羊"},{"file":"portfolio/packs/2/道具/菜篮.png","name":"菜篮"},{"file":"portfolio/packs/2/道具/鹌鹑.png","name":"鹌鹑"},{"file":"portfolio/packs/2/道具/麻辣面.png","name":"麻辣面"}],[{"file":"portfolio/packs/3/01_剧情剧本/五段视频_剧情剧本.md","name":"五段视频 · 剧情剧本","text":"# 五段视频剧情剧本（整合稿）\n素材顺序：A → B → C → D → DDD；竖屏 9:16。根据先前抽帧与画面英文字幕翻译整理，不是完整逐字听写。未显示内容不推断，未捕捉的对白需对照原视频核实。\n\n## A 学校与储物室（约61秒）\n学校门口 外 日。黑色轿车停在学校门前，伊芙琳拎着购物袋下车。字幕介绍她是 Luma 公司创始人。\n伊芙琳画外音：我嫁给了艾米的家庭教师哈里。他对艾米甚至比对自己的孩子还好。哈里说学校今天有演出，所以我提前两小时结束项目会议，想给他和艾米一个惊喜。\n学校储物室 内 日。艾米独自坐在箱子上吃面包，储物架上堆着收纳盒和纸箱；远处明亮休息区可见哈里和克洛伊。\n学校走廊 内 日。伊芙琳：艾米和克洛伊现在应该在贵宾休息室。她期待孩子们见到自己会跑来拥抱。临近储物室时，她听到艾米说妈妈可能会给她带柔软好吃的小蛋糕。伊芙琳疑惑：为什么我会在储物室听到艾米的声音？她推门走近女儿。\n\n## B 储物室的午餐与休息区（约64秒）\n储物室 内 日。伊芙琳抱起艾米，询问她为什么独自待着、哈里在哪里。艾米内心害怕妈妈不喜欢吃硬面包的小孩，但自己很饿。艾米：妈妈，你回来了。伊芙琳询问她为什么吃硬面包、哈里是不是应该给她送午饭。艾米说哈里认为正在长身体的克洛伊需要更多食物，所以把她的午饭给了克洛伊；面包是里维拉老师给的，并邀请妈妈尝尝。伊芙琳震惊心疼。\n贵宾休息区 内 日。桌上有巧克力、坚果、马卡龙和饮料。哈里替穿蓝灰礼服的克洛伊整理头发。克洛伊说要拍十三岁生日视频，问五千美元的法国翻糖蛋糕；哈里说已订好。克洛伊要求蛋糕在镜头里看起来很贵，否则会生气，随后问起艾米，要求她不要碍事；关于艾米外表及社交媒体的对白仍待逐句核对。\n\n## C 礼物与车内谈话（约60秒）\n休息区 内 日。克洛伊拿着玻璃瓶，说“别担心”“谢谢”，承接 B 段。\n储物室 内 日。艾米拿出白色枝叶纹礼盒，说是为克洛伊准备的。她说保姆玛莎每周给她二十美元零花钱。伊芙琳问哈里是否给她钱。艾米说不想再让哈里为她花钱，并问送出礼物后克洛伊是否就不再讨厌她。伊芙琳抱紧女儿，说先去吃东西然后回家。\n轿车内 内 日。伊芙琳用纸巾给艾米擦拭，问自己不在家时哈里对她好不好。艾米低头攥着裙子：我觉得哈里不太喜欢我。伊芙琳神情凝重。\n派对庭院入口 外 日。母女来到住宅门口，门打开可见蛋糕、礼物、气球与宾客；艾米紧紧抓住妈妈。\n\n## D 派对门口对峙（约61秒）\n派对入口 外 日。哈里走来，惊讶伊芙琳出差时提前回来。伊芙琳质问他把艾米锁在储物室，却用她的钱给克洛伊办豪华生日派对。哈里说忘记放艾米出来，只是想教训她，因她打碎了克洛伊的水晶球。\n粉色礼服的克洛伊跑来，说很高兴伊芙琳回来，展示父亲买的钻石项链和纱裙；伊芙琳摸她的头，艾米在一旁。\n伊芙琳质问：硬面包，把我女儿关起来……我不在时你就是这样对她？哈里称她误会，自己一向平等对待两个女孩。伊芙琳警告：你最好祈祷你说的是实话，否则……【后半句待核对】。闪光转场，字幕“几小时后”，城市街景。\n\n## DDD 账单与决定（约60秒）\n书房 内 夜。伊芙琳看到账单：克洛伊私人芭蕾课5000美元、私人造型师8000美元，艾米账单0美元；马术俱乐部金额被截断。哈里端来牛奶，说她想太多，自己一直掏钱支付艾米的费用。伊芙琳质疑他用自己的钱给克洛伊花，却自己掏钱给艾米。哈里称是一家人，不必计较钱是谁的；又说她因工作和艾米的事感到愧疚，不应把情绪发泄在他身上，称自己公平对待两个女孩，她的怀疑令他难过。伊芙琳沉默。\n卧室 内 夜。哈里似乎睡着，伊芙琳睁眼坐起：这件事没有那么简单，我必须弄清楚到底发生了什么；谁也不能伤害我的女儿。\n"},{"file":"portfolio/packs/3/02_分镜脚本/五段视频_分镜脚本.md","name":"五段视频 · 分镜脚本","text":"# 五段视频分镜脚本（整合稿）\n时间均为每段视频内近似时间，非逐帧校准。场景中的对白参见剧情剧本。\n\n## A\n\n| 时间（秒） | 画面、景别与动作 | 声音／光线／衔接 |\n|---|---|---|\n| 00—03 | 学校门口低机位，学生经过，黑车驶入 | 旁白；日光 |\n| 03—07 | 车身及高跟鞋下车特写 | 旁白 |\n| 07—12 | 伊芙琳下车，手提购物袋 | 人物介绍字幕 |\n| 12—20 | 母亲望向学校，期待微笑 | 演出及提前结束会议旁白 |\n| 20—24 | 过肩远景看学校大楼 | 学校环境 |\n| 24—30 | 切艾米吃面包及独坐储物室 | 冷蓝暗光，人物介绍 |\n| 30—32 | 透过窗望明亮休息区的哈里与克洛伊 | 空间对照 |\n| 32—43 | 伊芙琳走过走廊到门口伸手开门 | 画外音 |\n| 43—55 | 听到艾米想念蛋糕；伊芙琳转头疑惑 | 母女近景切换 |\n| 55—61 | 推门发现艾米并上前 | 接 B |\n\n## B\n\n| 时间（秒） | 画面、景别与动作 | 声音／光线／衔接 |\n|---|---|---|\n| 00—06 | 伊芙琳进入储物室并抱起艾米 | 询问女儿及哈里下落 |\n| 06—16 | 艾米抱住妈妈，担心面包被看到 | 内心声，母女拥抱 |\n| 16—29 | 伊芙琳问午饭，艾米说午饭被给了克洛伊 | 正反打 |\n| 29—39 | 母亲震惊，艾米把老师给的面包递给妈妈 | 情绪特写 |\n| 39—42 | 点心前景，哈里和克洛伊在明亮休息区 | 冷暖场景切换 |\n| 42—50 | 哈里给克洛伊整理头发，女孩问生日蛋糕 | 身份介绍与对白 |\n| 50—64 | 克洛伊要求蛋糕看起来昂贵，提到艾米 | 近景与反应镜头 |\n\n## C\n\n| 时间（秒） | 画面、景别与动作 | 声音／光线／衔接 |\n|---|---|---|\n| 00—04 | 克洛伊手持饮料瓶 | 承接 B 结尾 |\n| 04—06 | 学校外景 | 过渡 |\n| 06—17 | 艾米拿出礼盒，解释保姆给零花钱 | 储物室中近景 |\n| 17—31 | 母亲问哈里是否给钱，艾米问送礼能否让克洛伊不再讨厌她 | 母女特写 |\n| 31—37 | 伊芙琳抱女儿，提议先吃东西回家 | 情绪延续 |\n| 37—40 | 城市远景 | 过渡 |\n| 40—52 | 车内擦拭与询问哈里的态度，艾米低头回答 | 纸巾，正反打 |\n| 52—54 | 伊芙琳凝重反应 | 短暂停顿 |\n| 54—60 | 住宅航拍、门后派对及艾米抓住母亲 | 接 D |\n\n## D\n\n| 时间（秒） | 画面、景别与动作 | 声音／光线／衔接 |\n|---|---|---|\n| 00—07 | 艾米抓住母亲；哈里迎上前 | 问为何提前回来 |\n| 07—19 | 伊芙琳质问储物室和生日派对 | 派对入口正反打 |\n| 19—28 | 哈里称忘放人并以水晶球解释 | 近景 |\n| 28—35 | 克洛伊靠近并展示项链和粉裙 | 温暖日光 |\n| 35—40 | 伊芙琳摸克洛伊头，艾米站一旁 | 多人站位 |\n| 40—52 | 夫妻就艾米遭遇对峙 | 正反打 |\n| 52—58 | 伊芙琳警告哈里 | 过肩特写 |\n| 58—61 | 闪光转场与城市画面 | 字幕几小时后 |\n\n## DDD\n\n| 时间（秒） | 画面、景别与动作 | 声音／光线／衔接 |\n|---|---|---|\n| 00—06 | 伊芙琳看账单，切屏幕 | 电脑冷光 |\n| 06—15 | 伊芙琳震惊，哈里送牛奶并解释 | 暖冷光交织 |\n| 15—29 | 伊芙琳质疑花费，哈里称是一家人 | 书房正反打 |\n| 29—42 | 哈里谈其压力、称公平对待孩子 | 近景特写 |\n| 42—47 | 伊芙琳沉默反应 | 短暂停顿 |\n| 47—52 | 夜间两人躺床，伊芙琳睁眼 | 冷蓝夜光 |\n| 52—60 | 她坐起决心调查和保护女儿 | 特写收尾 |\n\n连续生成建议：A下车与望向学校、B进门抱起艾米、C拿礼盒并展示、D克洛伊走近展示服装、DDD哈里送牛奶以及伊芙琳睁眼坐起，分别尝试合为同场景连续片段；对话用反应镜头衔接。\n"},{"file":"portfolio/packs/3/03_人物资产/伊芙琳_日间套装_四宫格.png","name":"伊芙琳 · 日间套装 · 四宫格"},{"file":"portfolio/packs/3/03_人物资产/伊芙琳_睡衣_闭眼待修正.png","name":"伊芙琳 · 睡衣 · 闭眼"},{"file":"portfolio/packs/3/03_人物资产/克洛伊_粉色礼服_四宫格.png","name":"克洛伊 · 粉色礼服 · 四宫格"},{"file":"portfolio/packs/3/03_人物资产/克洛伊_蓝灰礼服_四宫格.png","name":"克洛伊 · 蓝灰礼服 · 四宫格"},{"file":"portfolio/packs/3/03_人物资产/哈里_日间_四宫格.png","name":"哈里 · 日间 · 四宫格"},{"file":"portfolio/packs/3/03_人物资产/艾米_白裙_四宫格.png","name":"艾米 · 白裙 · 四宫格"},{"file":"portfolio/packs/3/04_场景资产/夜间书房_双视图.png","name":"夜间书房 · 双视图"},{"file":"portfolio/packs/3/04_场景资产/夜间卧室_双视图.png","name":"夜间卧室 · 双视图"},{"file":"portfolio/packs/3/04_场景资产/学校储物室_双视图.png","name":"学校储物室 · 双视图"},{"file":"portfolio/packs/3/04_场景资产/学校入口_双视图.png","name":"学校入口 · 双视图"},{"file":"portfolio/packs/3/04_场景资产/生日庭院_双视图_圆蛋糕旧版.png","name":"生日庭院 · 双视图 · 圆蛋糕"},{"file":"portfolio/packs/3/04_场景资产/生日庭院入口_双视图_方蛋糕.png","name":"生日庭院入口 · 双视图 · 方蛋糕"},{"file":"portfolio/packs/3/04_场景资产/贵宾休息室_双视图_修订.png","name":"贵宾休息室 · 双视图 · 修订"},{"file":"portfolio/packs/3/04_场景资产/贵宾休息室_双视图_初版.png","name":"贵宾休息室 · 双视图 ·"},{"file":"portfolio/packs/3/04_场景资产/走廊储物室_双视图.png","name":"走廊储物室 · 双视图"},{"file":"portfolio/packs/3/04_场景资产/轿车内_双视图.png","name":"轿车内 · 双视图"},{"file":"portfolio/packs/3/05_道具资产/坚果盘_六视图.png","name":"坚果盘 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/巧克力盒_六视图.png","name":"巧克力盒 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/水滴耳环_六视图.png","name":"水滴耳环 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/水滴项链_六视图.png","name":"水滴项链 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/牛奶杯_六视图.png","name":"牛奶杯 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/玻璃饮料瓶_六视图.png","name":"玻璃饮料瓶 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/生日蛋糕_六视图.png","name":"生日蛋糕 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/电脑显示器_六视图_带文字.png","name":"电脑显示器 · 六视图 · 带文字"},{"file":"portfolio/packs/3/05_道具资产/粉色气球_六视图.png","name":"粉色气球 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/纸巾_六视图_材质待修正.png","name":"纸巾 · 六视图 · 材质"},{"file":"portfolio/packs/3/05_道具资产/艾米礼盒_六视图.png","name":"艾米礼盒 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/花枝发夹_六视图.png","name":"花枝发夹 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/键盘_六视图.png","name":"键盘 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/面包_六视图.png","name":"面包 · 六视图"},{"file":"portfolio/packs/3/05_道具资产/马卡龙架_六视图.png","name":"马卡龙架 · 六视图"},{"file":"portfolio/packs/3/06_参考与旧版/储物室_单视角.png","name":"储物室 · 单视角"},{"file":"portfolio/packs/3/06_参考与旧版/学校_单视角.png","name":"学校 · 单视角"},{"file":"portfolio/packs/3/06_参考与旧版/走廊_单视角.png","name":"走廊 · 单视角"},{"file":"portfolio/packs/3/06_参考与旧版/道具合集_旧版.png","name":"道具合集 ·"}],[{"file":"portfolio/packs/4/人物/助理.png","name":"助理"},{"file":"portfolio/packs/4/人物/卫衣男子.png","name":"卫衣男子"},{"file":"portfolio/packs/4/人物/卷发女子.png","name":"卷发女子"},{"file":"portfolio/packs/4/人物/女主人物四视图.png","name":"女主人物四视图"},{"file":"portfolio/packs/4/人物/红发女子.png","name":"红发女子"},{"file":"portfolio/packs/4/人物/花衬衫男四视图.png","name":"花衬衫男四视图"},{"file":"portfolio/packs/4/人物/黑西装男四视图.png","name":"黑西装男四视图"},{"file":"portfolio/packs/4/剧本/剧情与分镜.md","name":"剧情与分镜","text":"# 剧情与分镜（初步整理稿）\n\n原片：3英文短句 (2).mp4，约 3 分 13 秒，竖屏。\n\n**准确性说明：本稿依据每约 3 秒抽取的画面与可见字幕整理，并非逐句听写。时间为近似值，部分对白为中文概述；姓名、完整台词与结尾扣款内容均需对照原片核实。**\n\n## 人物\n\n- Emma：金发女子，棕色无袖上衣、白色百褶裙。\n- Lucas / Mr. West：黑发男子，黑西装、灰马甲、条纹领带。\n- 前任男子：深蓝西装、黑底白花衬衫，姓名待核对。\n- 助理、珠宝店店员，以及开场的卷发女子、红发女子和连帽衫男子：姓名及关系待核对。\n\n## 剧情稿\n\n### 一、豪宅大厅\n前任男子与几人在大厅兴奋交谈，设想某个计划成功后的情景。一名女子称仿佛能看到对方喜极而泣；红发女子看手机并提到 Emma。具体计划与人物关系待核对。\n\n### 二、登记处\nEmma 与 Lucas 办理结婚手续。Lucas 签字，Emma 感到难以置信。Lucas 对她说：“You’re my wife now.”（你现在是我的妻子了。）两人离开登记处。\n\n### 三、珠宝店\n店员称 Lucas 为 Mr. West。Lucas 带 Emma 选婚戒；Emma 对价格感到吃惊。Lucas 为她戴上钻戒。Emma 追问他的钱从哪里来；Lucas 提到最近为一位大人物做安保，报酬丰厚。完整问答待核对。\n\n### 四、办公室\n前任男子喝咖啡，助理送来冰美式。他提起 Emma，认为她会像过去一样回来哄他；随着时间推移，他逐渐焦躁并查看手机。助理与他的完整对白待核对。\n\n### 五、商场外广场\nEmma 提及父母无法参加婚礼，Lucas 也说自己失去了家人。两人互相安慰、拥抱，随后准备去挑选婚纱。\n\n### 六、商场外\n前任男子在车内看到 Lucas 与女子，误以为她是 Lucas 暗恋已久的人。Emma 暂时离开，Lucas 与男子交谈并提及婚礼在后天。男子收到信用卡扣款通知，震惊地看向手机。扣款具体内容待核对。\n\n## 分镜脚本\n\n| 时间约 | 镜头与动作 | 声音／字幕提示 | 主要资产 |\n|---|---|---|---|\n| 00:00–00:06 | 豪宅大厅中景切男子特写，一群人兴奋交谈 | 计划相关对白待核对 | 豪宅、花衬衫男、配角 |\n| 00:06–00:12 | 卷发女子特写，切红发女子查看手机 | 提到喜极而泣、Emma | 配角、手机 |\n| 00:12–00:21 | 登记柜台双人中景、签字特写 | Emma 表示难以置信 | 男女主、文件、笔、柜台 |\n| 00:21–00:30 | 登记处外正反打、跟拍 | Lucas 说 Emma 是他的妻子 | 男女主、建筑外景 |\n| 00:30–00:39 | 珠宝店全景切中景，店员迎接 | 店员称呼 Mr. West | 珠宝店、店员 |\n| 00:39–00:48 | 珠宝柜台双人近景，Emma 对价格吃惊 | 挑选婚戒 | 柜台、钻戒 |\n| 00:48–00:57 | 戒指和手部特写，Lucas 为 Emma 戴戒 | 情绪音乐 | 钻戒、人物手部 |\n| 00:57–01:12 | 正反打，Emma 追问钱的来源 | Lucas 提及安保工作 | 男女主、珠宝店 |\n| 01:12–01:24 | 办公室中景、咖啡特写 | 助理送冰美式 | 办公室、助理、咖啡杯 |\n| 01:24–01:45 | 男子与助理正反打，男子查看手机 | 自信转为焦躁；对白待补 | 男子、助理、手机 |\n| 01:45–01:57 | 商场外 Emma 近景 | 父母无法出席婚礼 | Emma、商场外景 |\n| 01:57–02:12 | Lucas 特写 | 谈及家人 | Lucas、商场外景 |\n| 02:12–02:27 | 双人中景、拥抱近景 | 互相安慰，准备挑婚纱 | 男女主、广场 |\n| 02:27–02:39 | 车内男子特写 | 发现两人，神情变化 | 男子、汽车 |\n| 02:39–02:48 | 商场外双人至三人中景 | Emma 暂时离开 | 三人、汽车、商场 |\n| 02:48–03:03 | 两名男子对话正反打 | 妻子、婚礼日期与邀请 | 两名男子、购物袋 |\n| 03:03–03:13 | 手机特写切男子震惊表情 | 信用卡扣款，详情待核对 | 手机、男子 |\n"},{"file":"portfolio/packs/4/场景/办公室双视图.png","name":"办公室双视图"},{"file":"portfolio/packs/4/场景/商场广场.png","name":"商场广场"},{"file":"portfolio/packs/4/场景/珠宝店双视图.png","name":"珠宝店双视图"},{"file":"portfolio/packs/4/场景/登记处.png","name":"登记处"},{"file":"portfolio/packs/4/场景/豪宅双视图.png","name":"豪宅双视图"},{"file":"portfolio/packs/4/场景/车内.png","name":"车内"},{"file":"portfolio/packs/4/道具/咖啡杯.png","name":"咖啡杯"},{"file":"portfolio/packs/4/道具/手机六视图.png","name":"手机六视图"},{"file":"portfolio/packs/4/道具/汽车.png","name":"汽车"},{"file":"portfolio/packs/4/道具/购物袋.png","name":"购物袋"},{"file":"portfolio/packs/4/道具/钻戒六视图.png","name":"钻戒六视图"}],[{"file":"portfolio/packs/5/01_剧本与分镜/剧情与分镜初稿.md","name":"剧情与分镜初稿","text":"# 剧情与分镜初稿\n\n依据原视频画面整理，时长约 1 分 43 秒。以下为剧情复述及粗分镜，并非逐字台词；时间为约数，需对照原片校准。\n\n## 人物\n\n- 女主：长直黑发，居家时穿浅蓝针织衫，赴宴时穿米白无袖长裙。\n- 陆砚川：短黑发，居家时穿灰色开衫；回忆中穿灰衬衫、黑色高领内搭。\n- 办公室女子：盘发、白色上衣、浅色牛仔裤。\n- 聚会女子：短发、黑色皮衣。\n\n## 剧情梗概\n\n夜晚，女主在家看到丈夫兄弟群里的消息，二人谈到他身边的人和识人方式。画面转入回忆：办公室女子把水洒在陆砚川身上，提出赔罪，他要求调监控并交由人事处理。回到家中，聚会邀请再次出现，夫妻决定赴约。出门前陆砚川替女主整理耳饰，随后因工作耽搁，女主先到包厢。她面对包厢中的短发女子入座，故事以悬念结束。\n\n## 分镜及画面资产清单\n\n| 大致时间 | 画面与动作 | 关键资产 |\n|---|---|---|\n| 00:00–00:06 | 夜晚客厅，夫妻坐在沙发附近；手机群聊和邀约特写。 | 暖色现代客厅、沙发茶几、手机界面、男女主居家造型。 |\n| 00:06–00:24 | 女主谈丈夫的兄弟；两人近景交替，女主放下手机。 | 男女主正反打、茶杯、手机、黑白猫。 |\n| 00:24–00:48 | 白闪转入办公室回忆。女子洒水道歉，男主调监控、通知人事，转身离开。 | 明亮办公室茶水区、男女配角、湿衬衫、水杯、文件夹、员工群像。 |\n| 00:48–01:10 | 回到客厅，群聊邀约持续；夫妻商量赴约。 | 客厅、群聊手机特写、男女主近景与双人画面。 |\n| 01:10–01:22 | 卧室，女主换上礼服，男主帮她戴耳饰。 | 暖色卧室、梳妆镜、女主礼服、耳饰、手提包、男女主双人画面。 |\n| 01:22–01:30 | 夜间街景转场；女主收到丈夫因工作迟到的消息。 | 雨夜城市街道、手机聊天界面、包厢门外场景。 |\n| 01:30–01:43 | 女主进入中式包厢，与皮衣短发女子对视并入座；画面停在对方微笑。 | 中式包厢、圆桌花束和餐具、女主礼服造型、短发女子皮衣造型、未完待续字卡。 |\n\n## 剪辑提示\n\n竖屏构图；客厅和包厢使用暖色调，办公室回忆偏冷色；对白采用人物正反打，手机信息穿插特写，回忆入口使用白闪，结尾停留在短发女子表情上并叠加“未完待续”。\n\n## 尚待完成\n\n原片逐字台词和精确时间码尚未完成核听；提取的截图带原片字幕，且可能包含切换瞬间，不能视为干净的独立角色、场景或道具素材。\n"},{"file":"portfolio/packs/5/01_剧本与分镜/短剧剧本与分镜脚本.md","name":"短剧剧本与分镜脚本","text":"# 短剧剧本与分镜脚本\n\n**形式：**都市情感短剧，竖屏；原片约 1 分 43 秒。  \n**说明：**本稿根据画面和抽样字幕整理，为可供制作的复述与改写稿，不是原片逐字听写。标有「字幕可辨」的短句来自抽样画面；其余对白为衔接剧情的改写。时间码为粗略范围，剪辑时须逐帧校准。\n\n## 一、人物\n\n- **女主**：长直黑发，居家穿浅蓝针织衫，赴宴穿米白色无袖长裙。对丈夫身边人的心思敏感，言语里带试探。\n- **陆砚川**：女主丈夫，居家穿灰色开衫，办公室穿灰衬衫与黑色高领内搭。冷静、护妻，有自己的识人标准。\n- **办公室女子**：盘发，白色上衣、浅色牛仔裤。泼水后主动提出赔罪。\n- **短发女子**：黑色皮衣，出现在聚会包厢，神情从容。\n- **办公室同事**：人事及围观员工。\n\n## 二、剧情剧本\n\n### 场景 1：客厅·夜·内\n\n暖光落在沙发和茶几上。女主坐在沙发旁，翻看手机；陆砚川坐在一旁，猫在附近。\n\n手机群聊不断弹出聚会邀约。女主翻动消息，似笑非笑地看向陆砚川。\n\n**女主**（调侃）：你那些兄弟，又叫你出去玩了。\n\n**陆砚川**：他们约聚会而已。\n\n**女主**：你不觉得，有些人特别吵吗？\n\n**陆砚川**（认真）：「我看人不看称呼。」【字幕可辨】\n\n女主放下手机，神情若有所思。画面闪白，进入回忆。\n\n### 场景 2：办公室茶水区·日·内（回忆）\n\n办公室女子手里的水洒在陆砚川衬衫上。她慌忙拿纸巾擦拭，神色歉疚。\n\n**办公室女子**：「陆总，对不起……我太不小心了。」【字幕可辨】\n\n她试图提出其他赔罪方式，询问他的地址。\n\n**陆砚川**（冷淡）：调监控。【字幕可辨】\n\n人事和同事赶来。陆砚川接过文件，交代人事办理离职，并提到附上银行卡号。女子愣在原地，看着他离开。\n\n### 场景 3：客厅·夜·内\n\n回到现在。女主低头看手机，群里又发来聚会消息。\n\n**群聊字幕**：「陆狗周五聚会别不来啊。」【字幕可辨】\n\n消息继续刷出，有人拿女主是否介意聚会开玩笑。女主把手机递给陆砚川。\n\n**女主**：你不是嫌吵？【字幕可辨】\n\n**陆砚川**：那我得带你过去收点礼。【字幕可辨】\n\n**女主**：你这是去聚会还是去拆台？【字幕可辨】\n\n陆砚川看向她，语气笃定。\n\n**陆砚川**：去看看他们到底想做什么。（改写）\n\n### 场景 4：卧室·傍晚·内\n\n女主换上米白色长裙，站在镜前整理耳饰。陆砚川在身后处理工作消息，随后走上前，替她整理耳饰。\n\n电话中，陆砚川交代对方先把文件发来，并表示会晚半小时。\n\n**陆砚川**：怕吗？【字幕可辨】\n\n女主拿起手提包，神色镇定，准备出门。\n\n### 场景 5：夜间街道／包厢门外·夜·外／内\n\n雨后的城市街道灯光倒映在地面。女主来到聚会地点，低头查看手机。陆砚川因公司事务耽搁，她回复让他不必着急。\n\n女主收起手机，推门进入包厢。\n\n### 场景 6：中式包厢·夜·内\n\n大型圆桌摆着餐具与花束。短发女子穿着黑色皮衣，已经坐在桌边。她抬头看向女主，露出一抹意味不明的笑。\n\n女主环视包厢，注意到陆砚川的位置，随后入座。两人隔桌对视，气氛微妙。\n\n镜头停在短发女子的笑容上，叠加「未完待续」。\n\n## 三、分镜拍摄／生成脚本\n\n| 镜号 | 约时间 | 景别与画面 | 动作／字幕重点 | 声音及剪辑 |\n|---|---|---|---|---|\n| 01 | 00:00–00:02 | 客厅远景，竖屏建立环境 | 夫妻与猫在暖色客厅 | 环境声，进入群聊话题 |\n| 02 | 00:02–00:06 | 手机特写 | 群聊不断出现聚会邀约 | 提示音；切手机与人物 |\n| 03 | 00:06–00:12 | 男女主中近景正反打 | 女主调侃；男主回应 | 对白衔接，节奏轻快 |\n| 04 | 00:12–00:22 | 两人特写交替 | 女主质疑，男主谈识人 | 对白；保留反应镜头 |\n| 05 | 00:22–00:24 | 手机／女主近景 | 女主放下手机 | 白闪转回忆 |\n| 06 | 00:24–00:30 | 办公室中景、衬衫特写 | 水洒在男主身上 | 水声；冷色调 |\n| 07 | 00:30–00:36 | 女配与男主近景 | 女配道歉、试图擦拭 | 对白、动作声 |\n| 08 | 00:36–00:44 | 男主特写、同事中景 | 男主要求调监控，人事到场 | 对白；切文件夹特写 |\n| 09 | 00:44–00:48 | 办公室门口中远景 | 男主离开，女配留在原地 | 回忆结束，切回客厅 |\n| 10 | 00:48–00:56 | 女主及手机特写 | 群聊再次发出邀约 | 提示音；穿插字幕 |\n| 11 | 00:56–01:10 | 客厅双人及正反打 | 夫妻商量赴约，言语交锋 | 对白；适当停顿 |\n| 12 | 01:10–01:16 | 卧室全景、中景 | 女主换好礼服；男主处理电话 | 室内暖光，对白 |\n| 13 | 01:16–01:22 | 耳饰与双人近景 | 男主替女主整理耳饰 | 对白「怕吗」；细节特写 |\n| 14 | 01:22–01:26 | 城市夜景远景 | 雨后街面与车流 | 街道环境声，过场 |\n| 15 | 01:26–01:30 | 手机、包厢门外特写 | 男主因工作迟到，女主回复 | 提示音；切门口 |\n| 16 | 01:30–01:35 | 包厢门口中景、短发女子特写 | 女主入场，短发女子看向她 | 推门声，气氛渐紧 |\n| 17 | 01:35–01:40 | 包厢全景、女主中景 | 女主观察座位并入座 | 轻微环境声 |\n| 18 | 01:40–01:43 | 短发女子面部特写 | 微笑；叠「未完待续」 | 保留悬念后结束 |\n\n## 四、资产与镜头对应\n\n- 女主居家、男主居家、客厅、手机、咖啡杯：镜头 01–05、10–11。\n- 办公室女子、男主办公室造型、办公室、水杯、文件夹及同事：镜头 06–09。\n- 女主礼服、男主居家、卧室、耳饰、手提包：镜头 12–13。\n- 夜间街景、手机、包厢入口：镜头 14–15。\n- 女主礼服、皮衣女子、包厢、圆桌及餐具：镜头 16–18。\n\n其中男主办公室造型、同事、夜间街景、耳饰、文件夹等独立资产仍待制作。画面外信息与不清晰的对白不能据此当作原片事实。\n"},{"file":"portfolio/packs/5/02_图片资产/人物/办公室女子.png","name":"办公室女子"},{"file":"portfolio/packs/5/02_图片资产/人物/女主-居家.png","name":"女主-居家"},{"file":"portfolio/packs/5/02_图片资产/人物/女主-礼服.png","name":"女主-礼服"},{"file":"portfolio/packs/5/02_图片资产/人物/男主-居家.png","name":"男主-居家"},{"file":"portfolio/packs/5/02_图片资产/人物/皮衣女子.png","name":"皮衣女子"},{"file":"portfolio/packs/5/02_图片资产/场景/办公室.png","name":"办公室"},{"file":"portfolio/packs/5/02_图片资产/场景/包厢.png","name":"包厢"},{"file":"portfolio/packs/5/02_图片资产/场景/卧室.png","name":"卧室"},{"file":"portfolio/packs/5/02_图片资产/场景/客厅.png","name":"客厅"},{"file":"portfolio/packs/5/02_图片资产/道具/咖啡杯.png","name":"咖啡杯"},{"file":"portfolio/packs/5/02_图片资产/道具/手提包.png","name":"手提包"},{"file":"portfolio/packs/5/02_图片资产/道具/手机.png","name":"手机"},{"file":"portfolio/packs/5/02_图片资产/道具/水杯.png","name":"水杯"}],[{"file":"portfolio/packs/6/人物/女主晚餐.png","name":"女主晚餐"},{"file":"portfolio/packs/6/人物/女主睡袍.png","name":"女主睡袍"},{"file":"portfolio/packs/6/人物/母亲.png","name":"母亲"},{"file":"portfolio/packs/6/人物/男主睡衣.png","name":"男主睡衣"},{"file":"portfolio/packs/6/人物/男主西装.png","name":"男主西装"},{"file":"portfolio/packs/6/剧本与分镜制作稿.md","name":"剧本与分镜制作稿","text":"# 《6中文短句》剧情剧本与分镜制作稿\n\n原片为竖屏短剧，时长约 4 分 50 秒。本稿根据每 4 秒抽样画面及可辨字幕整理，**是制作改编稿，不是原片逐字听写**。下列时间为约数；未出现在抽样画面的台词和情节需要对照原视频核实。\n\n## 一、人物与造型\n\n- **林初夏**：长黑发。夜间穿白色丝质吊带及羽毛袖口罩衫；晚餐回忆中穿浅粉色蕾丝短袖裙和窄围巾。\n- **沈宇**：短黑发、戴眼镜。晚餐穿黑色西装，夜间穿灰褐色睡衣。\n- **沈宇母亲**：高盘发、红褐色背心、白色长袖、深色下装，戴珍珠项链。\n- **电话另一端的人**：原片抽样中未见清晰外观，身份和完整对话需核对。\n\n## 二、剧情梗概\n\n林初夏原本准备和沈宇领证，夜里却在阳台门边听见未婚夫与母亲议论婚后的房子和生活安排。她回想此前的晚餐：自己因为信任沈宇，愿意在婚前全款买下的房子上加他的名字，而沈宇表现得体贴、深情。回到当下，初夏对听见的内容感到震惊与失望。\n\n沈宇走进卧室，试探初夏是否听见了谈话。初夏情绪激动，要求他出去；沈宇先道歉、安抚，最终离开。初夏锁门，拨打电话，讲述自己看错了人，并提到沈宇公司及自己过去对他的暗中帮助。原片在电话叙述过程中结束，具体后续不作推断。\n\n## 三、剧情剧本（改编）\n\n### 场景 1：公寓走廊／阳台门边·夜\n\n林初夏穿着白色睡袍走到阳台门边，听到沈宇和母亲在外面说话。她停下脚步，隔着窗帘望去。\n\n沈母谈及那套价值八百万元的房子，并说婚后要搬进城里。沈宇拿着水杯，态度轻松。两人继续议论初夏和婚后的安排。\n\n初夏捂住嘴，难以置信。她看着手机，眼眶渐红。画面转入几小时前的晚餐。\n\n### 场景 2：餐厅·夜（回忆）\n\n餐桌上摆着饭菜，初夏、沈宇和沈母一起用餐。沈母劝初夏多吃，沈宇体贴地握住她的手。初夏提起沈宇家庭情况，随后起身拿来一本红色房产证。\n\n初夏：这套房子是我婚前全款买的。我知道你有压力，所以想在房子上加上你的名字。（改写）\n\n沈宇显得意外，随后拥抱她，承诺不辜负她。镜头停留在拥抱中沈宇的表情，再切回阳台上的母子。\n\n### 场景 3：阳台门边／卧室·夜\n\n初夏听见母子继续谈论她，失望地回到卧室。她躺在床上，努力平复情绪。\n\n沈宇进入卧室，见她神色不好，试探她是否听见了什么。初夏反问，情绪逐渐失控；沈宇先解释，再握住她的手道歉。\n\n初夏：你出去，我现在不想见到你。（改写）\n\n沈宇试图安抚她，最终离开。初夏起身锁门。\n\n### 场景 4：卧室／阳台·夜\n\n初夏拨通电话，站在窗边望向夜景。她流泪说自己看错了人，也说沈宇和他的家人曾把她当作普通家庭的独生女。她提到自己这几年对沈宇公司提供的暗中帮助。\n\n电话继续，镜头停留在她的表情上。影片在谈话过程中结束。\n\n## 四、分镜脚本\n\n| 约时间 | 镜号 | 画面／景别 | 动作与声音 | 资产 |\n|---|---|---|---|---|\n| 00:00–00:12 | 01 | 公寓走廊远景、女主中景 | 初夏走向阳台，听到谈话；旁白引出临近领证 | 走廊、女主白色睡袍 |\n| 00:12–00:28 | 02 | 女主隔帘特写、阳台双人中景 | 母子议论房子及婚后安排 | 阳台、男主睡衣、母亲、水杯 |\n| 00:28–00:48 | 03 | 男主与母亲正反打，女主反应特写 | 两人继续谈论初夏；女主震惊 | 同上、手机 |\n| 00:48–01:12 | 04 | 女主面部特写 | 回忆与旁白，引出身份及感情经历 | 女主睡袍、窗帘 |\n| 01:12–01:20 | 05 | 餐厅全景 | 标记“几个小时前”，三人用餐 | 餐厅厨房、餐桌、饭菜、三人晚餐造型 |\n| 01:20–01:48 | 06 | 餐桌正反打、手部特写 | 互相夹菜，沈宇握住初夏的手 | 餐具、食物、三人 |\n| 01:48–02:12 | 07 | 女主起身、房产证特写、男主特写 | 初夏拿出房产证，说明加名想法 | 红色房产证、餐厅 |\n| 02:12–02:32 | 08 | 双人近景、拥抱特写 | 男主承诺；利用表情制造反差 | 女主晚餐、男主西装 |\n| 02:32–02:40 | 09 | 阳台母子、女主隔帘特写 | 回到当下，女主情绪变化 | 阳台、睡衣、母亲、白色睡袍 |\n| 02:40–03:08 | 10 | 卧室全景、床上人物近景 | 初夏躺在床上，沈宇进入并试探 | 卧室、床、男女主夜间造型 |\n| 03:08–03:44 | 11 | 男女主正反打、手部特写 | 对话升级；沈宇解释道歉，初夏要求他离开 | 卧室、床上用品 |\n| 03:44–04:00 | 12 | 门把特写、女主中近景 | 男主离开，初夏锁门 | 卧室门、门锁 |\n| 04:00–04:28 | 13 | 手机、女主脸部和夜景特写 | 初夏拨通电话，情绪崩溃后陈述遭遇 | 手机、阳台、城市夜景 |\n| 04:28–04:50 | 14 | 电话中景与面部特写 | 她谈到沈宇公司及暗中扶持；对话未结束 | 女主睡袍、手机、阳台 |\n\n## 五、制作备注\n\n横屏之外的竖屏构图应保留人物面部和下方字幕空间。卧室、餐厅偏柔和暖光，夜间阳台用城市冷蓝光；用餐回忆与偷听场景通过声音、正反打和表情形成反差。电话人物若仅以声音出场，无需额外人物画面。原片中的具体公司名称、完整台词、资产数量和精确切点，需听完整音频并逐镜核对。\n"},{"file":"portfolio/packs/6/原片抽样/sheet_01.jpg","name":"sheet · 01"},{"file":"portfolio/packs/6/原片抽样/sheet_02.jpg","name":"sheet · 02"},{"file":"portfolio/packs/6/原片抽样/sheet_03.jpg","name":"sheet · 03"},{"file":"portfolio/packs/6/原片抽样/sheet_04.jpg","name":"sheet · 04"},{"file":"portfolio/packs/6/场景/卧室.png","name":"卧室"},{"file":"portfolio/packs/6/场景/走廊.png","name":"走廊"},{"file":"portfolio/packs/6/场景/阳台及公寓.png","name":"阳台及公寓"},{"file":"portfolio/packs/6/场景/餐厅厨房.png","name":"餐厅厨房"},{"file":"portfolio/packs/6/道具/房产证_示意.png","name":"房产证 · 示意"},{"file":"portfolio/packs/6/道具/手机.png","name":"手机"},{"file":"portfolio/packs/6/道具/水杯.png","name":"水杯"},{"file":"portfolio/packs/6/道具/汤匙.png","name":"汤匙"},{"file":"portfolio/packs/6/道具/清蒸鱼.png","name":"清蒸鱼"},{"file":"portfolio/packs/6/道具/珍珠项链.png","name":"珍珠项链"},{"file":"portfolio/packs/6/道具/眼镜.png","name":"眼镜"},{"file":"portfolio/packs/6/道具/筷子.png","name":"筷子"},{"file":"portfolio/packs/6/道具/耳环.png","name":"耳环"},{"file":"portfolio/packs/6/道具/肉菜.png","name":"肉菜"},{"file":"portfolio/packs/6/道具/虾.png","name":"虾"},{"file":"portfolio/packs/6/道具/门把手.png","name":"门把手"},{"file":"portfolio/packs/6/道具/青菜.png","name":"青菜"},{"file":"portfolio/packs/6/道具/项链.png","name":"项链"},{"file":"portfolio/packs/6/道具/餐盘.png","name":"餐盘"},{"file":"portfolio/packs/6/道具/饭碗.png","name":"饭碗"}],[{"file":"portfolio/packs/7/人物/人物-女主.png","name":"人物 · 女主"},{"file":"portfolio/packs/7/人物/人物-男主.png","name":"人物 · 男主"},{"file":"portfolio/packs/7/场景/场景-咖啡馆.png","name":"场景 · 咖啡馆"},{"file":"portfolio/packs/7/场景/场景-城市街道.png","name":"场景 · 城市街道"},{"file":"portfolio/packs/7/道具/道具-圆桌.png","name":"道具 · 圆桌"},{"file":"portfolio/packs/7/道具/道具-木椅.png","name":"道具 · 木椅"},{"file":"portfolio/packs/7/道具/道具-玻璃水杯.png","name":"道具 · 玻璃水杯"},{"file":"portfolio/packs/7/道具/道具-纸巾.png","name":"道具 · 纸巾"},{"file":"portfolio/packs/7/道具/道具-花瓶和花.png","name":"道具 · 花瓶和花"},{"file":"portfolio/packs/7/道具/道具-马克杯.png","name":"道具 · 马克杯"}],[{"file":"portfolio/packs/9/分类资产包/人物/人物-女主.png","name":"人物 · 女主"},{"file":"portfolio/packs/9/分类资产包/人物/人物-男主.png","name":"人物 · 男主"},{"file":"portfolio/packs/9/分类资产包/场景/场景-校园.png","name":"场景 · 校园"},{"file":"portfolio/packs/9/分类资产包/道具/道具-书本.png","name":"道具 · 书本"},{"file":"portfolio/packs/9/分类资产包/道具/道具-手机.png","name":"道具 · 手机"},{"file":"portfolio/packs/9/分类资产包/道具/道具-白背包.png","name":"道具 · 白背包"},{"file":"portfolio/packs/9/分类资产包/道具/道具-黑背包.png","name":"道具 · 黑背包"}],[{"file":"portfolio/packs/10/人物/人物四宫格.png","name":"人物四宫格"},{"file":"portfolio/packs/10/剧本与分镜.md","name":"剧本与分镜","text":"# 唇部护理产品短视频：剧本与分镜\n\n原片时长约 11.4 秒，竖屏，梳妆台前自拍展示。以下内容依据画面和部分可辨字幕整理，**并非逐字听写**；时间为约数。\n\n## 内容结构\n\n人物在镜前手持手机和白色软管产品，以兴奋的口吻分享使用感受；将产品靠近镜头，接着直接涂抹嘴唇展示使用过程，最后在桌边再次展示产品并引导观众尝试。\n\n## 中文口播改写稿\n\n「这可能是我最近最喜欢的唇部护理产品了。我真的忍不住一直用。看看这个！如果你也想试试，可以去了解一下。」\n\n此为依据可见字幕和画面改写的中文制作稿，不代表原视频完整原话，也不包含未经核实的功效或价格信息。\n\n## 画面可辨英文字幕片段\n\n- “OK so this might be my new favorite lip treatment ever”\n- “and I literally cannot stop”\n- “look at this”\n- “if you want to try it”\n\n片段不构成完整逐字字幕，需听原片补全并核对。\n\n## 拍摄与剪辑分镜\n\n| 约时间 | 镜头 | 画面与动作 | 对白／字幕参考 |\n|---|---|---|---|\n| 00:00–00:03 | 镜前自拍中近景 | 女主手持手机，对镜举起白色软管；前景为梳妆台和化妆品。 | 介绍这是新宠唇部护理产品。 |\n| 00:03–00:06 | 人物及产品近景 | 把软管靠近脸侧和镜头，展示外观。 | 表达持续使用的喜爱。 |\n| 00:06–00:09 | 唇部近景 | 女主将软管涂抹到嘴唇，展示动作和效果。 | “look at this”。 |\n| 00:09–00:11.4 | 人物及产品近景 | 产品竖放于白色桌面附近，人物看向镜头。 | 邀请观众尝试；自然结束。 |\n\n## 拍摄与素材提示\n\n自然窗光、简洁卧室梳妆台、手机镜前自拍感；人物上身为白色短袖，长卷发带浅色挑染。产品需要准备真实包装正面素材，后期叠加真实商标、文字和购买信息；图中自动生成的文字不可作为商品信息。\n\n## 资产清单\n\n- 人物：白底四宫格；视频没有展示下装和鞋，图片中的下装为推测。\n- 道具：唇部护理软管六视图、手机六视图；软管品牌文字为生成错误，仅供结构参考。\n- 场景：梳妆区域上下双视图；原片只显示局部，场景布局为推测，生成图亦未完整显示全屋。\n- 原片截图：按秒提取，供核对包装、人物与字幕。\n"},{"file":"portfolio/packs/10/场景/梳妆区双视图_局部.png","name":"梳妆区双视图 · 局部"},{"file":"portfolio/packs/10/道具/唇部护理软管六视图_包装文字不准确.png","name":"唇部护理软管六视图 ·"},{"file":"portfolio/packs/10/道具/手机六视图.png","name":"手机六视图"}],[{"file":"portfolio/packs/11/人物/模特四宫格.png","name":"模特四宫格"},{"file":"portfolio/packs/11/剧本脚本/剧本与分镜.md","name":"剧本与分镜","text":"# 黑色运动套装展示：剧本与分镜\n\n参考视频：11月19日 (4).mp4；竖屏9:16，约20秒。画面无字幕。以下为依据画面重建的拍摄脚本，时间按每秒抽帧估算；音轨对白未经听辨核验。\n\n## 展示剧本\n\n灰色摄影棚内，模特穿黑色短袖运动上衣、黑色运动短裙，佩戴白色护腕与白色运动鞋。她面向镜头微笑，展示整体穿搭；镜头切到腰部及裙装细节，她转身展示侧面廓形，再回到正面摆姿。镜头接近上半身和面部，记录侧脸、回眸以及上衣线条；最后以全身造型和手扶腰部的姿势收尾。画面穿插光线划过与彩色竖向光效。\n\n## 分镜\n\n| 时间约 | 景别和动作 | 拍摄重点与剪辑 |\n|---|---|---|\n| 00:00–00:02 | 模特正面全身站立微笑 | 灰色背景，完整展示套装和配饰 |\n| 00:02–00:03 | 躯干至腿部近景 | 强调短款上衣、腰线及裙摆；加入光效 |\n| 00:03–00:05 | 侧身转向正面 | 展示侧面版型与裙装轮廓 |\n| 00:05–00:07 | 正面全身，手移向腰部 | 光线划过，保持动作自然 |\n| 00:07–00:10 | 上半身与面部近景 | 展示衣领、袖口白色滚边及表情 |\n| 00:10–00:12 | 半侧身回眸，再转侧脸 | 观察上衣背部和侧面线条 |\n| 00:12–00:15 | 正面和侧面近景交替 | 保持模特视线、表情和服饰细节连贯 |\n| 00:15–00:16 | 全身镜头 | 叠加竖向彩色光线转场 |\n| 00:16–00:18 | 裙装局部与侧身全身镜头 | 展示裙摆白色线条和动态廓形 |\n| 00:18–00:20 | 正面全身，手扶腰部定格 | 展示完整搭配，结束 |\n\n## 资产清单\n\n人物：一位盘发女模特。服饰与配件：黑色短袖短款上衣、黑色运动短裙、白色条纹护腕、白色运动鞋。场景：灰色无缝摄影棚。后期：扫光和竖向彩色光效。参考生成图用于视觉开发，服装结构、背面和摄影棚灯位包含推测，需以实物或原拍摄资料核对。\n\n"},{"file":"portfolio/packs/11/参考/原片抽帧总览.jpg","name":"原片抽帧总览"},{"file":"portfolio/packs/11/场景/摄影棚两视图.png","name":"摄影棚两视图"},{"file":"portfolio/packs/11/服装/运动套装多视图.png","name":"运动套装多视图"}],[{"file":"portfolio/packs/12/产品与道具/手袋六视图.png","name":"手袋六视图"},{"file":"portfolio/packs/12/产品与道具/连衣裙六视图.png","name":"连衣裙六视图"},{"file":"portfolio/packs/12/产品与道具/高跟鞋六视图.png","name":"高跟鞋六视图"},{"file":"portfolio/packs/12/人物/模特四视图.png","name":"模特四视图"},{"file":"portfolio/packs/12/剧本/剧本与分镜.md","name":"剧本与分镜","text":"# 粉色翻领连衣裙：画面剧本与分镜\n\n竖屏 9:16，时长约 32.81 秒。无台词；时间根据画面抽帧整理，为近似值。\n\n## 画面剧本\n长发模特身穿粉色短袖翻领连衣裙，在树荫下的精品店街道迎面走来。镜头从整体造型转至面部，再展示腰带、领口、纽扣和袖口；模特继续走动，展示裙摆和背面。柔和日光与浅粉色营造清新、优雅的日常穿搭氛围。\n\n## 分镜\n| 时间约 | 景别与画面 | 拍摄重点 |\n|---|---|---|\n| 00:00–00:04 | 正面中景，模特走近并轻拂头发 | 服装轮廓和人物状态 |\n| 00:04–00:08 | 面部及上半身特写 | 模特、翻领和领口 |\n| 00:08–00:12 | 腰部与裙身近景，手轻触腰带 | 腰带、扣具及纹样 |\n| 00:12–00:15 | 胸前至腰部特写，模特轻抬手 | 门襟与上身线条 |\n| 00:15–00:19 | 正面全身行走 | 裙长、裙摆、鞋和手袋 |\n| 00:19–00:21 | 腰带与扣具特写 | 同色腰带细节 |\n| 00:21–00:25 | 领口与纽扣微距 | 翻领、门襟及纹样 |\n| 00:25–00:28 | 袖口微距 | 短袖及卷边细节 |\n| 00:28–00:32.81 | 裙摆与鞋近景，切背面全身行走 | 行走时的裙摆和背面版型 |\n\n## 素材说明\n人物、服装、手袋、鞋和场景均为参考原片生成的图片，不是原片产品实拍。纹样、裙长、配件和材质可能与实际商品不同；六视图供视觉开发参考，不能作为精确打版或商品规格依据。\r\n"},{"file":"portfolio/packs/12/场景/街景双视图.png","name":"街景双视图"}],[{"file":"portfolio/packs/13/女主四宫格.png","name":"女主四宫格"},{"file":"portfolio/packs/13/女主正脸原帧.jpg","name":"女主正脸原帧"},{"file":"portfolio/packs/13/手提包六视图.png","name":"手提包六视图"},{"file":"portfolio/packs/13/走廊场景两视图.png","name":"走廊场景两视图"}]];
-
-const projectViewer=document.createElement('dialog');projectViewer.className='project-viewer';projectViewer.innerHTML='<div class="project-viewer-bar"><button type="button">← 返回作品集</button><span></span><a target="_blank" rel="noopener">独立打开 ↗</a></div><iframe title="作品预览"></iframe>';document.body.append(projectViewer);
-function openProjectViewer(url,title){const frame=projectViewer.querySelector('iframe');const target=new URL(url,location.href);if(target.protocol==='https:')target.searchParams.set('portfolio_preview',Date.now());frame.src=target.href;frame.title=title;projectViewer.querySelector('span').textContent=title;projectViewer.querySelector('a').href=target.href;projectViewer.showModal()}
-projectViewer.querySelector('button').onclick=()=>projectViewer.close();projectViewer.addEventListener('close',()=>projectViewer.querySelector('iframe').src='about:blank');
-const viewer=document.createElement('dialog');viewer.className='photo-viewer';viewer.setAttribute('aria-label','图片查看器');viewer.innerHTML='<div class="photo-toolbar"><button data-action="close">关闭 ×</button><span></span><a target="_blank" rel="noopener">打开原图 ↗</a></div><img alt=""><div class="photo-nav"><button data-action="previous">← 上一张</button><button data-action="next">下一张 →</button></div>';document.body.append(viewer);
-let galleryImages=[],galleryIndex=0;
-function paintPhoto(){const item=galleryImages[galleryIndex];viewer.querySelector('img').src=item.src;viewer.querySelector('img').alt=item.alt;viewer.querySelector('span').textContent=item.alt+' · '+(galleryIndex+1)+' / '+galleryImages.length;viewer.querySelector('a').href=item.src;}
-function movePhoto(delta){galleryIndex=(galleryIndex+delta+galleryImages.length)%galleryImages.length;paintPhoto()}
-viewer.addEventListener('click',event=>{if(event.target===viewer||!event.target.closest('img,button,a'))viewer.close();else if(event.target.tagName==='IMG'){const r=event.target.getBoundingClientRect(),im=event.target,ratio=Math.min(r.width/im.naturalWidth,r.height/im.naturalHeight),w=im.naturalWidth*ratio,h=im.naturalHeight*ratio;if(Math.abs(event.clientX-(r.left+r.width/2))>w/2||Math.abs(event.clientY-(r.top+r.height/2))>h/2)viewer.close()}});
-viewer.querySelector('[data-action="close"]').onclick=()=>viewer.close();viewer.querySelector('[data-action="previous"]').onclick=()=>movePhoto(-1);viewer.querySelector('[data-action="next"]').onclick=()=>movePhoto(1);
-viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();movePhoto(-1)}if(e.key==='ArrowRight'){e.preventDefault();movePhoto(1)}});
-function openableImage(img,collection){
- const link=el('a');link.className='asset-original';link.href=img.src;link.setAttribute('aria-label','查看图片：'+img.alt);link.append(img);
- link.onclick=e=>{e.preventDefault();galleryImages=collection||[...link.closest('article').querySelectorAll('.asset-original img')].map(i=>({src:i.src,alt:i.alt}));galleryIndex=Math.max(0,galleryImages.findIndex(i=>new URL(i.src,location.href).href===img.src));paintPhoto();viewer.showModal()};return link;
-}
-function story(project,assets){
- const article=document.querySelector('dialog:not(.project-viewer):not(.photo-viewer) article');article.replaceChildren(el('h2',project.title+' · 完整制作包'));
- for(const asset of assets){
-  if(asset.text){const details=el('details');details.open=false;details.append(el('summary',asset.name),el('pre',asset.text));article.append(details)}
-  else if(/\.(png|jpg|jpeg|webp)$/i.test(asset.file)){const figure=el('figure'),img=el('img');img.src=asset.file;img.loading='lazy';img.alt=asset.name;figure.append(openableImage(img),el('figcaption',asset.name));article.append(figure)}
-  else {const link=el('a',asset.name);link.href=asset.file;article.append(link)}
- }
- document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').showModal();document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').scrollTop=0;
-}
-function stack(target){
- const cards=list.map(project=>{
-  if(project.url){
-   const link=el('a');link.className='work-tile app-work';link.href=project.url;link.onclick=event=>{event.preventDefault();openProjectViewer(project.url,project.title)};
-   const cover=el('img');cover.src='portfolio/life-weeks.png';cover.alt='人生有格的周格视图';
-   link.append(cover,el('strong',project.title),el('p','输入生日，以一格一周的方式查看人生进度。'),el('span','访问 APP 网站 ↗'));return link;
+function makeIconGeometry(kind) {
+  const s = CONFIG.iconSize * CONFIG.unit, r = CONFIG.iconStroke * CONFIG.unit, corner = CONFIG.iconCorner * CONFIG.unit;
+  const tube = (points, segments) => new THREE.TubeGeometry(roundedLoop(points, corner), segments, r, 10, true);
+  switch (kind) {
+    case "circle": return new THREE.TorusGeometry(s - r, r, 10, 64);
+    case "square": { const h = s - r; return tube([new THREE.Vector2(-h, h), new THREE.Vector2(h, h), new THREE.Vector2(h, -h), new THREE.Vector2(-h, -h)], 96); }
+    case "diamond": return tube(ring(4, (s - r) * 1.12), 96);
+    case "triangle": {   // centred on its bounding box, not its centroid
+      const pts = ring(3, (s - r) * 1.18); const midY = (pts[0].y + pts[1].y) / 2; pts.forEach((p) => (p.y -= midY));
+      return tube(pts, 96);
+    }
+    case "hexagon": return tube(ring(6, (s - r) * 1.08, Math.PI / 2), 120);   // flat top and bottom
+    case "cross": {
+      const len = (s - r) * 2 * 1.05;
+      const bars = [Math.PI / 4, -Math.PI / 4].map((a) => { const g = new THREE.CapsuleGeometry(r, len - 2 * r, 6, 10); g.rotateZ(a); return g; });
+      const merged = mergeGeometries(bars); bars.forEach((g) => g.dispose()); return merged;
+    }
   }
-  const card=el(project.video?'div':'button');card.id='work-'+projects.indexOf(project);
-  card.className='work-tile';
-  const image=el('img');
-  image.loading='lazy';
-  image.src=project.cover||project.images[0];
-  image.alt='';
-  card.append(image,el('strong',project.title));
-  if(project.video){
-   const player=el('video');player.src=project.video;player.poster=project.cover;player.controls=true;player.playsInline=true;player.preload='none';player.setAttribute('aria-label',project.title);player.className='inline-player';if(project.tag?.includes('短片'))player.classList.add('landscape-player');
-   player.addEventListener('play',()=>{document.querySelectorAll('.inline-player').forEach(other=>{if(other!==player)other.pause()})});
-   card.replaceChildren(player,el('strong',project.title));
-  }else card.onclick=()=>{if(project.category==='品牌设计'){openProjectViewer('portfolio/brand-original.pdf','品牌设计 · 原版 PDF');return}galleryImages=designProjects.filter(p=>p.category===project.category).flatMap(p=>p.images.map(src=>({src,alt:p.title})));galleryIndex=galleryImages.findIndex(p=>p.src===project.images[0]);paintPhoto();viewer.showModal()};
-  const assets=productionPacks[videoProjects.indexOf(project)];
-  if(!assets?.length)return card;
-  const group=el('div');group.className='paired-work';
-  const aside=el('aside');aside.append(el('b','制作资产'));
-  const pictures=assets.filter(a=>/\.(png|jpe?g|webp)$/i.test(a.file)&&!/(参考|抽样|旧版)/.test(a.name));
-  const selected=new Map();for(const a of pictures){const category=a.name.split('/').slice(-2,-1)[0];if(!selected.has(category))selected.set(category,a)}
-  for(const a of [...selected.values()].slice(0,3)){const thumb=el('img');thumb.src=a.file;thumb.alt=a.name;thumb.title=a.name;thumb.loading='lazy';const preview=el('button');preview.className='pack-preview';preview.setAttribute('aria-label','查看'+project.title+'的完整制作包');preview.append(thumb);preview.onclick=()=>story(project,assets);aside.append(preview)}
-  const open=el('button','制作包');open.setAttribute('aria-label','查看完整制作包');open.className='story-button';const icon=el('span');icon.className='book-icon';icon.setAttribute('aria-hidden','true');open.prepend(icon);open.onclick=()=>story(project,assets);aside.append(open);group.append(card,aside);return group;
- });
- target.replaceChildren(...cards);
-}function show(p){const a=document.querySelector('dialog:not(.project-viewer):not(.photo-viewer) article');a.replaceChildren(el('h2',p.title));if(p.category==='品牌设计'){
- const pdf='portfolio/brand-original.pdf';
- const link=el('a','在新窗口查看原版 PDF ↗');link.href=pdf;link.target='_blank';link.rel='noopener';a.append(link);
- const viewer=el('iframe');viewer.title='李湘竹 · 品牌设计原版 PDF';viewer.src=pdf+'#view=FitH';viewer.style.cssText='width:100%;height:76vh;border:0';a.append(viewer);
- document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').showModal();document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').scrollTop=0;return;
-}if(p.video){const v=el('video');v.controls=true;v.playsInline=true;v.src=p.video;v.poster=p.cover;a.replaceChildren(v);v.setAttribute('aria-label',p.title);for(const script of p.scripts||[]){const link=el('a',script.title);link.href=script.url;link.target='_blank';a.append(link)}if(p.images?.length)a.append(el('h3','制作素材'))}for(const path of p.images||[]){const img=el('img');img.loading='lazy';img.src=path;img.alt=productionPacks.flat().find(a=>a.file===path)?.name||path.split('/').pop().replace(/\.[^.]+$/,'');a.append(openableImage(img))}document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').showModal();document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').scrollTop=0}
-$('#close').onclick=()=>document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').close();document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').onclose=()=>document.querySelector('dialog:not(.project-viewer):not(.photo-viewer) article').replaceChildren();document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').onclick=e=>{if(e.target===document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)'))document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').close()};
-for(const canvas of document.querySelectorAll('.dots,.works-dots')){const pen=canvas.getContext('2d');pen.font='bold 184px sans-serif';pen.fillText(canvas.getAttribute('aria-label'),14,185);const pixels=pen.getImageData(0,0,620,240).data,points=[];for(let yy=0;yy<240;yy+=7)for(let xx=0;xx<620;xx+=7)if(pixels[(yy*620+xx)*4+3]>100)points.push([xx,yy]);
-function dots(mx=-100,my=-100){pen.clearRect(0,0,620,240);pen.fillStyle='#10223f';for(const [xx,yy] of points){const dx=xx-mx,dy=yy-my,r=Math.hypot(dx,dy)||1,shift=Math.max(0,48-r)*.55;pen.fillRect(xx+dx/r*shift,yy+dy/r*shift,5,5)}}dots();canvas.onpointermove=e=>{const b=canvas.getBoundingClientRect();dots((e.clientX-b.left)*620/b.width,(e.clientY-b.top)*240/b.height)};canvas.onpointerleave=()=>dots();}
-let timer;
-function enter(){clearInterval(timer);route=location.hash.slice(2)||'home';if(!pages.includes(route))route='home';keys.clear();mouse=null;lock=false;x=innerWidth*.365;y=innerHeight*.37;folders.forEach(f=>f.fill=0);pages.forEach(n=>$('#'+n).hidden=n!==route);$('.menu').hidden=route==='home';$('.menu').open=false;if(document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').open)document.querySelector('dialog:not(.project-viewer):not(.photo-viewer)').close();const loader=$('#load');loader.hidden=true;if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const progress=loader.querySelector('progress');let start=performance.now();loader.querySelector('output').textContent='0%';loader.hidden=false;$('progress').value=0;timer=setInterval(()=>{const elapsed=performance.now()-start;$('progress').value=Math.min(100,elapsed/3.5);loader.querySelector('output').textContent=Math.floor(progress.value)+'%';if(elapsed>500){clearInterval(timer);loader.hidden=true}},40)}window.scrollTo(0,0)}
-for(const label of document.querySelectorAll('.mast .zh,.folder span:not(.art),.hint .zh,#portfolio .eyebrow .zh,.contact-title')){
- const text=label.textContent;
- const bitmap=document.createElement('canvas');bitmap.className='pixel-caption';bitmap.width=text.length*16;bitmap.height=18;
- const brush=bitmap.getContext('2d');brush.font='bold 16px "Microsoft YaHei",sans-serif';brush.fillStyle=getComputedStyle(label).color;brush.fillText(text,0,15);
- bitmap.setAttribute('role','img');bitmap.setAttribute('aria-label',text);label.replaceChildren(bitmap);
 }
-renderAllWorks();
-let navPending=false;
-addEventListener('scroll',()=>{if(navPending)return;navPending=true;requestAnimationFrame(()=>{navPending=false;const line=Math.min(200,innerHeight*.3);for(const nav of document.querySelectorAll('#types,.category-nav')){const buttons=[...nav.querySelectorAll('[data-target]')];let active=null;for(const b of buttons){const r=document.getElementById(b.dataset.target).getBoundingClientRect();if(r.top<=line&&r.bottom>line)active=b}buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===active)))}})},{passive:true});
-document.querySelectorAll('[data-target]').forEach(b=>b.addEventListener('click',()=>{b.parentNode.querySelectorAll('button').forEach(other=>other.setAttribute('aria-pressed',String(other===b)))}));
-onhashchange=()=>document.querySelector(location.hash==='/'?'#home':location.hash.replace('#/','#'))?.scrollIntoView({behavior:'smooth'});pages.forEach(n=>$('#'+n).hidden=false);$('.menu').hidden=false;$('.menu').open=false;$('.robot').hidden=true;$('.pad').hidden=true;$('.hint').hidden=true;folders.forEach(f=>f.b.hidden=true);$('.mast').innerHTML='<div class="wordmark">李湘竹</div><small>AIGC 内容制作创意师</small><h1>让创意成为画面，<br><em>让故事走入镜头。</em></h1><p>从创意构思、角色与场景设计，到视频生成与后期剪辑。<br>探索 AIGC 视觉设计与创意影像。</p><div><a class="pill primary" href="#/contact">联系我 ↗</a> <a class="pill" href="#/builders-preview">查看作品 ↓</a></div>';$('#load').hidden=true;
-
-const previews=videoProjects.slice(0,8).map(p=>p.cover);
-for(const project of [...videoProjects.slice(0,8),...videoProjects.slice(0,8)]){
- const link=el('a');link.href='#/builders-preview';link.className='marquee-link';link.setAttribute('aria-label','查看精选作品：'+project.title);const img=new Image();img.src=project.cover;img.alt=project.title;link.append(img);link.onclick=e=>{e.preventDefault();document.getElementById('builders-preview').scrollIntoView({behavior:'smooth',block:'start'})};$('.marquee-track').append(link)
-}
-const ribbon=$('.marquee-track');
-ribbon.style.animation='none';let ribbonX=0,previousTime=0,currentSpeed=1;const reduced=matchMedia('(prefers-reduced-motion:reduce)');
-function moveRibbon(time){const dt=Math.min(50,time-(previousTime||time));previousTime=time;const slow=ribbon.matches(':hover')||ribbon.matches(':active');currentSpeed+=( (slow?.18:1)-currentSpeed)*.08;const distance=(ribbon.scrollWidth+24)/2;if(!reduced.matches&&distance){ribbonX=(ribbonX+dt*distance/(innerWidth<650?10000:30000)*currentSpeed)%distance;ribbon.style.transform='translateX(-'+ribbonX+'px)'}requestAnimationFrame(moveRibbon)}requestAnimationFrame(moveRibbon);
-for(const image of document.querySelectorAll('.marquee img')){
- image.addEventListener('pointermove',event=>{
-  if(event.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  const box=image.getBoundingClientRect();
-  image.style.setProperty('--rx',(-(event.clientY-box.top-box.height/2)/box.height*14)+'deg');
-  image.style.setProperty('--ry',((event.clientX-box.left-box.width/2)/box.width*18)+'deg');
- });
- image.addEventListener('pointerleave',()=>{image.style.removeProperty('--rx');image.style.removeProperty('--ry')});
-}
-const showcaseItems=[{title:'那年夏天的朋友',kind:'短片',video:videoProjects[1].video,cover:videoProjects[1].cover},{title:videoProjects[2].title,kind:'TVC · 广告片',video:videoProjects[2].video,cover:videoProjects[2].cover},{title:'横幅设计 · 04',kind:'图片作品',cover:'portfolio/横幅设计/04.png'}];
-const showcaseTrack=document.querySelector('.builders-track'),showcaseRegion=document.querySelector('#builders-preview');
-const showcaseControls=showcaseRegion.querySelector('.builders-arrows');showcaseRegion.append(showcaseControls);
-const collectionLabel=el('span','作品精选 · 3 件');collectionLabel.className='builders-label';showcaseRegion.querySelector('.builders-heading').append(collectionLabel);let showcaseIndex=3,showcaseBusy=false,showcasePaused=false,showcaseTimer;
-for(let repeat=0;repeat<3;repeat++)for(const item of showcaseItems){
- const card=el('article');card.className='builders-card';const link=el('a');link.className='featured-jump';const project=item.video?videoProjects.find(p=>p.video===item.video):designProjects.find(p=>p.category==='横幅设计'&&p.images.includes(item.cover));const target='work-'+projects.indexOf(project);link.href='#'+target;link.setAttribute('aria-label','查看作品：'+item.title);const image=new Image();image.src=item.cover;image.alt=item.title;link.append(image);link.onclick=event=>{event.preventDefault();location.href='全部作品.html#'+target};card.append(link,el('small',item.kind),el('h3',item.title));showcaseTrack.append(card);
-}
-function positionShowcase(animate=true){const card=showcaseTrack.firstElementChild;const width=card.getBoundingClientRect().width+24;showcaseTrack.style.transition=animate?'transform .8s cubic-bezier(.4,0,.2,1)':'none';showcaseTrack.style.transform='translateX('+(-showcaseIndex*width)+'px)';document.querySelector('.builders-status').textContent=((showcaseIndex%3+3)%3+1)+' / 3'}
-function stepShowcase(delta){if(showcaseBusy)return;showcaseBusy=true;const leaving=showcaseTrack.children[showcaseIndex];leaving.classList.add('leaving');showcaseIndex+=delta;positionShowcase();setTimeout(()=>{if(showcaseIndex>=6)showcaseIndex-=3;if(showcaseIndex<3)showcaseIndex+=3;positionShowcase(false);showcaseTrack.querySelectorAll('.leaving').forEach(card=>card.classList.remove('leaving'));showcaseBusy=false},420)}
-showcaseRegion.querySelectorAll('[data-slide]').forEach(button=>button.onclick=()=>stepShowcase(Number(button.dataset.slide)));showcaseRegion.addEventListener('pointerenter',()=>showcasePaused=true);showcaseRegion.addEventListener('pointerleave',()=>showcasePaused=[...showcaseRegion.querySelectorAll('video')].some(v=>!v.paused));showcaseRegion.addEventListener('focusin',()=>showcasePaused=true);showcaseRegion.addEventListener('focusout',()=>showcasePaused=false);addEventListener('resize',()=>positionShowcase(false));positionShowcase(false);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)showcaseTimer=setInterval(()=>{const r=showcaseRegion.getBoundingClientRect();if(!showcasePaused&&r.top<innerHeight&&r.bottom>0)stepShowcase(1)},1000);
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.1});for(const item of document.querySelectorAll('#about .profile-layout,#contact')){item.classList.add('reveal');observer.observe(item)}
-let lastTrail=0;$('#contact').addEventListener('pointermove',e=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches||Date.now()-lastTrail<80)return;lastTrail=Date.now();const img=new Image(),r=$('#contact').getBoundingClientRect();img.src=previews[Math.floor(Math.random()*previews.length)];img.className='trail';img.style.left=e.clientX-r.left+'px';img.style.top=e.clientY-r.top+'px';$('#contact').append(img);setTimeout(()=>img.remove(),1000)});
-</script></html>
 
 
 
+const AXES = [new THREE.Vector3(1, 0, 0), new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1)];
+const FACES = [   // the symbol of each starting face
+  { axis: 2, side: 1, icon: "circle" }, { axis: 0, side: 1, icon: "triangle" }, { axis: 1, side: 1, icon: "square" },
+  { axis: 0, side: -1, icon: "cross" }, { axis: 1, side: -1, icon: "diamond" }, { axis: 2, side: -1, icon: "hexagon" },
+];
+const roundedBody = (corner) => new RoundedBoxGeometry(CONFIG.unit, CONFIG.unit, CONFIG.unit, 3, Math.min(0.49, Math.max(0.005, corner)) * CONFIG.unit);
+
+// grain injected into three's physical shader; uniforms shared by all 27 bodies, one program
+function injectGrain(m, u) {
+  m.customProgramCacheKey = () => "cinnabar-glass-grain";
+  m.onBeforeCompile = (shader) => {
+    Object.assign(shader.uniforms, u);
+    shader.fragmentShader = shader.fragmentShader
+      .replace("#include <common>", `#include <common>
+uniform float uGrain;
+uniform float uGrainSize;
+uniform float uGrainSeed;
+uniform float uSandblast;
+float cnGrainHash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
+vec2 cnGrainCell() { return floor(gl_FragCoord.xy / max(uGrainSize, 1.0)); }`)
+      .replace("#include <roughnessmap_fragment>", `#include <roughnessmap_fragment>
+roughnessFactor = clamp(roughnessFactor + (cnGrainHash(cnGrainCell() + uGrainSeed + 31.7) - 0.5) * uSandblast, 0.0, 1.0);`)
+      .replace("#include <dithering_fragment>", `#include <dithering_fragment>
+gl_FragColor.rgb += (cnGrainHash(cnGrainCell() + uGrainSeed) - 0.5) * uGrain;`);
+  };
+}
+const _hsl = { h: 0, s: 0, l: 0 };
+function styleGlass(m, c) {
+  m.color.set(CONFIG.glassColor);
+  m.roughness = c.frostR < CONFIG.frostShare ? CONFIG.frostRough : CONFIG.roughness;
+  m.ior = CONFIG.ior;
+  m.thickness = CONFIG.thickness * CONFIG.unit;
+  m.dispersion = CONFIG.dispersion;
+  m.specularIntensity = CONFIG.specular;
+  m.envMapIntensity = CONFIG.envIntensity;
+  m.attenuationColor.set(CONFIG.bodyColor).getHSL(_hsl);
+  m.attenuationColor.setHSL(_hsl.h + c.hue * CONFIG.hueSpread, _hsl.s, _hsl.l);
+  m.attenuationDistance = CONFIG.bodyDepth * (0.8 + 0.4 * c.depthJ);
+}
+// lays an icon (drawn facing +Z, up +Y) onto the face with outward normal n; top/bottom read from the front
+function faceOrientation(n, out) {
+  const up = Math.abs(n.y) > 0.5 ? new THREE.Vector3(0, 0, -n.y) : new THREE.Vector3(0, 1, 0);
+  const right = new THREE.Vector3().crossVectors(up, n);
+  return out.setFromRotationMatrix(new THREE.Matrix4().makeBasis(right, up, n));
+}
+
+function buildCube() {
+  let seed = CONFIG.seed;
+  const rand = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
+  const group = new THREE.Group();
+  const bodyGeo = roundedBody(CONFIG.cornerR);
+  const grain = { uGrain: { value: CONFIG.glassGrain }, uGrainSize: { value: CONFIG.glassGrainSize }, uGrainSeed: { value: 0 }, uSandblast: { value: CONFIG.glassSandblast } };
+  const iconGeos = FACES.map((f) => makeIconGeometry(f.icon));
+  const iconMat = new THREE.MeshStandardMaterial({ color: CONFIG.iconColor, emissive: CONFIG.iconColor, emissiveIntensity: CONFIG.iconGlow, roughness: CONFIG.iconRough, metalness: 0 });
+  const iconQuats = FACES.map((f) => faceOrientation(new THREE.Vector3().setComponent(f.axis, f.side), new THREE.Quaternion()));
+  const iconLift = CONFIG.unit / 2 + CONFIG.iconStroke * CONFIG.unit * 0.35;   // tube mostly proud, slightly sunk in
+  const cubies = [];
+  for (let x = -1; x <= 1; x++) for (let y = -1; y <= 1; y++) for (let z = -1; z <= 1; z++) {
+    const jitter = { frostR: rand(), hue: rand() * 2 - 1, depthJ: rand() };
+    const m = new THREE.MeshPhysicalMaterial();
+    m.transmission = 1; m.metalness = 0; m.clearcoat = 0;
+    m.emissive.set(CONFIG.chargeColor); m.emissiveIntensity = 0;
+    m.side = THREE.DoubleSide;           // back faces in the transmission pass → inner facets
+    injectGrain(m, grain); styleGlass(m, jitter);
+    const node = new THREE.Group();
+    const body = new THREE.Mesh(bodyGeo, m); node.add(body);
+    const cell = new THREE.Vector3(x, y, z);
+    FACES.forEach((f, i) => {
+      if (cell.getComponent(f.axis) !== f.side) return;
+      const icon = new THREE.Mesh(iconGeos[i], iconMat);
+      icon.quaternion.copy(iconQuats[i]);
+      icon.position.setComponent(f.axis, f.side * iconLift);
+      node.add(icon);
+    });
+    group.add(node);
+    cubies.push({ node, body, ...jitter, cell, quat: new THREE.Quaternion(), lift: 0, liftV: 0,
+      rot: new THREE.Vector3(), angVel: new THREE.Vector3(), glow: 0,
+      away: 0, awayV: 0, awayFrom: 0, delay: 0, spinFrom: new THREE.Vector3(), outer: [], core: x === 0 && y === 0 && z === 0 });
+  }
+  return {
+    group, cubies, rand, burst: { h: 0, v: 0 }, assembly: { active: false, go: false, t: 0, remaining: 0 },
+    updateGrain(t) { grain.uGrainSeed.value = grainSeed(t, CONFIG.glassGrainFlicker); },
+    dispose() { for (const c of cubies) c.body.material.dispose(); iconMat.dispose(); iconGeos.forEach((g) => g.dispose()); bodyGeo.dispose(); },
+  };
+}
+
+const createMechanism = () => ({ turn: null, wait: CONFIG.turnPause, last: null });
+function pickTurn(cube, mech) {        // never the same layer twice in a row
+  for (;;) {
+    const axis = Math.min(2, Math.floor(cube.rand() * 3));
+    const layer = Math.min(2, Math.floor(cube.rand() * 3)) - 1;
+    const dir = cube.rand() < 0.5 ? 1 : -1;
+    if (mech.last && mech.last.axis === axis && mech.last.layer === layer) continue;
+    return { axis, layer, dir, a: 0, v: -CONFIG.turnWindup };
+  }
+}
+const inLayer = (c, turn) => Math.round(c.cell.getComponent(turn.axis)) === turn.layer;
+const _turnQ = new THREE.Quaternion(), _snap = new THREE.Matrix4();
+function settle(cube, turn) {          // commit onto the integer grid, snapping away float error
+  _turnQ.setFromAxisAngle(AXES[turn.axis], (turn.dir * Math.PI) / 2);
+  for (const c of cube.cubies) {
+    if (!inLayer(c, turn)) continue;
+    c.cell.applyQuaternion(_turnQ).round();
+    c.quat.premultiply(_turnQ);
+    _snap.makeRotationFromQuaternion(c.quat);
+    const e = _snap.elements; for (let i = 0; i < 16; i++) e[i] = Math.round(e[i]);
+    c.quat.setFromRotationMatrix(_snap).normalize();
+  }
+}
+function advance(cube, mech, dt) {
+  if (!mech.turn) { mech.wait -= dt; if (mech.wait > 0) return null; mech.turn = pickTurn(cube, mech); }
+  const turn = mech.turn;
+  // damped spring toward one quarter turn: wind-up, swing, overshoot past 90°, settle
+  const k = CONFIG.turnStiffness, c = 2 * CONFIG.turnDamping * Math.sqrt(k);
+  turn.v += (k * (1 - turn.a) - c * turn.v) * dt;
+  turn.a += turn.v * dt;
+  if (Math.abs(1 - turn.a) < 0.002 && Math.abs(turn.v) < 0.02) {
+    settle(cube, turn); mech.last = { axis: turn.axis, layer: turn.layer }; mech.turn = null; mech.wait = CONFIG.turnPause; return null;
+  }
+  _turnQ.setFromAxisAngle(AXES[turn.axis], (turn.dir * Math.PI * turn.a) / 2);
+  return turn;
+}
+function scramble(cube, mech, turns) { // seeded: every load shows the same mix, never solved
+  for (let i = 0; i < turns; i++) { const turn = pickTurn(cube, mech); settle(cube, turn); mech.last = { axis: turn.axis, layer: turn.layer }; }
+}
+
+const HALF_DIAGONAL = 0.866;
+const _wp = new THREE.Vector3(), _closest = new THREE.Vector3(), _pos = new THREE.Vector3(), _radial = new THREE.Vector3(),
+      _rot = new THREE.Vector3(), _tumble = new THREE.Quaternion(), _euler = new THREE.Euler();
+
+function landingSpring(x, v, dt) {
+  v += -CONFIG.springK * x * dt;
+  v *= Math.max(0, 1 - CONFIG.springDamp * dt);
+  x += v * dt;
+  if (x < 0) { x = 0; if (v < 0) v = 0; }
+  return [x, v];
+}
+function detonate(cube, motionOff) {
+  if (!motionOff) cube.burst.v += CONFIG.burstStrength * 0.6;
+  for (const c of cube.cubies) {
+    c.glow = Math.min(3, c.glow + 0.05);
+    if (motionOff) continue;
+    c.liftV += cube.rand() * CONFIG.burstStrength * 0.15;
+    c.angVel.set((cube.rand() * 2 - 1) * CONFIG.burstSpin, (cube.rand() * 2 - 1) * CONFIG.burstSpin, (cube.rand() * 2 - 1) * CONFIG.burstSpin);
+  }
+}
+function scatter(cube) {
+  const { cubies } = cube;
+  cubies.forEach((c, i) => {                       // outer neighbours, on the grid as it is now (after the scramble)
+    c.outer.length = 0;
+    cubies.forEach((n, j) => {
+      if (i === j || c.cell.distanceToSquared(n.cell) !== 1) return;
+      for (let k = 0; k < 3; k++) if (c.cell.getComponent(k) === 0 && n.cell.getComponent(k) !== 0) c.outer.push(j);
+    });
+  });
+  for (const c of cubies) {
+    c.awayFrom = CONFIG.assembleFar * (1 + (cube.rand() * 2 - 1) * CONFIG.assembleSpread);
+    c.away = c.awayFrom; c.awayV = 0;
+    c.delay = cube.rand() * CONFIG.assembleStagger;
+    c.spinFrom.set(cube.rand() * 2 - 1, cube.rand() * 2 - 1, cube.rand() * 2 - 1).multiplyScalar(CONFIG.assembleSpin);
+  }
+  Object.assign(cube.assembly, { active: true, go: false, t: 0, remaining: 1 });
+}
+function stepAssembly(cube, dt) {
+  const a = cube.assembly;
+  if (!a.active || !a.go) return false;
+  a.t += dt;
+  const k = CONFIG.assembleK, damp = 2 * Math.sqrt(k);   // critically damped: docks without overshoot
+  let open = 0, out = false;
+  for (const c of cube.cubies) {
+    if (c.away === 0) continue;
+    if (a.t >= c.delay) {
+      c.awayV += (-k * c.away - damp * c.awayV) * dt;
+      c.away += c.awayV * dt;
+      if (c.away < 0.002 && Math.abs(c.awayV) < 0.05) c.away = c.awayV = 0;
+      if (c.away < 0) c.away = c.awayV = 0;
+    }
+    if (c.away > 0) { out = true; open += c.away / c.awayFrom; }
+  }
+  a.remaining = open / cube.cubies.length;
+  if (out) return false;
+  a.active = false; a.remaining = 0;
+  return true;
+}
+function stepCube(cube, mech, { dt, t, ray, motionOff }) {
+  if (stepAssembly(cube, dt)) mech.wait = CONFIG.assembleRest;
+  const turn = motionOff || cube.assembly.active ? null : advance(cube, mech, dt);
+  const step = CONFIG.unit + CONFIG.gap;
+  const hoverR2 = CONFIG.hoverRadius * CONFIG.hoverRadius;
+  const liftPush = motionOff ? 0 : CONFIG.hoverLift;
+  [cube.burst.h, cube.burst.v] = landingSpring(cube.burst.h, cube.burst.v, dt);
+  const scale = 1 + cube.burst.h;
+  for (const c of cube.cubies) {
+    [c.lift, c.liftV] = landingSpring(c.lift, c.liftV, dt);
+    c.rot.addScaledVector(c.angVel, dt);
+    c.angVel.addScaledVector(c.rot, -CONFIG.springK * dt);
+    c.angVel.multiplyScalar(Math.max(0, 1 - CONFIG.springDamp * dt));
+    c.rot.multiplyScalar(Math.max(0, 1 - 1.5 * dt));
+    _pos.copy(c.cell).multiplyScalar(step);
+    c.node.quaternion.copy(c.quat);
+    if (turn && inLayer(c, turn)) { _pos.applyQuaternion(_turnQ); c.node.quaternion.premultiply(_turnQ); }
+    const radial = _pos.lengthSq() > 1e-6 ? _radial.copy(_pos).normalize() : null;
+    const pulse = CONFIG.pulseGlow * Math.pow(0.5 + 0.5 * Math.sin(t * CONFIG.pulseSpeed - c.cell.length() * CONFIG.pulseScale * 3.0), 2.0);
+    let hover = 0;
+    if (ray) {                                   // cursor charge: cubies near the pointer ray kindle and rise
+      c.node.getWorldPosition(_wp);
+      ray.closestPointToPoint(_wp, _closest);
+      const d2 = _wp.distanceToSquared(_closest);
+      if (d2 < hoverR2) {
+        const f = 1 - Math.sqrt(d2) / CONFIG.hoverRadius;
+        hover = CONFIG.hoverGlow * f * f;
+        if (radial) c.liftV += liftPush * f * dt * 60;
+      }
+    }
+    const target = pulse + hover + c.glow;
+    c.glow *= Math.max(0, 1 - 3.0 * dt);
+    c.body.material.emissiveIntensity = target;
+    const grow = Math.min(0.5, target) * CONFIG.pulseBreathe;
+    c.node.position.copy(_pos).multiplyScalar(scale * (1 + c.away));
+    if (radial) c.node.position.addScaledVector(radial, c.lift);
+    const out = c.awayFrom > 0 ? c.away / c.awayFrom : 0;
+    const size = 1 - CONFIG.assembleShrink * out;
+    let flight = c.core ? Infinity : c.away;
+    for (const j of c.outer) flight = Math.min(flight, cube.cubies[j].away);
+    if (!Number.isFinite(flight)) flight = 0;
+    const clearance = CONFIG.gap + step * (cube.burst.h + flight) - grow * CONFIG.unit;
+    const maxAngle = Math.max(0, clearance / 2) / (HALF_DIAGONAL * CONFIG.unit);
+    _rot.copy(c.rot).addScaledVector(c.spinFrom, out * out);
+    const angle = Math.abs(_rot.x) + Math.abs(_rot.y) + Math.abs(_rot.z);
+    if (angle > maxAngle) _rot.multiplyScalar(maxAngle / angle);
+    c.node.quaternion.multiply(_tumble.setFromEuler(_euler.set(_rot.x, _rot.y, _rot.z)));
+    c.node.scale.setScalar((1 + grow) * size);
+  }
+}
+
+async function createCinnabarScene(host, { motionOff, onFirstFrame, measureWordmark, assembly }) {
+  const canvas = document.createElement("canvas");
+  host.appendChild(canvas);
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  const gl = renderer.getContext();
+  renderer.debug.checkShaderErrors = false;                  // no main-thread wait on every program's status
+  renderer.transmissionResolutionScale = CONFIG.transmissionScale;   // the refracted buffer at half size
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = CONFIG.exposure;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(CONFIG.fov, 1, 0.1, 100);
+  camera.position.set(0, CONFIG.camHeight, CONFIG.camDist);
+  camera.lookAt(0, 0, 0);
+  const backdrop = createBackdrop(); scene.add(backdrop.mesh);
+  const envRT = bakeEnvironment(renderer); scene.environment = envRT.texture;
+  addStudioLights(scene);
+  const cube = buildCube();
+  const mechanism = createMechanism();
+  const entrance = assembly && measureWordmark ? createWordmarkRise() : null;
+  let wmItems = [], lettersMoved = false, repaintWordmark = () => {};
+  scramble(cube, mechanism, CONFIG.scrambleTurns);
+  if (assembly) scatter(cube);
+  scene.add(cube.group);
+
+  // size: follow the host box, skip a resize that changes nothing
+  let width = 0, height = 0, dpr = 0, drop = 0, shift = 0;
+  const deskQuery = matchMedia("(min-width: 64rem) and (orientation: landscape)");
+  const squatQuery = matchMedia("(orientation: landscape) and (max-height: 31.99rem) and (max-width: 63.99rem)");
+  const resize = () => {
+    const w = host.clientWidth, h = host.clientHeight, r = Math.min(devicePixelRatio || 1, CONFIG.maxDpr);
+    if (!w || !h || (w === width && h === height && r === dpr)) return false;
+    width = w; height = h; dpr = r;
+    renderer.setPixelRatio(r); renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    // portrait: the copy fills the top — the cube sits lower and a little larger (0 at square, 1 on a tall phone)
+    const tall = THREE.MathUtils.smoothstep(1 - camera.aspect, 0, 0.5);
+    const zoom = 1 + (CONFIG.portraitZoom - 1) * tall;
+    // desk layout scales with the WIDTH on a 1400×800 frame: on a squarer landscape screen widen the view the same way
+    const wide = deskQuery.matches ? Math.max(1, CONFIG.frameAspect / camera.aspect) : 1;
+    const half = Math.tan(THREE.MathUtils.degToRad(CONFIG.fov / 2));
+    camera.fov = camera.aspect < 1
+      ? THREE.MathUtils.radToDeg(2 * Math.atan(half / camera.aspect / zoom))     // never narrower than a square frame
+      : THREE.MathUtils.radToDeg(2 * Math.atan(half * wide));
+    camera.updateProjectionMatrix();
+    backdrop.setAspect(camera.aspect);
+    drop = CONFIG.portraitDrop * tall;
+    shift = squatQuery.matches ? CONFIG.squatShift : 0;      // a phone on its side: the cube moves right of the headline
+    return true;
+  };
+  resize();
+
+  await renderer.compileAsync(scene, camera);               // prewarm every program before frame 1
+
+  // device tier: desktop draw gate, phone tilt
+  const coarseQuery = matchMedia("(hover: none) and (pointer: coarse)");
+  let coarse = coarseQuery.matches;
+  let gate = createDrawGate(!coarse);
+  if (coarse && !motionOff) startTilt();
+
+  // pointer: lean, charge, detonate
+  const ndc = new THREE.Vector2(), raycaster = new THREE.Raycaster();
+  let pointerIn = false;
+  const onMove = (e) => {
+    const r = canvas.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    pointerIn = x >= 0 && x <= 1 && y >= 0 && y <= 1;
+    if (pointerIn) ndc.set(x * 2 - 1, -y * 2 + 1);
+  };
+  addEventListener("pointermove", onMove, { passive: true });
+  addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse") pointerIn = false; }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => { pointerIn = false; });
+  canvas.addEventListener("pointerdown", (e) => { onMove(e); detonate(cube, motionOff); });
+  // (the hero UI layer is pointer-events: none, so clicks on the scene reach the canvas)
+
+  const clock = createFrameClock();
+  const parallax = new THREE.Vector2(), lean = new THREE.Vector2();
+  let elapsed = 0, frames = 0, raf = 0, shown = false, held = 0;
+
+  const frame = (now) => {
+    raf = requestAnimationFrame(frame);
+    const { dt: rawDt } = clock.tick(now);
+    // the menu sheet covers the scene at rest: hold the frame (clock and cube wait),
+    // redraw only as a keep-alive every 0.5 s — a full-screen backdrop-filter over a
+    // canvas redrawn every frame makes Chrome re-blur the whole screen per frame
+    if (cover.covered) {
+      held += rawDt;
+      if (held >= CONFIG.coveredKeepAliveS) { held = 0; renderer.render(scene, camera); }
+      return;
+    }
+    held = 0;
+    const dt = Math.min(rawDt, CONFIG.maxStepS) * 2;
+    elapsed += rawDt * 2;
+    const t = motionOff ? CONFIG.restTime : elapsed;
+    if (assembly && cube.assembly.active && !cube.assembly.go && !assembly.holding()) cube.assembly.go = true;
+    const swirl = CONFIG.assembleSwirl * cube.assembly.remaining * cube.assembly.remaining;   // unwinds as the cube closes
+
+    if (coarse) { const tilt = readTilt(rawDt); lean.set(tilt.x, tilt.y); } else lean.copy(ndc);
+    const ease = perFrame(CONFIG.parallaxEase, dt);
+    parallax.x += (lean.x * CONFIG.parallax - parallax.x) * ease;
+    parallax.y += (lean.y * CONFIG.parallax - parallax.y) * ease;
+    cube.group.rotation.order = "XYZ";
+    cube.group.rotation.x = CONFIG.pitch + Math.sin(t * 0.4) * CONFIG.tiltAmp - parallax.y * 0.6;
+    cube.group.rotation.y = CONFIG.yaw + t * CONFIG.autoSpin + parallax.x + swirl;
+    cube.group.position.set(shift, -drop, 0);
+    cube.group.updateMatrixWorld();
+
+    let ray = null;
+    if (pointerIn) { raycaster.setFromCamera(ndc, camera); ray = raycaster.ray; }
+    stepCube(cube, mechanism, { dt, t, ray, motionOff });
+    if (entrance?.active) {
+      if (!entrance.started && !assembly?.holding()) entrance.start();
+      if (entrance.step(dt)) lettersMoved = true;
+    }
+    backdrop.update(t);
+    cube.updateGrain(t);
+
+    if (!gate.shouldDraw(rawDt)) return;
+    if (lettersMoved) { lettersMoved = false; repaintWordmark(false); }   // the entrance repaints at the gate's rate
+    renderer.render(scene, camera);
+    frames += 1;
+    if (!shown) { shown = true; onFirstFrame?.(); }
+  };
+
+  // run only while on screen and the tab is visible
+  let onScreen = true;
+  const start = () => { if (raf) return; clock.reset(); raf = requestAnimationFrame(frame); };
+  const stop = () => { cancelAnimationFrame(raf); raf = 0; };
+  const sync = () => (onScreen && !document.hidden ? start() : stop());
+  const io = new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; sync(); });
+  io.observe(host);
+  document.addEventListener("visibilitychange", sync);
+
+  // the wordmark follows the page's layout: repaint on every real resize and once its face/images are ready
+  repaintWordmark = (force = true) => {
+    entrance?.setWidth(width);
+    backdrop.drawWordmark(wmItems, width, height, dpr, entrance?.active ? entrance.letter : undefined);
+    if (force) gate.force();
+  };
+  const paintWM = () => { wmItems = measureWordmark(); repaintWordmark(); };
+  if (measureWordmark) {
+    paintWM();
+    const section = host.closest("section") ?? host;
+    wordmarkAssetsReady(section, measureWordmark()).then(paintWM, paintWM);
+    document.fonts.addEventListener("loadingdone", paintWM);
+  }
+  // a real size change redraws in the same frame — a reallocated buffer is blank
+  const onResize = () => { if (!resize()) return; if (measureWordmark) paintWM(); gate.force(); renderer.render(scene, camera); };
+  new ResizeObserver(onResize).observe(host);
+  addEventListener("resize", onResize, { passive: true });
+  sync();
+  return { canvas, isBroken: () => gl.isContextLost(), frames: () => frames, dispose() { /* stop, remove every listener, dispose cube/backdrop/envRT/renderer, lose the context, remove the canvas */ } };
+}
+
+await createCinnabarScene(host,{motionOff,assembly:motionOff?null:{holding:()=>holding},measureWordmark:()=>measureWordmark($('.hero'),host.getBoundingClientRect()),onFirstFrame(){ready=true;animate($('.scene-cover'),[{opacity:1},{opacity:0}],650).finished.then(()=>$('.scene-cover')?.remove())}});
+let losses=0;host.querySelector('canvas').addEventListener('webglcontextlost',e=>{e.preventDefault();if(++losses>=3)fallback()})
+}catch(error){console.error(error);fallback()}
+</script></body></html>

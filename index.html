@@ -747,6 +747,7 @@ async function createCinnabarScene(host, { motionOff, onFirstFrame, measureWordm
   addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse") pointerIn = false; }, { passive: true });
   document.documentElement.addEventListener("pointerleave", () => { pointerIn = false; });
   canvas.addEventListener("pointerdown", (e) => { onMove(e); detonate(cube, motionOff); });
+  window.addEventListener("portfolio-navigation", () => detonate(cube, motionOff));
   // (the hero UI layer is pointer-events: none, so clicks on the scene reach the canvas)
 
   const clock = createFrameClock();
@@ -831,4 +832,4 @@ async function createCinnabarScene(host, { motionOff, onFirstFrame, measureWordm
 await createCinnabarScene(host,{motionOff,assembly:motionOff?null:{holding:()=>holding},measureWordmark:()=>measureWordmark($('.hero'),host.getBoundingClientRect()),onFirstFrame(){ready=true;animate($('.scene-cover'),[{opacity:1},{opacity:0}],650).finished.then(()=>$('.scene-cover')?.remove())}});
 let losses=0;host.querySelector('canvas').addEventListener('webglcontextlost',e=>{e.preventDefault();if(++losses>=3)fallback()})
 }catch(error){console.error(error);fallback()}
-</script></body></html>
+</script></body></html><link rel="stylesheet" href="site-interactions.css"><script src="site-interactions.js"></script><script>window.portfolioHome=true;</script>

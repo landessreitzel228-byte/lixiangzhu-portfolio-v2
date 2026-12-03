@@ -1,0 +1,5 @@
+
+.work-tile,.pack-preview,.marquee-link{transition:transform .28s cubic-bezier(.2,.8,.2,1),filter .28s;transform-origin:center;will-change:transform}
+@media(hover:hover){.work-tile:hover,.work-tile:focus-visible,.pack-preview:hover,.marquee-link:hover{transform:scale(1.035);filter:brightness(1.06);position:relative;z-index:2}}
+html{background:#110b0a}body{animation:siteFadeIn .5s ease both}body.site-leaving{animation:siteFadeOut .4s ease forwards;pointer-events:none}@keyframes siteFadeIn{from{opacity:0}to{opacity:1}}@keyframes siteFadeOut{from{opacity:1}to{opacity:0}}
+@media(prefers-reduced-motion:reduce){body{animation:none}.work-tile,.pack-preview,.marquee-link{transition:none}}

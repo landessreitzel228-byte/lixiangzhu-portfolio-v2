@@ -407,4 +407,6 @@ html body #portfolio #video-works .work-category[data-category="短剧"] .paired
 html body #portfolio #video-works .work-category[data-category="短剧"] .paired-work>.work-tile>img{clip-path:var(--drama-rounded-crop,inset(0 round 22px))!important}
 </style><script>
 (()=>{function roundDramaPosters(){document.querySelectorAll('.work-category[data-category="短剧"] .work-tile>img').forEach(img=>{const round=()=>{if(!img.naturalWidth)return;const w=img.clientWidth,h=img.clientHeight,k=Math.min(w/img.naturalWidth,h/img.naturalHeight),x=Math.max(0,(w-img.naturalWidth*k)/2),y=Math.max(0,(h-img.naturalHeight*k)/2);img.style.setProperty('--drama-rounded-crop','inset('+y+'px '+x+'px round 22px)')};if(img.complete)round();else img.addEventListener('load',round,{once:true})})}new MutationObserver(roundDramaPosters).observe(document.querySelector('.works-sections'),{childList:true,subtree:true});addEventListener('resize',roundDramaPosters);roundDramaPosters()})();
-</script>
+</script><style id="drama-rounded-priority">
+html body #portfolio #video-works .work-category[data-category="短剧"] #work-3.work-tile>img,html body #portfolio #video-works .work-category[data-category="短剧"] #work-5.work-tile>img{clip-path:var(--drama-rounded-crop,inset(0 round 22px))!important}
+</style>
